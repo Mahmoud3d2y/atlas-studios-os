@@ -1,0 +1,67 @@
+---
+id: COM-005
+title: Decision Log
+department: Company
+type: register
+version: 1.0
+status: approved
+owner: CEO
+approver: CEO
+created: 2026-11-30
+last_reviewed: 2026-11-30
+next_review: 2027-03-01
+depends_on: [COM-002, COM-003]
+related: [COM-009, COM-010, ORG-003]
+tags: [decisions, register]
+---
+
+# COM-005 — Decision Log
+
+> **Purpose.** The permanent record of every L3 (company) and L4 (foundational) decision, every major document change, and every override of a veto. If a decision is not here, anyone may reopen it (COM-002 §6.1).
+> **Applies to.** The CEO and every decider of an L3/L4 decision. Entries are added within 24 hours of the decision.
+
+## Contents
+1. [How to Record a Decision](#1-how-to-record-a-decision)
+2. [Log](#2-log)
+
+---
+
+## 1. How to Record a Decision
+
+- Add a row at the **top** of the log with the next `DEC-NNN` number. Never edit or delete a past row; a reversed decision gets a new row that references the old one.
+- **Level:** L3 or L4 (COM-002 §6.2), or **DOC** (major document change) or **OVR** (override of a veto, ORG-003 §9).
+- **Record:** link to the decision record, document or pull request where the reasoning lives.
+
+## 2. Log
+
+| ID | Date | Level | Decision | Decided by | Reason | Record |
+|---|---|---|---|---|---|---|
+| DEC-007 | 2026-11-30 | L3 | Adopt the organizational blueprint: 18 departments in 8 divisions, 46 roles, three-key release approval, communication system, decision framework, governance and improvement process | CEO | Founder brief "Company Architecture" | [ORG-001](../organization/ORG-001-departments-and-organization.md), [ORG-002](../organization/ORG-002-role-cards.md), [ORG-003](../organization/ORG-003-raci-and-approval-matrix.md), [ORG-004](../organization/ORG-004-communication-and-collaboration.md), [COM-009](COM-009-decision-framework.md), [COM-010](COM-010-governance-and-continuous-improvement.md) |
+| DEC-006 | 2026-11-30 | L4 / DOC | Charter v2.0: add sixth priority "Professionalism over convenience" | Founder | Stated in Founder brief as company philosophy | [COM-001](COM-001-charter.md) |
+| DEC-005 | 2026-11-30 | L4 | Freeze repository architecture as Atlas Studios Repository v1.0; approve COM-003 Documentation Standard 1.0 | Founder | Repository audit approved; stable base for hundreds of documents | [CHANGELOG](../CHANGELOG.md), [COM-003](COM-003-documentation-standard.md) |
+| DEC-004 | 2026-11-30 | L4 | Approve all repository audit recommendations (department-code IDs, relative links, folder renames, operations/ and assets/, project template, governance split) | Founder | Fix naming and structure while only four documents exist | Repository audit v1 (2026-11-30) |
+| DEC-003 | 2026-11-30 | L3 | Starting output 2 long-form films per month; scale only after 3 consecutive months passing every gate | CEO | Quality before quantity at a premium craft bar | [COM-002 §3](COM-002-operating-system.md#3-capacity--output-policy) |
+| DEC-002 | 2026-11-30 | L4 | Approve the Charter (mission, GCC primary markets, MSA, production philosophy, never-do list incl. no gambling sponsors) | Founder | Foundation for every other document | [COM-001](COM-001-charter.md) |
+| DEC-001 | 2026-11-30 | L4 | Build Atlas Studios as a documented company, one document at a time, in the private repository `atlas-studios-os` | Founder | Founder brief "CEO Initialization" | [README](../README.md) |
+
+---
+
+## Dependencies
+| Document | Why |
+|---|---|
+| [COM-002 Operating System](COM-002-operating-system.md) | Defines decision levels and when a record is required |
+| [COM-003 Documentation Standard](COM-003-documentation-standard.md) | Requires major changes to be logged |
+
+## Related Documents
+- [COM-009 Decision Framework](COM-009-decision-framework.md)
+- [COM-010 Governance & Continuous Improvement](COM-010-governance-and-continuous-improvement.md)
+- [ORG-003 RACI & Approval Matrix](../organization/ORG-003-raci-and-approval-matrix.md)
+
+## Future Improvements
+- Add a decision record template (TPL series) and link each entry to its record.
+- Split by year once the log exceeds 200 entries.
+
+## Revision History
+| Date | Version | Author | Change | Reason |
+|---|---|---|---|---|
+| 2026-11-30 | 1.0 | CEO | Created with DEC-001 to DEC-007 backfilled from decisions made on 2026-11-30 | First major change after the freeze requires a log (COM-003 §7) |
