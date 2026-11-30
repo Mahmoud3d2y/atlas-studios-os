@@ -14,7 +14,7 @@ Department manuals (use the department folder); finance, hiring and tools (use `
 |---|---|---|
 | COM-001 | [Charter](COM-001-charter.md) | approved |
 | COM-002 | [Operating System](COM-002-operating-system.md) | approved |
-| COM-003 | [Documentation Standard](COM-003-documentation-standard.md) | review |
+| COM-003 | [Documentation Standard](COM-003-documentation-standard.md) | approved |
 | COM-004 | [Document Register](COM-004-document-register.md) | approved |
 
 *Update this index in the same commit as any document added, versioned or archived here.*

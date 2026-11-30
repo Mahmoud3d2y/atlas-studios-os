@@ -51,7 +51,7 @@ tags: [register, documentation]
 |---|---|---|---|---|---|---|---|
 | COM-001 | [Charter](COM-001-charter.md) | CEO | 1 | 1 | approved | 1.1 | 2027-03-01 |
 | COM-002 | [Operating System](COM-002-operating-system.md) | CEO | 2 | 1 | approved | 1.1 | 2027-03-01 |
-| COM-003 | [Documentation Standard](COM-003-documentation-standard.md) | CEO | 2 | 1 | review | 0.9 | — |
+| COM-003 | [Documentation Standard](COM-003-documentation-standard.md) | CEO | 2 | 1 | approved | 1.0 | 2027-03-01 |
 | COM-004 | [Document Register](COM-004-document-register.md) | CEO | 5 | 1 | approved | 1.0 | 2027-03-01 |
 | COM-005 | Decision Log | CEO | 5 | 1 | planned | — | — |
 | COM-006 | Ten-Year Strategy | CEO | 2 | 4 | planned | — | — |
