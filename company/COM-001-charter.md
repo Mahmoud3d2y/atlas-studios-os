@@ -1,7 +1,9 @@
 ---
-id: ATL-00.1
+id: COM-001
 title: Charter
-version: 1.0
+department: Company
+type: policy
+version: 1.1
 status: approved
 owner: CEO
 approver: Founder
@@ -9,16 +11,16 @@ created: 2026-11-30
 last_reviewed: 2026-11-30
 next_review: 2027-03-01
 depends_on: []
-related: [ATL-00, ATL-00.2, ATL-03, ATL-02]
-tags: [atlas-studios, company, charter, mission, values]
+related: [COM-002, COM-003, RES-001, BRD-001]
+tags: [company, charter, mission, values]
 ---
 
-# 00.1 — Company Charter
+# COM-001 — Company Charter
 
 > **Purpose.** The highest-level document of Atlas Studios. It states why the company exists, who it serves, what it believes and what it will never do. Every other document must be consistent with it.
 > **Applies to.** Everyone who works for or with Atlas Studios.
 
-## Table of Contents
+## Contents
 1. [Who We Are](#1-who-we-are)
 2. [Mission](#2-mission)
 3. [Vision (2036)](#3-vision-2036)
@@ -59,7 +61,7 @@ By 2036 Atlas Studios aims to be:
 | **Primary** | Saudi Arabia · United Arab Emirates · Kuwait · Qatar · Bahrain · Oman |
 | **Secondary** | All Arabic-speaking audiences, in the region and abroad |
 
-**Language:** Modern Standard Arabic (الفصحى): clear, warm and cinematic, never stiff or academic. Detailed rules live in the Arabic Language & Style Guide (ATL-03.1).
+**Language:** Modern Standard Arabic (الفصحى): clear, warm and cinematic, never stiff or academic. Detailed rules live in the Arabic Language & Style Guide (STY-004).
 
 **Who they are:** football fans who already know the scores and want to understand the story behind them. They are proud of their clubs and national teams, quick to spot bias, and they reward depth and respect.
 
@@ -102,7 +104,7 @@ We build films, systems and relationships that will still matter in ten years.
 
 1. **We tell you what is true.** Every factual claim is sourced and checked.
 2. **We tell you when we are not sure.** Rumour, legend and disputed accounts are labelled as such.
-3. **We correct our mistakes publicly.** Errors are corrected in the video description and pinned comment, following the Corrections Policy (ATL-03.2).
+3. **We correct our mistakes publicly.** Errors are corrected in the video description and pinned comment, following the Corrections Policy (RES-004).
 4. **We are fair.** We give every side of a rivalry the same respect and accuracy.
 5. **We are transparent about money.** Sponsorships are always disclosed.
 6. **We respect your time.** No padding, no fake suspense, no clickbait that the film does not deliver.
@@ -116,7 +118,7 @@ We build films, systems and relationships that will still matter in ten years.
 | Mock a club, nation, religion, player or fan base | Respect; it would cost us whole markets |
 | Take sides in politics or religion | We are a football studio, not a political one |
 | Accept gambling, betting or crypto-speculation sponsors | Conflicts with our audience's values and with trust |
-| Use someone else's work without a legal basis | Rights are our biggest business risk (see ATL-12) |
+| Use someone else's work without a legal basis | Rights are our biggest business risk (see LGL-001) |
 | Fabricate quotes, footage, or "reconstructions" presented as real | Destroys trust permanently |
 | Use AI-generated likenesses of real people without clear on-screen labelling | Misleads the audience |
 | Publish a film that has not passed final approval | Quality before quantity |
@@ -134,13 +136,13 @@ A film is an Atlas film only when it has all of these:
 - **Packaging that is honest**: the title and thumbnail promise exactly what the film delivers.
 - **Rights safety**: the film can be published, monetised and licensed without legal risk.
 
-How each point is measured is defined in the Brand Bible (ATL-02), the Final QC Standard (ATL-09.1) and the Review & Approval Process (ATL-09).
+How each point is measured is defined in the Brand Bible (BRD-001), the Final QC Standard (PRD-003) and the Review & Approval Process (PRD-002).
 
 ## 10. How This Charter Is Used and Changed
 
 - **Use:** when a decision is unclear, ask which option best serves this Charter. Quote the section in the decision record.
-- **Precedence:** this Charter is Level 1. It overrides every other document (see [[00.2 - Company - Knowledge Base Governance#6. Document Hierarchy & Precedence]]).
-- **Changes:** only the Founder approves changes. Every change is a major version, is recorded in the [[00.3 - Company - Decision Log]], and is announced to the whole team.
+- **Precedence:** this Charter is Level 1. It overrides every other document (see [Documentation Standard](COM-003-documentation-standard.md)).
+- **Changes:** only the Founder approves changes. Every change is a major version, is recorded in the Decision Log (COM-005), and is announced to the whole team.
 - **Review:** quarterly, at quarterly planning.
 
 ---
@@ -151,21 +153,22 @@ How each point is measured is defined in the Brand Bible (ATL-02), the Final QC 
 | — | Root document. Depends on nothing. |
 
 ## Related Documents
-- [[00 - Company - Operating System]]: how the Charter is put into practice day to day
-- [[00.2 - Company - Knowledge Base Governance]]: document hierarchy and change rules
-- Editorial Standards & Ethics (ATL-03): turns sections 5, 7 and 8 into detailed editorial rules
-- Brand Bible (ATL-02): turns section 9 into measurable craft standards
-- Copyright & Fair Use Manual (ATL-12): turns the rights commitment into practice
-- Sponsorship & Brand-Safety Policy (ATL-13.1): detailed sponsor rules
+- [Operating System](COM-002-operating-system.md): how the Charter is put into practice day to day
+- [Documentation Standard](COM-003-documentation-standard.md): document hierarchy and change rules
+- Editorial Standards & Ethics (RES-001): turns sections 5, 7 and 8 into detailed editorial rules
+- Brand Bible (BRD-001): turns section 9 into measurable craft standards
+- Copyright & Fair Use Manual (LGL-001): turns the rights commitment into practice
+- Sponsorship & Brand-Safety Policy (COM-008): detailed sponsor rules
 
 ## Future Improvements
 - Add an Arabic version of the Charter for Arabic-speaking staff and for public use (e.g. an "About" page).
 - Add a short public "Our Promises" text for the channel About section and video descriptions.
-- Revisit the 2036 vision at the first annual strategy review, once the Ten-Year Strategy (ATL-00.4) exists.
-- Decide on the policy for AI-generated narration and visuals in detail (in ATL-03 and ATL-02).
+- Revisit the 2036 vision at the first annual strategy review, once the Ten-Year Strategy (COM-006) exists.
+- Decide on the policy for AI-generated narration and visuals in detail (in RES-001 and BRD-001).
 
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-11-30 | 1.1 | CEO | Brought to COM-003 standard: new ID and file name, department and type fields, H1 format, relative links, ID references mapped to new scheme. No change to content | Repository v1.0 migration (minor: does not change what anyone does) |
 | 2026-11-30 | 1.0 | Founder | Approved | Founder sign-off |
 | 2026-11-30 | 0.9 | CEO | Initial version, submitted for Founder approval | Phase 1 foundation; based on the Founder's brief (mission, audience, language, production philosophy) |

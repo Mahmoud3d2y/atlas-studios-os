@@ -1,0 +1,20 @@
+# Atlas Studios OS — folder owners (COM-003 §2)
+# Each line maps a folder to its owner role. Until roles are filled, the Founder's account holds them.
+# When a role is hired, replace the account on that line with theirs.
+
+*                   @Mahmoud3d2y   # CEO (default)
+/company/           @Mahmoud3d2y   # CEO
+/organization/      @Mahmoud3d2y   # CEO
+/operations/        @Mahmoud3d2y   # Operations Manager
+/research/          @Mahmoud3d2y   # Editor-in-Chief
+/storytelling/      @Mahmoud3d2y   # Editor-in-Chief
+/production/        @Mahmoud3d2y   # Head of Production
+/post-production/   @Mahmoud3d2y   # Head of Production
+/brand/             @Mahmoud3d2y   # Creative Director
+/assets/            @Mahmoud3d2y   # Creative Director
+/distribution/      @Mahmoud3d2y   # Head of Growth
+/legal/             @Mahmoud3d2y   # Rights Manager
+/templates/         @Mahmoud3d2y   # Process owners
+/projects/          @Mahmoud3d2y   # Head of Production
+/archive/           @Mahmoud3d2y   # CEO
+/.github/           @Mahmoud3d2y   # CEO
