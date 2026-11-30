@@ -19,7 +19,7 @@ tags: [company, operating-system, cadence, decisions]
 
 > **Purpose.** Defines how Atlas Studios runs week to week: goals, operating rhythm, decision rights, communication and escalation. It puts the [Charter](COM-001-charter.md) into practice.
 > **Applies to.** All staff and freelancers.
-> **Not covered here** (to avoid duplication): roles → [Departments & Organization](../organization/ORG-001-departments-and-organization.md); detailed approvals → RACI & Approval Matrix (ORG-003) and Review & Approval Process (PRD-002); production steps → [Production Pipeline](../production/PRD-001-production-pipeline.md); KPI definitions → KPI Framework (DST-005).
+> **Not covered here** (to avoid duplication): roles → Departments & Organization (ORG-001); detailed approvals → RACI & Approval Matrix (ORG-003) and Review & Approval Process (PRD-002); production steps → Production Pipeline (PRD-001); KPI definitions → KPI Framework (DST-005).
 
 ## Contents
 1. [Operating Model at a Glance](#1-operating-model-at-a-glance)
@@ -75,7 +75,7 @@ Numeric targets are **not set in this document**. They are set each quarter in a
 ## 3. Capacity & Output Policy
 
 - **Starting output:** **2 long-form documentaries per month**, plus Shorts derived from each film.
-- **Rule for increasing output:** output may increase only after **three consecutive months** in which every film passed all gates on schedule and no film had a post-publish correction or rights strike. The CEO approves the increase and logs it in the [Decision Log](COM-005-decision-log.md).
+- **Rule for increasing output:** output may increase only after **three consecutive months** in which every film passed all gates on schedule and no film had a post-publish correction or rights strike. The CEO approves the increase and logs it in the Decision Log (COM-005).
 - **Rule for slipping:** if a film cannot pass a gate in time, the **publish date moves**, the standard does not. A missed slot is filled from the evergreen backlog (finished films held in reserve), never by rushing.
 - **Evergreen reserve:** target one finished, approved film in reserve at all times once the team allows it.
 
@@ -141,8 +141,8 @@ Numeric targets are **not set in this document**. They are set each quarter in a
 |---|---|---|---|
 | **L1 Operational** | Edit choices, scheduling within a week, Shorts selection | Task owner | Film folder / board |
 | **L2 Film** | Greenlight, script lock, title & thumbnail, final cut, publish date | Gate owner per ORG-003 / PRD-002 | Film approval record |
-| **L3 Company** | Process changes, quarterly targets, new formats, sponsors, hires, budget over plan | CEO | [Decision Log](COM-005-decision-log.md) |
-| **L4 Foundational** | Charter changes, company direction, legal/rights risk acceptance, partnerships that bind the brand | Founder | [Decision Log](COM-005-decision-log.md) |
+| **L3 Company** | Process changes, quarterly targets, new formats, sponsors, hires, budget over plan | CEO | Decision Log (COM-005) |
+| **L4 Foundational** | Charter changes, company direction, legal/rights risk acceptance, partnerships that bind the brand | Founder | Decision Log (COM-005) |
 
 The full who-approves-what table lives in the RACI & Approval Matrix (ORG-003). This document only sets the levels.
 
@@ -208,9 +208,9 @@ Anyone, at any level, may **stop a film from publishing** if they believe it con
 | [Documentation Standard](COM-003-documentation-standard.md) | Versioning, review cycle and audit rules referenced in §5 and §6 |
 
 ## Related Documents
-- [Decision Log](COM-005-decision-log.md): where L3/L4 decisions are recorded
-- [Departments & Organization](../organization/ORG-001-departments-and-organization.md) and RACI & Approval Matrix (ORG-003): who holds each role and approval
-- [Production Pipeline](../production/PRD-001-production-pipeline.md) and Review & Approval Process (PRD-002): how films move through gates
+- Decision Log (COM-005): where L3/L4 decisions are recorded
+- Departments & Organization (ORG-001) and RACI & Approval Matrix (ORG-003): who holds each role and approval
+- Production Pipeline (PRD-001) and Review & Approval Process (PRD-002): how films move through gates
 - KPI Framework (DST-005): exact definitions of every measure in §2
 
 ## Future Improvements

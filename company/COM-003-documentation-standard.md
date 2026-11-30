@@ -186,7 +186,7 @@ Format `MAJOR.MINOR`.
 
 - When in doubt, it is major.
 - Every version change adds a revision history line (§16).
-- Major changes are also recorded in the [Decision Log](COM-005-decision-log.md).
+- Major changes are also recorded in the Decision Log (COM-005).
 - Films in production follow the versions in force at their greenlight; a major change applies from their next stage gate.
 
 ## 8. Ownership & Approval
@@ -445,7 +445,7 @@ tags: []
 ## Related Documents
 - [Operating System](COM-002-operating-system.md): cadence in which reviews and audits happen
 - [Document Register](COM-004-document-register.md): every document, owner, status and version
-- [Decision Log](COM-005-decision-log.md) (planned): record of major changes
+- Decision Log (COM-005, planned): record of major changes
 - `CHANGELOG.md`: repository architecture versions
 
 ## Future Improvements
