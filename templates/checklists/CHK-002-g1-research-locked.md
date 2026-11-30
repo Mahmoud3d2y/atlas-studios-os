@@ -3,14 +3,14 @@ id: CHK-002
 title: G1 Research Locked Checklist
 department: Production Management
 type: checklist
-version: 1.0
+version: 2.0
 status: approved
 owner: Head of Production
 approver: Head of Production
 created: 2026-11-30
 last_reviewed: 2026-11-30
 next_review: 2027-03-01
-depends_on: [PRD-001, PRD-002, ORG-003]
+depends_on: [PRD-001, PRD-002, ORG-003, RES-002, RES-006]
 related: [PRD-006, PRD-007]
 tags: [checklist, gate, g1]
 ---
@@ -34,16 +34,23 @@ tags: [checklist, gate, g1]
 | Submission round | 1 / 2 / 3 (approved by HOP) / 4 (approved by EP) |
 
 ## 1. Pass Criteria
-- [ ] Every research question answered or explicitly marked open
+- [ ] Research package complete: all 21 items of RES-002 §7 present or marked N/A with reason
+- [ ] Every research question answered or explicitly marked open; 0 story-critical questions open
 - [ ] Timeline, people, numbers and quotes each sourced
-- [ ] Every source tiered (T1/T2/T3) and checked for independence
+- [ ] Every source tiered (T1/T2/T3), reliability-rated and checked for independence (RES-005, RES-006 §4)
+- [ ] Every claim meets the minimum evidence for its claim type (RES-006 §3)
 - [ ] Source credibility index 100 % (≥ 1 T1 or ≥ 2 independent T2 per claim; T3 never sole)
 - [ ] Research completeness 100 % for story-critical claims
 - [ ] Fact-Checker re-traced all story-critical claims and ≥ 25 % of all claims
 - [ ] Spot-check error rate ≤ 2 % and 0 errors in story-critical claims
-- [ ] Every claim has a status: verified, disputed, unverified or false
+- [ ] Every claim has a confidence level (A–X) and status; story-critical claims at A or B, or C with an EIC-approved presentation plan
+- [ ] Contradictions register complete; every contradiction classified (RES-002 R07)
+- [ ] Every myth or popular claim from the audience brief investigated with a verdict (RES-007)
+- [ ] Evidence rating (A–C; D fails) and confidence rating recorded in the package header
+- [ ] Every web source archived; citations in Atlas Citation Style (RES-002 §9)
 - [ ] Disputed claims show competing accounts; unverified claims marked 'do not state as fact'
-- [ ] Quotes carry original-language text, context and translator
+- [ ] Quotes carry original-language text, context and a qualified translator
+- [ ] AI use logged; no AI output used as a source (RES-002 §13)
 - [ ] Sensitive people (minors, victims, private individuals) flagged to the EIC
 - [ ] Visual and interview leads passed to the Archive Producer
 
@@ -85,4 +92,5 @@ tags: [checklist, gate, g1]
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-11-30 | 2.0 | CEO | Criteria aligned with the Research Bible: full package, claim-type minimums, confidence levels, contradictions, myths, ratings, citations, AI | DEC-009 |
 | 2026-11-30 | 1.0 | CEO | Initial version | Documentary Production System (DEC-008) |
