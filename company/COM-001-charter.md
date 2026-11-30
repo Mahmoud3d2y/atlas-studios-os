@@ -1,7 +1,9 @@
 ---
 id: COM-001
 title: Charter
-version: 1.0
+department: Company
+type: policy
+version: 1.1
 status: approved
 owner: CEO
 approver: Founder
@@ -10,15 +12,15 @@ last_reviewed: 2026-11-30
 next_review: 2027-03-01
 depends_on: []
 related: [COM-002, COM-003, RES-001, BRD-001]
-tags: [atlas-studios, company, charter, mission, values]
+tags: [company, charter, mission, values]
 ---
 
-# 00.1 — Company Charter
+# COM-001 — Company Charter
 
 > **Purpose.** The highest-level document of Atlas Studios. It states why the company exists, who it serves, what it believes and what it will never do. Every other document must be consistent with it.
 > **Applies to.** Everyone who works for or with Atlas Studios.
 
-## Table of Contents
+## Contents
 1. [Who We Are](#1-who-we-are)
 2. [Mission](#2-mission)
 3. [Vision (2036)](#3-vision-2036)
@@ -167,5 +169,6 @@ How each point is measured is defined in the Brand Bible (BRD-001), the Final QC
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-11-30 | 1.1 | CEO | Brought to COM-003 standard: new ID and file name, department and type fields, H1 format, relative links, ID references mapped to new scheme. No change to content | Repository v1.0 migration (minor: does not change what anyone does) |
 | 2026-11-30 | 1.0 | Founder | Approved | Founder sign-off |
 | 2026-11-30 | 0.9 | CEO | Initial version, submitted for Founder approval | Phase 1 foundation; based on the Founder's brief (mission, audience, language, production philosophy) |
