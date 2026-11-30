@@ -3,7 +3,7 @@ id: PRD-006
 title: Stage Manual
 department: Production Management
 type: manual
-version: 1.0
+version: 1.1
 status: approved
 owner: Head of Production
 approver: CEO
@@ -11,7 +11,7 @@ created: 2026-11-30
 last_reviewed: 2026-11-30
 next_review: 2027-03-01
 depends_on: [PRD-001, PRD-002, ORG-003, ORG-004]
-related: [PRD-007, PRD-008, DST-006, RES-002, STY-002, STY-003, PST-001, DST-001, LGL-001]
+related: [PRD-007, PRD-008, DST-006, RES-002, RES-005, RES-006, RES-007, STY-002, STY-003, PST-001, DST-001, LGL-001]
 tags: [production, stages, checklists, definition-of-done]
 ---
 
@@ -19,7 +19,7 @@ tags: [production, stages, checklists, definition-of-done]
 
 > **Purpose.** The working card for each of the 36 stages of the [Production Pipeline (PRD-001)](PRD-001-production-pipeline.md): why the stage exists, who owns it, what it needs and produces, the checklist, approvals, quality standards, common mistakes, failure conditions, definition of done, dependencies and KPIs.
 > **Applies to.** Everyone who works on a stage. Read your stage card before starting the stage, and again before handing off.
-> **Not covered here.** Craft detail (how to research, write, edit, mix) lives in the department manuals: RES-002, STY-002, STY-003, STY-004, PRD-004, PRD-005, PST-001 to PST-004, DST-001, DST-002, LGL-001. Where a manual is not yet written, the stage card is the standard until it is.
+> **Not covered here.** Craft detail (how to research, write, edit, mix) lives in the department manuals: RES-002 (with RES-005 to RES-007), STY-002, STY-003, STY-004, PRD-004, PRD-005, PST-001 to PST-004, DST-001, DST-002, LGL-001. Where a manual is not yet written, the stage card is the standard until it is.
 
 ## Contents
 1. [How to Use This Manual](#1-how-to-use-this-manual)
@@ -216,7 +216,7 @@ These apply to all 36 stages and are not repeated on each card.
 | **Owner** | A: Lead Researcher · R: Researcher(s) · C: Head Writer (story questions), Archive Producer (visual leads) |
 | **Required inputs** | Signed greenlight brief with research questions; Source Registry (RES-003, when written); access to archives, databases and press libraries. |
 | **Expected outputs** | `01-research/AS-NNNN-research-dossier.md` from [TPL-002](../templates/documents/TPL-002-research-dossier.md): timeline, people, places, matches and numbers, quotes with original language and context, context section, competing accounts, open questions, archive and interview leads. |
-| **Dependencies** | After: G0. Feeds: S06, S07, S14 (visual leads). Documents: RES-001, RES-002 (when written). |
+| **Dependencies** | After: G0. Feeds: S06, S07, S14 (visual leads). Documents: [RES-002](../research/RES-002-research-and-verification-bible.md) steps R02–R04, R06, R08; RES-001 (when written). |
 | **Approval requirements** | Lead Researcher accepts the dossier as complete before S06. |
 | **Quality standards** | Every entry has at least one source with tier and access date. Quotes carry the original language text and the source of the translation. Contemporary sources are sought for every key event. Each research question in the brief is answered or marked open. |
 | **KPIs** | Research completeness (% of research questions answered); source mix (% T1 sources); research cycle time. |
@@ -250,7 +250,7 @@ These apply to all 36 stages and are not repeated on each card.
 | **Owner** | A: Lead Researcher · R: Researcher, Fact-Checker · C: Editor-in-Chief (disputes) |
 | **Required inputs** | Research dossier; Source Registry; source tier definitions (below; RES-002 when written). |
 | **Expected outputs** | Source list in the dossier with tier for each source, independence notes (which sources derive from which), and any source added to or flagged in the Source Registry. |
-| **Dependencies** | After: S05. Feeds: S07. Documents: RES-002, RES-003 (when written), PRD-007 §3. |
+| **Dependencies** | After: S05. Feeds: S07. Documents: [RES-005](../research/RES-005-source-hierarchy-and-evidence-standard.md) (full source hierarchy), [RES-003](../research/RES-003-source-registry.md), RES-002 steps R05 and R07, PRD-007 §3. |
 | **Approval requirements** | Lead Researcher signs the source list. |
 | **Quality standards** | **Source tiers:** **T1 Primary**: official records, contemporaneous match reports and footage, court and federation documents, first-hand testimony on record. **T2 Reputable secondary**: established newspapers and broadcasters, books with citations, academic work. **T3 Unverified**: fan sites, social media, forums, uncited blogs, Wikipedia. **Source rule:** every claim needs ≥ 1 T1 source or ≥ 2 independent T2 sources; T3 is a lead, never evidence. |
 | **KPIs** | Source credibility index (PRD-007 §3); % of claims with T1 support; circular-sourcing incidents. |
@@ -280,7 +280,7 @@ These apply to all 36 stages and are not repeated on each card.
 | **Owner** | A: Editor-in-Chief (G1) · R: Fact-Checker · C: Lead Researcher |
 | **Required inputs** | Research dossier with tiered sources; claims register (every claim, its sources, its status). |
 | **Expected outputs** | Claims register with each claim marked **verified**, **disputed** (with the competing accounts), **unverified** (not to be used as fact) or **false**; spot-check record; [CHK-002](../templates/checklists/CHK-002-g1-research-locked.md). |
-| **Dependencies** | After: S06. Feeds: G1, then S08. Documents: RES-001, RES-002 (when written), ORG-003 §6 and §9. |
+| **Dependencies** | After: S06. Feeds: G1, then S08. Documents: [RES-006](../research/RES-006-fact-verification-and-confidence-framework.md) (verification procedure and confidence levels), [RES-007](../research/RES-007-myths-and-disputed-events.md), RES-002 steps R09–R11, ORG-003 §6 and §9. |
 | **Approval requirements** | **G1** per ORG-003: Fact-Checker's spot check signed; Editor-in-Chief approves. A "false" finding cannot be overridden. |
 | **Quality standards** | The Fact-Checker re-traces at least 25 % of claims to the original source, including **all** story-critical claims (those the film's premise or turn depends on). Research completeness 100 % for story-critical claims; source credibility index 100 %. |
 | **KPIs** | Spot-check error rate; first-pass G1 yield; claims changed after G1. |
@@ -470,7 +470,7 @@ These apply to all 36 stages and are not repeated on each card.
 | **Owner** | A: Editor-in-Chief (G2) · R: Fact-Checker · C: Lead Researcher, Head Writer |
 | **Required inputs** | Language-edited script with claim IDs; claims register. |
 | **Expected outputs** | `02-script/AS-NNNN-fact-check-log.md`: every sentence with a claim checked, status, and fix; implication check (does the sequence imply something untrue?); locked script; [CHK-003](../templates/checklists/CHK-003-g2-script-locked.md). |
-| **Dependencies** | After: S12. Feeds: G2, then S14–S20. Documents: RES-001, RES-002 (when written), COM-009 §6. |
+| **Dependencies** | After: S12. Feeds: G2, then S14–S20. Documents: [RES-006 §8](../research/RES-006-fact-verification-and-confidence-framework.md#8-verification-after-research-script-and-screen), COM-009 §6. |
 | **Approval requirements** | **G2** per ORG-003: Fact-Checker, Creative Director (tone) and Arabic Language Editor sign; Editor-in-Chief approves (EP if the EIC wrote the script). |
 | **Quality standards** | 100 % of factual sentences checked; 0 open Blocker or Major notes; implications checked as well as literal statements. |
 | **KPIs** | Script errors found at S13 (lower over time is good); errors found after G2 (target 0); first-pass G2 yield. |
@@ -1223,4 +1223,5 @@ Packaging work starts with the concept at G0 and runs as a parallel track (PRD-0
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-11-30 | 1.1 | CEO | Research stage cards (S05–S07, S13) now link to the Research Bible and its standards; no change to stage requirements (RES-005 keeps the same tiers and source rule) | DEC-009 |
 | 2026-11-30 | 1.0 | CEO | Initial version: 36 stage cards with purpose, owner, inputs, outputs, dependencies, approvals, quality standards, KPIs, checklist, common mistakes, failure conditions and definition of done | Founder brief "Documentary Production System" (2026-11-30); DEC-008 |

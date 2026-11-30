@@ -3,7 +3,7 @@ id: COM-004
 title: Document Register
 department: Company
 type: register
-version: 1.2
+version: 1.3
 status: approved
 owner: CEO
 approver: CEO
@@ -85,9 +85,12 @@ tags: [register, documentation]
 | ID | Title | Owner | Level | Phase | Status | Version | Next review |
 |---|---|---|---|---|---|---|---|
 | RES-001 | Editorial Standards & Ethics | Editor-in-Chief | 3 | 1 | planned | — | — |
-| RES-002 | Research & Fact-Checking Manual | Lead Researcher | 4 | 2 | planned | — | — |
-| RES-003 | Source Registry | Lead Researcher | 5 | 2 | planned | — | — |
+| RES-002 | [Research & Historical Verification Bible](../research/RES-002-research-and-verification-bible.md) | Lead Researcher | 4 | 1 | approved | 1.0 | 2027-03-01 |
+| RES-003 | [Source Registry](../research/RES-003-source-registry.md) | Lead Researcher | 5 | 1 | approved | 1.0 | 2027-03-01 |
 | RES-004 | Corrections Policy | Editor-in-Chief | 4 | 3 | planned | — | — |
+| RES-005 | [Source Hierarchy & Evidence Standard](../research/RES-005-source-hierarchy-and-evidence-standard.md) | Lead Researcher | 5 | 1 | approved | 1.0 | 2027-03-01 |
+| RES-006 | [Fact Verification & Confidence Framework](../research/RES-006-fact-verification-and-confidence-framework.md) | Lead Researcher | 5 | 1 | approved | 1.0 | 2027-03-01 |
+| RES-007 | [Myths & Disputed Events](../research/RES-007-myths-and-disputed-events.md) | Lead Researcher | 4 | 1 | approved | 1.0 | 2027-03-01 |
 
 ## 6. Storytelling (STY)
 
@@ -107,7 +110,7 @@ tags: [register, documentation]
 | PRD-003 | Final QC Standard | QA Lead | 5 | 2 | planned | — | — |
 | PRD-004 | Voiceover Manual | Narration Director | 4 | 2 | planned | — | — |
 | PRD-005 | Archive & Footage Sourcing | Head of Production | 4 | 2 | planned | — | — |
-| PRD-006 | [Stage Manual](../production/PRD-006-stage-manual.md) | Head of Production | 4 | 1 | approved | 1.0 | 2027-03-01 |
+| PRD-006 | [Stage Manual](../production/PRD-006-stage-manual.md) | Head of Production | 4 | 1 | approved | 1.1 | 2027-03-01 |
 | PRD-007 | [Production Metrics & KPIs](../production/PRD-007-production-metrics-and-kpis.md) | Head of Production | 5 | 1 | approved | 1.0 | 2027-03-01 |
 | PRD-008 | [AI & Automation in Production](../production/PRD-008-ai-and-automation-in-production.md) | Head of Production | 3 | 1 | approved | 1.0 | 2027-03-01 |
 
@@ -152,14 +155,15 @@ tags: [register, documentation]
 | ID | Title | Parent | Owner | Status | Version |
 |---|---|---|---|---|---|
 | TPL-001 | [Document Template](../templates/documents/TPL-001-document-template.md) | COM-003 | CEO | approved | 1.0 |
-| TPL-002 | [Research Dossier](../templates/documents/TPL-002-research-dossier.md) | PRD-006 (S05–S07) | Lead Researcher | approved | 1.0 |
+| TPL-002 | [Research Package (Dossier)](../templates/documents/TPL-002-research-dossier.md) | RES-002 | Lead Researcher | approved | 2.0 |
 | TPL-003 | [Review Notes](../templates/documents/TPL-003-review-notes.md) | PRD-002 | Head of Production | approved | 1.0 |
 | TPL-004 | [Revision Log](../templates/documents/TPL-004-revision-log.md) | PRD-002 | Head of Production | approved | 1.0 |
 | TPL-005 | [Storyboard & Visual Plan](../templates/documents/TPL-005-storyboard-and-visual-plan.md) | PRD-006 (S16) | Visual Director | approved | 1.0 |
 | TPL-006 | [Performance Report](../templates/documents/TPL-006-performance-report.md) | DST-006 | Head of Growth | approved | 1.0 |
 | TPL-007 | [Post-Mortem Report](../templates/documents/TPL-007-post-mortem-report.md) | DST-006 | Head of Growth | approved | 1.0 |
+| TPL-008 | [Myth Investigation Record](../templates/documents/TPL-008-myth-investigation-record.md) | RES-007 | Lead Researcher | approved | 1.0 |
 | CHK-001 | [G0 Greenlight Checklist](../templates/checklists/CHK-001-g0-greenlight.md) | PRD-001 | Head of Production | approved | 1.0 |
-| CHK-002 | [G1 Research Locked Checklist](../templates/checklists/CHK-002-g1-research-locked.md) | PRD-001 | Head of Production | approved | 1.0 |
+| CHK-002 | [G1 Research Locked Checklist](../templates/checklists/CHK-002-g1-research-locked.md) | PRD-001 | Head of Production | approved | 2.0 |
 | CHK-003 | [G2 Script Locked Checklist](../templates/checklists/CHK-003-g2-script-locked.md) | PRD-001 | Head of Production | approved | 1.0 |
 | CHK-004 | [G3 Edit-Ready Checklist](../templates/checklists/CHK-004-g3-edit-ready.md) | PRD-001 | Head of Production | approved | 1.0 |
 | CHK-005 | [G4 Rough Cut Checklist](../templates/checklists/CHK-005-g4-rough-cut.md) | PRD-001 | Head of Production | approved | 1.0 |
@@ -219,6 +223,7 @@ Before Repository v1.0, documents used `ATL-NN` IDs. Any old reference maps as f
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-11-30 | 1.3 | CEO | Research Bible: RES-002 retitled "Research & Historical Verification Bible" and approved (moved to phase 1); RES-003 approved; new RES-005, RES-006, RES-007, TPL-008; TPL-002 2.0, CHK-002 2.0, PRD-006 1.1 | DEC-009 |
 | 2026-11-30 | 1.2 | CEO | Documentary Production System: PRD-001, PRD-002, DST-006 approved (DST-006 moved to phase 1); new PRD-006 Stage Manual, PRD-007 Production Metrics & KPIs, PRD-008 AI & Automation in Production; TPL-002 to TPL-007; CHK-001 to CHK-009; ORG-003 2.0, ORG-004 2.0, ORG-002 1.1 | DEC-008 |
 | 2026-11-30 | 1.1 | CEO | Added COM-009, COM-010, COM-011 (planned), ORG-004; COM-005 and ORG-001 to ORG-004 approved; COM-001 2.0; owners of planned documents reassigned to department heads per ORG-001 | Organizational blueprint (DEC-007) |
 | 2026-11-30 | 1.0 | CEO | Initial register with department IDs, archive and migration map | Split from former Knowledge Base Governance (repository audit R8) |

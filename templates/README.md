@@ -14,12 +14,13 @@
 | ID | Title | Parent | Status |
 |---|---|---|---|
 | TPL-001 | [Document Template](documents/TPL-001-document-template.md) | COM-003 | approved |
-| TPL-002 | [Research Dossier](documents/TPL-002-research-dossier.md) | PRD-006 | approved |
+| TPL-002 | [Research Package (Dossier)](documents/TPL-002-research-dossier.md) | RES-002 | approved |
 | TPL-003 | [Review Notes](documents/TPL-003-review-notes.md) | PRD-002 | approved |
 | TPL-004 | [Revision Log](documents/TPL-004-revision-log.md) | PRD-002 | approved |
 | TPL-005 | [Storyboard & Visual Plan](documents/TPL-005-storyboard-and-visual-plan.md) | PRD-006 | approved |
 | TPL-006 | [Performance Report](documents/TPL-006-performance-report.md) | DST-006 | approved |
 | TPL-007 | [Post-Mortem Report](documents/TPL-007-post-mortem-report.md) | DST-006 | approved |
+| TPL-008 | [Myth Investigation Record](documents/TPL-008-myth-investigation-record.md) | RES-007 | approved |
 | CHK-001 | [G0 Greenlight](checklists/CHK-001-g0-greenlight.md) | PRD-001 | approved |
 | CHK-002 | [G1 Research Locked](checklists/CHK-002-g1-research-locked.md) | PRD-001 | approved |
 | CHK-003 | [G2 Script Locked](checklists/CHK-003-g2-script-locked.md) | PRD-001 | approved |
