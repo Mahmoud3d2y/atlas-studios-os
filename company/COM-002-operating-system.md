@@ -3,7 +3,7 @@ id: COM-002
 title: Operating System
 department: Company
 type: process
-version: 1.1
+version: 1.2
 status: approved
 owner: CEO
 approver: Founder
@@ -19,7 +19,7 @@ tags: [company, operating-system, cadence, decisions]
 
 > **Purpose.** Defines how Atlas Studios runs week to week: goals, operating rhythm, decision rights, communication and escalation. It puts the [Charter](COM-001-charter.md) into practice.
 > **Applies to.** All staff and freelancers.
-> **Not covered here** (to avoid duplication): roles → Departments & Organization (ORG-001); detailed approvals → RACI & Approval Matrix (ORG-003) and Review & Approval Process (PRD-002); production steps → Production Pipeline (PRD-001); KPI definitions → KPI Framework (DST-005).
+> **Not covered here** (to avoid duplication): roles → [Departments & Organization](../organization/ORG-001-departments-and-organization.md); detailed approvals → [RACI & Approval Matrix](../organization/ORG-003-raci-and-approval-matrix.md) and Review & Approval Process (PRD-002); production steps → Production Pipeline (PRD-001); KPI definitions → KPI Framework (DST-005).
 
 ## Contents
 1. [Operating Model at a Glance](#1-operating-model-at-a-glance)
@@ -75,7 +75,7 @@ Numeric targets are **not set in this document**. They are set each quarter in a
 ## 3. Capacity & Output Policy
 
 - **Starting output:** **2 long-form documentaries per month**, plus Shorts derived from each film.
-- **Rule for increasing output:** output may increase only after **three consecutive months** in which every film passed all gates on schedule and no film had a post-publish correction or rights strike. The CEO approves the increase and logs it in the Decision Log (COM-005).
+- **Rule for increasing output:** output may increase only after **three consecutive months** in which every film passed all gates on schedule and no film had a post-publish correction or rights strike. The CEO approves the increase and logs it in the [Decision Log](COM-005-decision-log.md).
 - **Rule for slipping:** if a film cannot pass a gate in time, the **publish date moves**, the standard does not. A missed slot is filled from the evergreen backlog (finished films held in reserve), never by rushing.
 - **Evergreen reserve:** target one finished, approved film in reserve at all times once the team allows it.
 
@@ -99,6 +99,7 @@ Numeric targets are **not set in this document**. They are set each quarter in a
 | Day | Meeting (max length) | Chair | Output |
 |---|---|---|---|
 | Sunday | **Pipeline review** (30 min) | Head of Production | Every film's gate status confirmed; blockers given an owner and date |
+| Sunday | **Leadership sync** (30 min, after pipeline review) | CEO | Cross-department blockers resolved; L3 decisions queued (ORG-004 §3.1) |
 | Tuesday | **Story & packaging room** (45 min) | Editor-in-Chief | Ideas scored for greenlight; titles and thumbnails reviewed for upcoming films |
 | Thursday | **Audience review** (30 min) | Head of Growth | Post-mortems of recent releases; lessons logged |
 
@@ -141,10 +142,10 @@ Numeric targets are **not set in this document**. They are set each quarter in a
 |---|---|---|---|
 | **L1 Operational** | Edit choices, scheduling within a week, Shorts selection | Task owner | Film folder / board |
 | **L2 Film** | Greenlight, script lock, title & thumbnail, final cut, publish date | Gate owner per ORG-003 / PRD-002 | Film approval record |
-| **L3 Company** | Process changes, quarterly targets, new formats, sponsors, hires, budget over plan | CEO | Decision Log (COM-005) |
-| **L4 Foundational** | Charter changes, company direction, legal/rights risk acceptance, partnerships that bind the brand | Founder | Decision Log (COM-005) |
+| **L3 Company** | Process changes, quarterly targets, new formats, sponsors, hires, budget over plan | CEO | [Decision Log](COM-005-decision-log.md) |
+| **L4 Foundational** | Charter changes, company direction, legal/rights risk acceptance, partnerships that bind the brand | Founder | [Decision Log](COM-005-decision-log.md) |
 
-The full who-approves-what table lives in the RACI & Approval Matrix (ORG-003). This document only sets the levels.
+The full who-approves-what table lives in the [RACI & Approval Matrix](../organization/ORG-003-raci-and-approval-matrix.md). This document only sets the levels.
 
 ### 6.3 How an L3/L4 decision is made
 1. Owner writes a one-page **decision record** (template to be issued as a TPL document): problem, options, recommendation, risks, Charter impact.
@@ -208,8 +209,8 @@ Anyone, at any level, may **stop a film from publishing** if they believe it con
 | [Documentation Standard](COM-003-documentation-standard.md) | Versioning, review cycle and audit rules referenced in §5 and §6 |
 
 ## Related Documents
-- Decision Log (COM-005): where L3/L4 decisions are recorded
-- Departments & Organization (ORG-001) and RACI & Approval Matrix (ORG-003): who holds each role and approval
+- [Decision Log](COM-005-decision-log.md): where L3/L4 decisions are recorded
+- [Departments & Organization](../organization/ORG-001-departments-and-organization.md) and [RACI & Approval Matrix](../organization/ORG-003-raci-and-approval-matrix.md): who holds each role and approval
 - Production Pipeline (PRD-001) and Review & Approval Process (PRD-002): how films move through gates
 - KPI Framework (DST-005): exact definitions of every measure in §2
 
@@ -223,6 +224,7 @@ Anyone, at any level, may **stop a film from publishing** if they believe it con
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-11-30 | 1.2 | CEO | §5.2: added weekly Leadership sync; links to new ORG documents and Decision Log. Change group (Workflow) checked with ORG-001, ORG-003, ORG-004 | Organizational blueprint (DEC-007) |
 | 2026-11-30 | 1.1 | Founder | Approval confirmed under COM-003 (Level 2, approver Founder) | Repository v1.0 freeze |
 | 2026-11-30 | 1.1 | CEO | Brought to COM-003 standard: new ID and file name, department and type fields, H1 format, relative links, ID references mapped to new scheme. Fixed references to quarter goal notes, decision record template and project IDs | Repository v1.0 migration (minor: does not change what anyone does) |
 | 2026-11-30 | 1.0 | CEO | Full rewrite to the governance standard: GCC focus and AST time zone; balanced scorecard replaces fixed targets; output set to 2 films/month with a scale-up rule; decision levels L1–L4 and right to stop; escalation table; operating risks. Role details, RACI and QC checklist moved out to ORG-001, ORG-003 and PRD-003 | Align with the approved Charter and the Founder's brief; remove duplication |
