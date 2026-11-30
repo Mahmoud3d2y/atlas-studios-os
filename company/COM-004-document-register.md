@@ -3,7 +3,7 @@ id: COM-004
 title: Document Register
 department: Company
 type: register
-version: 1.1
+version: 1.2
 status: approved
 owner: CEO
 approver: CEO
@@ -66,9 +66,9 @@ tags: [register, documentation]
 | ID | Title | Owner | Level | Phase | Status | Version | Next review |
 |---|---|---|---|---|---|---|---|
 | ORG-001 | [Departments & Organization](../organization/ORG-001-departments-and-organization.md) | CEO | 4 | 1 | approved | 1.0 | 2027-03-01 |
-| ORG-002 | [Role Cards](../organization/ORG-002-role-cards.md) | CEO | 4 | 1 | approved | 1.0 | 2027-03-01 |
-| ORG-003 | [RACI & Approval Matrix](../organization/ORG-003-raci-and-approval-matrix.md) | CEO | 4 | 1 | approved | 1.0 | 2027-03-01 |
-| ORG-004 | [Communication & Collaboration System](../organization/ORG-004-communication-and-collaboration.md) | CEO | 4 | 1 | approved | 1.0 | 2027-03-01 |
+| ORG-002 | [Role Cards](../organization/ORG-002-role-cards.md) | CEO | 4 | 1 | approved | 1.1 | 2027-03-01 |
+| ORG-003 | [RACI & Approval Matrix](../organization/ORG-003-raci-and-approval-matrix.md) | CEO | 4 | 1 | approved | 2.0 | 2027-03-01 |
+| ORG-004 | [Communication & Collaboration System](../organization/ORG-004-communication-and-collaboration.md) | CEO | 4 | 1 | approved | 2.0 | 2027-03-01 |
 
 ## 4. Operations (OPS)
 
@@ -102,11 +102,14 @@ tags: [register, documentation]
 
 | ID | Title | Owner | Level | Phase | Status | Version | Next review |
 |---|---|---|---|---|---|---|---|
-| PRD-001 | Production Pipeline | Head of Production | 4 | 1 | planned | — | — |
-| PRD-002 | Review & Approval Process | Head of Production | 4 | 1 | planned | — | — |
+| PRD-001 | [Production Pipeline](../production/PRD-001-production-pipeline.md) | Head of Production | 4 | 1 | approved | 1.0 | 2027-03-01 |
+| PRD-002 | [Review & Approval Process](../production/PRD-002-review-and-approval-process.md) | Head of Production | 4 | 1 | approved | 1.0 | 2027-03-01 |
 | PRD-003 | Final QC Standard | QA Lead | 5 | 2 | planned | — | — |
 | PRD-004 | Voiceover Manual | Narration Director | 4 | 2 | planned | — | — |
 | PRD-005 | Archive & Footage Sourcing | Head of Production | 4 | 2 | planned | — | — |
+| PRD-006 | [Stage Manual](../production/PRD-006-stage-manual.md) | Head of Production | 4 | 1 | approved | 1.0 | 2027-03-01 |
+| PRD-007 | [Production Metrics & KPIs](../production/PRD-007-production-metrics-and-kpis.md) | Head of Production | 5 | 1 | approved | 1.0 | 2027-03-01 |
+| PRD-008 | [AI & Automation in Production](../production/PRD-008-ai-and-automation-in-production.md) | Head of Production | 3 | 1 | approved | 1.0 | 2027-03-01 |
 
 ## 8. Post-Production (PST)
 
@@ -134,7 +137,7 @@ tags: [register, documentation]
 | DST-003 | Shorts & Social | Head of Growth | 4 | 3 | planned | — | — |
 | DST-004 | Community Management | Head of Growth | 4 | 3 | planned | — | — |
 | DST-005 | KPI Framework | Head of Growth | 4 | 3 | planned | — | — |
-| DST-006 | Post-Mortem Process | Head of Growth | 4 | 3 | planned | — | — |
+| DST-006 | [Post-Mortem Process](../distribution/DST-006-post-mortem-process.md) | Head of Growth | 4 | 1 | approved | 1.0 | 2027-03-01 |
 
 ## 11. Legal (LGL)
 
@@ -149,6 +152,21 @@ tags: [register, documentation]
 | ID | Title | Parent | Owner | Status | Version |
 |---|---|---|---|---|---|
 | TPL-001 | [Document Template](../templates/documents/TPL-001-document-template.md) | COM-003 | CEO | approved | 1.0 |
+| TPL-002 | [Research Dossier](../templates/documents/TPL-002-research-dossier.md) | PRD-006 (S05–S07) | Lead Researcher | approved | 1.0 |
+| TPL-003 | [Review Notes](../templates/documents/TPL-003-review-notes.md) | PRD-002 | Head of Production | approved | 1.0 |
+| TPL-004 | [Revision Log](../templates/documents/TPL-004-revision-log.md) | PRD-002 | Head of Production | approved | 1.0 |
+| TPL-005 | [Storyboard & Visual Plan](../templates/documents/TPL-005-storyboard-and-visual-plan.md) | PRD-006 (S16) | Visual Director | approved | 1.0 |
+| TPL-006 | [Performance Report](../templates/documents/TPL-006-performance-report.md) | DST-006 | Head of Growth | approved | 1.0 |
+| TPL-007 | [Post-Mortem Report](../templates/documents/TPL-007-post-mortem-report.md) | DST-006 | Head of Growth | approved | 1.0 |
+| CHK-001 | [G0 Greenlight Checklist](../templates/checklists/CHK-001-g0-greenlight.md) | PRD-001 | Head of Production | approved | 1.0 |
+| CHK-002 | [G1 Research Locked Checklist](../templates/checklists/CHK-002-g1-research-locked.md) | PRD-001 | Head of Production | approved | 1.0 |
+| CHK-003 | [G2 Script Locked Checklist](../templates/checklists/CHK-003-g2-script-locked.md) | PRD-001 | Head of Production | approved | 1.0 |
+| CHK-004 | [G3 Edit-Ready Checklist](../templates/checklists/CHK-004-g3-edit-ready.md) | PRD-001 | Head of Production | approved | 1.0 |
+| CHK-005 | [G4 Rough Cut Checklist](../templates/checklists/CHK-005-g4-rough-cut.md) | PRD-001 | Head of Production | approved | 1.0 |
+| CHK-006 | [G5 Final Cut & Rights Checklist](../templates/checklists/CHK-006-g5-final-cut.md) | PRD-001 | Head of Production | approved | 1.0 |
+| CHK-007 | [G6 Release Approval Checklist](../templates/checklists/CHK-007-g6-release-approval.md) | PRD-001 | Head of Production | approved | 1.0 |
+| CHK-008 | [G7 Published Checklist](../templates/checklists/CHK-008-g7-published.md) | PRD-001 | Head of Production | approved | 1.0 |
+| CHK-009 | [G8 Closed Checklist](../templates/checklists/CHK-009-g8-closed.md) | PRD-001 | Head of Production | approved | 1.0 |
 
 Further templates and checklists are issued with the document they serve.
 
@@ -201,5 +219,6 @@ Before Repository v1.0, documents used `ATL-NN` IDs. Any old reference maps as f
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-11-30 | 1.2 | CEO | Documentary Production System: PRD-001, PRD-002, DST-006 approved (DST-006 moved to phase 1); new PRD-006 Stage Manual, PRD-007 Production Metrics & KPIs, PRD-008 AI & Automation in Production; TPL-002 to TPL-007; CHK-001 to CHK-009; ORG-003 2.0, ORG-004 2.0, ORG-002 1.1 | DEC-008 |
 | 2026-11-30 | 1.1 | CEO | Added COM-009, COM-010, COM-011 (planned), ORG-004; COM-005 and ORG-001 to ORG-004 approved; COM-001 2.0; owners of planned documents reassigned to department heads per ORG-001 | Organizational blueprint (DEC-007) |
 | 2026-11-30 | 1.0 | CEO | Initial register with department IDs, archive and migration map | Split from former Knowledge Base Governance (repository audit R8) |

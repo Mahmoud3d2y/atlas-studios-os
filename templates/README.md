@@ -14,5 +14,20 @@
 | ID | Title | Parent | Status |
 |---|---|---|---|
 | TPL-001 | [Document Template](documents/TPL-001-document-template.md) | COM-003 | approved |
+| TPL-002 | [Research Dossier](documents/TPL-002-research-dossier.md) | PRD-006 | approved |
+| TPL-003 | [Review Notes](documents/TPL-003-review-notes.md) | PRD-002 | approved |
+| TPL-004 | [Revision Log](documents/TPL-004-revision-log.md) | PRD-002 | approved |
+| TPL-005 | [Storyboard & Visual Plan](documents/TPL-005-storyboard-and-visual-plan.md) | PRD-006 | approved |
+| TPL-006 | [Performance Report](documents/TPL-006-performance-report.md) | DST-006 | approved |
+| TPL-007 | [Post-Mortem Report](documents/TPL-007-post-mortem-report.md) | DST-006 | approved |
+| CHK-001 | [G0 Greenlight](checklists/CHK-001-g0-greenlight.md) | PRD-001 | approved |
+| CHK-002 | [G1 Research Locked](checklists/CHK-002-g1-research-locked.md) | PRD-001 | approved |
+| CHK-003 | [G2 Script Locked](checklists/CHK-003-g2-script-locked.md) | PRD-001 | approved |
+| CHK-004 | [G3 Edit-Ready](checklists/CHK-004-g3-edit-ready.md) | PRD-001 | approved |
+| CHK-005 | [G4 Rough Cut](checklists/CHK-005-g4-rough-cut.md) | PRD-001 | approved |
+| CHK-006 | [G5 Final Cut & Rights](checklists/CHK-006-g5-final-cut.md) | PRD-001 | approved |
+| CHK-007 | [G6 Release Approval](checklists/CHK-007-g6-release-approval.md) | PRD-001 | approved |
+| CHK-008 | [G7 Published](checklists/CHK-008-g7-published.md) | PRD-001 | approved |
+| CHK-009 | [G8 Closed](checklists/CHK-009-g8-closed.md) | PRD-001 | approved |
 
 IDs are issued in the [Document Register](../company/COM-004-document-register.md).

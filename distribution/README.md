@@ -12,6 +12,8 @@ Film-specific publish records (`projects/`).
 ## Documents
 | ID | Title | Status |
 |---|---|---|
-| — | No documents yet; see the [Document Register](../company/COM-004-document-register.md) for planned IDs | — |
+| DST-006 | [Post-Mortem Process](DST-006-post-mortem-process.md): day 7/28/90 reviews, lessons, knowledge base updates | approved 1.0 |
+
+Planned: DST-001 to DST-005 ([Document Register](../company/COM-004-document-register.md)).
 
 *Update this index in the same commit as any document added, versioned or archived here.*
