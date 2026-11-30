@@ -3,7 +3,7 @@ id: README
 title: Atlas Studios OS — Homepage
 department: Company
 type: readme
-version: 2.0
+version: 2.1
 status: approved
 owner: CEO
 approver: CEO
@@ -19,7 +19,7 @@ tags: [readme, homepage]
 
 **The operating system of Atlas Studios (أطلس ستوديوز)**, a premium media company producing Arabic-language football documentaries.
 
-> **Quality** before quantity · **Truth** before speed · **Story** before information · **Emotion** before statistics · **History** before opinion
+> **Quality** before quantity · **Truth** before speed · **Story** before information · **Emotion** before statistics · **History** before opinion · **Professionalism** before convenience
 >
 > *Views are important. Trust is more important.*
 
@@ -71,14 +71,20 @@ This repository *is* the company. If a rule, process or decision is not here, it
 |---|---|---|---|
 | 1 | [COM-001 Charter](company/COM-001-charter.md) | Mission, values, promises, what we never do | 10 min |
 | 2 | [COM-002 Operating System](company/COM-002-operating-system.md) | Cadence, decision levels, escalation | 15 min |
-| 3 | [COM-003 Documentation Standard](company/COM-003-documentation-standard.md) | How every document is written and changed | 20 min |
+| 3 | [ORG-001 Departments & Organization](organization/ORG-001-departments-and-organization.md) | Departments, hierarchy, who decides what | 25 min |
+| 4 | [ORG-002 Role Cards](organization/ORG-002-role-cards.md) | Your role: duties, authority, escalation | 10 min |
+| 5 | [COM-003 Documentation Standard](company/COM-003-documentation-standard.md) | How every document is written and changed | 20 min |
 
 **I want to…**
 
 | I want to… | Go to |
 |---|---|
 | Understand why we make the choices we make | [Charter](company/COM-001-charter.md) |
-| Know who decides something, or escalate a problem | [Operating System §6–7](company/COM-002-operating-system.md#6-decision-making) |
+| Know who decides or approves something | [ORG-003 RACI & Approval Matrix](organization/ORG-003-raci-and-approval-matrix.md) |
+| Weigh truth vs story vs data in a decision | [COM-009 Decision Framework](company/COM-009-decision-framework.md) |
+| Run a review, give feedback or resolve a disagreement | [ORG-004 Communication & Collaboration](organization/ORG-004-communication-and-collaboration.md) |
+| Escalate a problem | [Operating System §7](company/COM-002-operating-system.md#7-escalation) |
+| Propose an improvement | [COM-010 Governance & Continuous Improvement](company/COM-010-governance-and-continuous-improvement.md#5-atlas-improvement-proposals-aip) |
 | Find any document, its owner or status | [Document Register](company/COM-004-document-register.md) |
 | Write or change a document | [Documentation Standard](company/COM-003-documentation-standard.md) · [TPL-001 template](templates/documents/TPL-001-document-template.md) |
 | Start a new documentary | [`templates/project/`](templates/project/AS-0000-template/README.md) · [projects/](projects/README.md) |
@@ -96,7 +102,7 @@ This repository *is* the company. If a rule, process or decision is not here, it
 | Folder | Code | Contains | Owner |
 |---|---|---|---|
 | [`company/`](company/README.md) | COM | Charter, operating system, standard, register, decision log, strategy, policies | CEO |
-| [`organization/`](organization/README.md) | ORG | Departments, role cards, RACI & approvals | CEO |
+| [`organization/`](organization/README.md) | ORG | Departments, role cards, RACI & approvals, communication system | CEO |
 | [`operations/`](operations/README.md) | OPS | Finance, hiring, freelancers, tools, security | Operations Manager |
 | [`research/`](research/README.md) | RES | Editorial standards & ethics, fact-checking, sources, corrections | Editor-in-Chief |
 | [`storytelling/`](storytelling/README.md) | STY | Idea evaluation, story structure, scriptwriting, Arabic style | Editor-in-Chief |
@@ -199,6 +205,7 @@ This repository is **private** and holds internal company information. Do not sh
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-11-30 | 2.1 | CEO | Navigation updated for ORG-001 to ORG-004, COM-009, COM-010; sixth priority added to tagline | Organizational blueprint (DEC-007) |
 | 2026-11-30 | 2.0 | CEO | Redesigned as the company homepage: philosophy, navigation guide by task, folder owners and codes, standards summary, lifecycle, document and repository versioning, contribution workflow; removed duplicated progress table (now in COM-004) | Repository audit v1 and Founder brief; new structure for Repository v1.0 |
 | 2026-11-30 | 1.0 | CEO | Full front page | Founder asked for README first |
 | 2026-11-30 | 0.1 | CEO | Short folder overview | Initial reorganization |
