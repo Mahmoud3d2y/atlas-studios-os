@@ -1,25 +1,27 @@
 ---
 id: COM-002
 title: Operating System
-version: 1.0
+department: Company
+type: process
+version: 1.1
 status: approved
 owner: CEO
-approver: CEO
+approver: Founder
 created: 2026-11-30
 last_reviewed: 2026-11-30
 next_review: 2027-03-01
 depends_on: [COM-001, COM-003]
 related: [COM-005, ORG-001, ORG-003, PRD-001, PRD-002, DST-005]
-tags: [atlas-studios, company, operating-system, cadence, decisions]
+tags: [company, operating-system, cadence, decisions]
 ---
 
-# 00 — Company Operating System
+# COM-002 — Company Operating System
 
 > **Purpose.** Defines how Atlas Studios runs week to week: goals, operating rhythm, decision rights, communication and escalation. It puts the [Charter](COM-001-charter.md) into practice.
 > **Applies to.** All staff and freelancers.
 > **Not covered here** (to avoid duplication): roles → [Departments & Organization](../organization/ORG-001-departments-and-organization.md); detailed approvals → RACI & Approval Matrix (ORG-003) and Review & Approval Process (PRD-002); production steps → [Production Pipeline](../production/PRD-001-production-pipeline.md); KPI definitions → KPI Framework (DST-005).
 
-## Table of Contents
+## Contents
 1. [Operating Model at a Glance](#1-operating-model-at-a-glance)
 2. [Goals & Measures](#2-goals--measures)
 3. [Capacity & Output Policy](#3-capacity--output-policy)
@@ -68,7 +70,7 @@ Each quarter we set targets in five areas. No area may be sacrificed to hit anot
 | **Rights** | Copyright claims; strikes (target 0, always); claims resolved within 72h | Business survival |
 | **Business** | Revenue (ads + sponsorship); cost per film; months of runway | Long-term independence |
 
-Numeric targets are **not set in this document**. They are set each quarter in the quarter note (e.g. `company/Q1 2027 - Goals.md`) using the definitions in the KPI Framework (DST-005). Until we have three months of data, targets are labelled as assumptions.
+Numeric targets are **not set in this document**. They are set each quarter in a quarterly goals document in `company/` (ID issued via the [Document Register](COM-004-document-register.md)) using the definitions in the KPI Framework (DST-005). Until we have three months of data, targets are labelled as assumptions.
 
 ## 3. Capacity & Output Policy
 
@@ -145,7 +147,7 @@ Numeric targets are **not set in this document**. They are set each quarter in t
 The full who-approves-what table lives in the RACI & Approval Matrix (ORG-003). This document only sets the levels.
 
 ### 6.3 How an L3/L4 decision is made
-1. Owner writes a one-page **decision record** (template TPL-09 once built): problem, options, recommendation, risks, Charter impact.
+1. Owner writes a one-page **decision record** (template to be issued as a TPL document): problem, options, recommendation, risks, Charter impact.
 2. Consulted people comment within 2 working days.
 3. Decider decides and states the reason.
 4. Entry added to the Decision Log; affected documents updated within one week (versioned per [Documentation Standard](COM-003-documentation-standard.md)).
@@ -170,7 +172,7 @@ Anyone, at any level, may **stop a film from publishing** if they believe it con
 |---|---|---|
 | **This knowledge base** (`atlas-studios-os`) | Policies, processes, standards, decisions | Daily chat |
 | **Production board** | Status of every film, owner, gate dates | Discussions |
-| **Film folder** (`projects/AS-YYYY-NNN …`) | Research dossier, scripts, approvals, post-mortem | Raw footage |
+| **Film folder** (`projects/AS-NNNN-short-slug/`) | Research dossier, scripts, approvals, post-mortem | Raw footage |
 | **Shared drive** | Raw footage, project files, exports, licences | Policies |
 | **Team channel** | Quick questions, check-ins, announcements | Decisions (record them in the log) |
 
@@ -214,12 +216,13 @@ Anyone, at any level, may **stop a film from publishing** if they believe it con
 ## Future Improvements
 - Set the first quarterly targets after three months of channel data (Q1 2027).
 - Choose and document the production board tool (Notion, Trello or other) in Tools, Files & Asset Management (OPS-004).
-- Build the decision record template (TPL-09) and meeting notes template.
+- Build the decision record template and meeting notes template (TPL series).
 - Review the Sunday–Thursday week once the team has members outside Saudi Arabia.
 - Add an incident-response playbook for public backlash once the Editorial Standards are approved.
 
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-11-30 | 1.1 | CEO | Brought to COM-003 standard: new ID and file name, department and type fields, H1 format, relative links, ID references mapped to new scheme. Fixed references to quarter goal notes, decision record template and project IDs | Repository v1.0 migration (minor: does not change what anyone does) |
 | 2026-11-30 | 1.0 | CEO | Full rewrite to the governance standard: GCC focus and AST time zone; balanced scorecard replaces fixed targets; output set to 2 films/month with a scale-up rule; decision levels L1–L4 and right to stop; escalation table; operating risks. Role details, RACI and QC checklist moved out to ORG-001, ORG-003 and PRD-003 | Align with the approved Charter and the Founder's brief; remove duplication |
 | 2026-11-30 | 0.1 | CEO | First draft (pre-governance) | Initial request |
