@@ -3,14 +3,14 @@ id: CHK-003
 title: G2 Script Locked Checklist
 department: Production Management
 type: checklist
-version: 1.0
+version: 2.0
 status: approved
 owner: Head of Production
 approver: Head of Production
 created: 2026-11-30
 last_reviewed: 2026-11-30
 next_review: 2027-03-01
-depends_on: [PRD-001, PRD-002, ORG-003]
+depends_on: [PRD-001, PRD-002, ORG-003, STY-003]
 related: [PRD-006, PRD-007]
 tags: [checklist, gate, g2]
 ---
@@ -39,6 +39,8 @@ tags: [checklist, gate, g2]
 - [ ] Hook within 30 s matches the packaging promise; longest flat stretch ≤ 90 s
 - [ ] Every factual sentence in the script carries a claim ID (S10)
 - [ ] Table read held and notes filed (S11)
+- [ ] Story Quality Review passed on the final draft ([CHK-010](CHK-010-story-quality-review.md)): historical integrity pass, six-dimension average ≥ 4.0, none below 3
+- [ ] Script in the TPL-009 format with spine, loop ledger, emotional map and scene cards
 - [ ] Narrative strength ≥ 4.0 and emotional pacing ≥ 4.0, no sub-criterion at 1 (PRD-007 §4–§5)
 - [ ] Fairness test passed for every dispute
 - [ ] Language edit signed; pronunciation sheet complete (S12)
@@ -89,4 +91,5 @@ tags: [checklist, gate, g2]
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-11-30 | 2.0 | CEO | Added Story Quality Review pass and script format criteria | DEC-010 |
 | 2026-11-30 | 1.0 | CEO | Initial version | Documentary Production System (DEC-008) |
