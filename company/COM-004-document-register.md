@@ -3,7 +3,7 @@ id: COM-004
 title: Document Register
 department: Company
 type: register
-version: 1.0
+version: 1.1
 status: approved
 owner: CEO
 approver: CEO
@@ -49,22 +49,26 @@ tags: [register, documentation]
 
 | ID | Title | Owner | Level | Phase | Status | Version | Next review |
 |---|---|---|---|---|---|---|---|
-| COM-001 | [Charter](COM-001-charter.md) | CEO | 1 | 1 | approved | 1.1 | 2027-03-01 |
-| COM-002 | [Operating System](COM-002-operating-system.md) | CEO | 2 | 1 | approved | 1.1 | 2027-03-01 |
-| COM-003 | [Documentation Standard](COM-003-documentation-standard.md) | CEO | 2 | 1 | approved | 1.0 | 2027-03-01 |
-| COM-004 | [Document Register](COM-004-document-register.md) | CEO | 5 | 1 | approved | 1.0 | 2027-03-01 |
-| COM-005 | Decision Log | CEO | 5 | 1 | planned | — | — |
+| COM-001 | [Charter](COM-001-charter.md) | CEO | 1 | 1 | approved | 2.0 | 2027-03-01 |
+| COM-002 | [Operating System](COM-002-operating-system.md) | CEO | 2 | 1 | approved | 1.2 | 2027-03-01 |
+| COM-003 | [Documentation Standard](COM-003-documentation-standard.md) | CEO | 2 | 1 | approved | 1.1 | 2027-03-01 |
+| COM-004 | [Document Register](COM-004-document-register.md) | CEO (maintained by Knowledge & Asset Manager) | 5 | 1 | approved | 1.1 | 2027-03-01 |
+| COM-005 | [Decision Log](COM-005-decision-log.md) | CEO | 5 | 1 | approved | 1.0 | 2027-03-01 |
 | COM-006 | Ten-Year Strategy | CEO | 2 | 4 | planned | — | — |
-| COM-007 | Glossary (Arabic / English) | Editor-in-Chief | 5 | 4 | planned | — | — |
-| COM-008 | Sponsorship & Brand-Safety Policy | CEO | 3 | 4 | planned | — | — |
+| COM-007 | Glossary (Arabic / English) | Arabic Language Editor | 5 | 4 | planned | — | — |
+| COM-008 | Sponsorship & Brand-Safety Policy | CEO (maintained by Head of Partnerships) | 3 | 4 | planned | — | — |
+| COM-009 | [Decision Framework](COM-009-decision-framework.md) | CEO | 3 | 1 | approved | 1.0 | 2027-03-01 |
+| COM-010 | [Governance & Continuous Improvement](COM-010-governance-and-continuous-improvement.md) | CEO | 4 | 1 | approved | 1.0 | 2027-03-01 |
+| COM-011 | Improvement Register | Chief of Staff | 5 | 1 | planned | — | — |
 
 ## 3. Organization (ORG)
 
 | ID | Title | Owner | Level | Phase | Status | Version | Next review |
 |---|---|---|---|---|---|---|---|
-| ORG-001 | Departments & Organization | CEO | 4 | 1 | planned | — | — |
-| ORG-002 | Role Cards | CEO | 4 | 1 | planned | — | — |
-| ORG-003 | RACI & Approval Matrix | CEO | 4 | 1 | planned | — | — |
+| ORG-001 | [Departments & Organization](../organization/ORG-001-departments-and-organization.md) | CEO | 4 | 1 | approved | 1.0 | 2027-03-01 |
+| ORG-002 | [Role Cards](../organization/ORG-002-role-cards.md) | CEO | 4 | 1 | approved | 1.0 | 2027-03-01 |
+| ORG-003 | [RACI & Approval Matrix](../organization/ORG-003-raci-and-approval-matrix.md) | CEO | 4 | 1 | approved | 1.0 | 2027-03-01 |
+| ORG-004 | [Communication & Collaboration System](../organization/ORG-004-communication-and-collaboration.md) | CEO | 4 | 1 | approved | 1.0 | 2027-03-01 |
 
 ## 4. Operations (OPS)
 
@@ -73,7 +77,7 @@ tags: [register, documentation]
 | OPS-001 | Finance & Film Budgeting | Operations Manager | 4 | 4 | planned | — | — |
 | OPS-002 | Hiring & Onboarding | Operations Manager | 4 | 4 | planned | — | — |
 | OPS-003 | Freelancer Manual | Operations Manager | 4 | 4 | planned | — | — |
-| OPS-004 | Tools, Files & Asset Management | Operations Manager | 4 | 4 | planned | — | — |
+| OPS-004 | Tools, Files & Asset Management | Knowledge & Asset Manager | 4 | 4 | planned | — | — |
 | OPS-005 | Security & Access | Operations Manager | 4 | 4 | planned | — | — |
 
 ## 5. Research (RES)
@@ -81,18 +85,18 @@ tags: [register, documentation]
 | ID | Title | Owner | Level | Phase | Status | Version | Next review |
 |---|---|---|---|---|---|---|---|
 | RES-001 | Editorial Standards & Ethics | Editor-in-Chief | 3 | 1 | planned | — | — |
-| RES-002 | Research & Fact-Checking Manual | Editor-in-Chief | 4 | 2 | planned | — | — |
-| RES-003 | Source Registry | Editor-in-Chief | 5 | 2 | planned | — | — |
+| RES-002 | Research & Fact-Checking Manual | Lead Researcher | 4 | 2 | planned | — | — |
+| RES-003 | Source Registry | Lead Researcher | 5 | 2 | planned | — | — |
 | RES-004 | Corrections Policy | Editor-in-Chief | 4 | 3 | planned | — | — |
 
 ## 6. Storytelling (STY)
 
 | ID | Title | Owner | Level | Phase | Status | Version | Next review |
 |---|---|---|---|---|---|---|---|
-| STY-001 | Idea Evaluation & Greenlight | Editor-in-Chief | 4 | 2 | planned | — | — |
-| STY-002 | Story Structure Manual | Editor-in-Chief | 4 | 2 | planned | — | — |
-| STY-003 | Scriptwriting Manual | Editor-in-Chief | 4 | 2 | planned | — | — |
-| STY-004 | Arabic Language & Style Guide | Editor-in-Chief | 4 | 2 | planned | — | — |
+| STY-001 | Idea Evaluation & Greenlight | Development Producer | 4 | 2 | planned | — | — |
+| STY-002 | Story Structure Manual | Head Writer | 4 | 2 | planned | — | — |
+| STY-003 | Scriptwriting Manual | Head Writer | 4 | 2 | planned | — | — |
+| STY-004 | Arabic Language & Style Guide | Arabic Language Editor | 4 | 2 | planned | — | — |
 
 ## 7. Production (PRD)
 
@@ -100,18 +104,18 @@ tags: [register, documentation]
 |---|---|---|---|---|---|---|---|
 | PRD-001 | Production Pipeline | Head of Production | 4 | 1 | planned | — | — |
 | PRD-002 | Review & Approval Process | Head of Production | 4 | 1 | planned | — | — |
-| PRD-003 | Final QC Standard | Head of Production | 5 | 2 | planned | — | — |
-| PRD-004 | Voiceover Manual | Head of Production | 4 | 2 | planned | — | — |
+| PRD-003 | Final QC Standard | QA Lead | 5 | 2 | planned | — | — |
+| PRD-004 | Voiceover Manual | Narration Director | 4 | 2 | planned | — | — |
 | PRD-005 | Archive & Footage Sourcing | Head of Production | 4 | 2 | planned | — | — |
 
 ## 8. Post-Production (PST)
 
 | ID | Title | Owner | Level | Phase | Status | Version | Next review |
 |---|---|---|---|---|---|---|---|
-| PST-001 | Editing Manual | Head of Production | 4 | 2 | planned | — | — |
-| PST-002 | Motion Graphics Manual | Head of Production | 4 | 2 | planned | — | — |
-| PST-003 | Sound, Music & Mix | Head of Production | 4 | 2 | planned | — | — |
-| PST-004 | Colour & Delivery Specs | Head of Production | 5 | 2 | planned | — | — |
+| PST-001 | Editing Manual | Lead Editor | 4 | 2 | planned | — | — |
+| PST-002 | Motion Graphics Manual | Lead Motion Designer | 4 | 2 | planned | — | — |
+| PST-003 | Sound, Music & Mix | Sound Lead | 4 | 2 | planned | — | — |
+| PST-004 | Colour & Delivery Specs | Lead Editor | 5 | 2 | planned | — | — |
 
 ## 9. Brand (BRD)
 
@@ -125,8 +129,8 @@ tags: [register, documentation]
 
 | ID | Title | Owner | Level | Phase | Status | Version | Next review |
 |---|---|---|---|---|---|---|---|
-| DST-001 | Title & Thumbnail Standards | Head of Growth | 4 | 3 | planned | — | — |
-| DST-002 | Publishing Manual | Head of Growth | 4 | 3 | planned | — | — |
+| DST-001 | Title & Thumbnail Standards | Packaging Lead | 4 | 3 | planned | — | — |
+| DST-002 | Publishing Manual | Publishing Manager | 4 | 3 | planned | — | — |
 | DST-003 | Shorts & Social | Head of Growth | 4 | 3 | planned | — | — |
 | DST-004 | Community Management | Head of Growth | 4 | 3 | planned | — | — |
 | DST-005 | KPI Framework | Head of Growth | 4 | 3 | planned | — | — |
@@ -147,6 +151,8 @@ tags: [register, documentation]
 | TPL-001 | [Document Template](../templates/documents/TPL-001-document-template.md) | COM-003 | CEO | approved | 1.0 |
 
 Further templates and checklists are issued with the document they serve.
+
+**Owners.** Document owners follow [ORG-001 §6](../organization/ORG-001-departments-and-organization.md#6-department-specifications): the department head who does the work owns the manual; the division head is folder owner and approver (COM-003 §2, §8).
 
 ## 13. Archived Documents
 
@@ -195,4 +201,5 @@ Before Repository v1.0, documents used `ATL-NN` IDs. Any old reference maps as f
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-11-30 | 1.1 | CEO | Added COM-009, COM-010, COM-011 (planned), ORG-004; COM-005 and ORG-001 to ORG-004 approved; COM-001 2.0; owners of planned documents reassigned to department heads per ORG-001 | Organizational blueprint (DEC-007) |
 | 2026-11-30 | 1.0 | CEO | Initial register with department IDs, archive and migration map | Split from former Knowledge Base Governance (repository audit R8) |
