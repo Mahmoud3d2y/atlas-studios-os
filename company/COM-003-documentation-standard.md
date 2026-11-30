@@ -3,8 +3,8 @@ id: COM-003
 title: Documentation Standard
 department: Company
 type: standard
-version: 0.9
-status: review
+version: 1.0
+status: approved
 owner: CEO
 approver: Founder
 created: 2026-11-30
@@ -457,4 +457,5 @@ tags: []
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-11-30 | 1.0 | Founder | Approved | Founder sign-off; Repository v1.0 freeze |
 | 2026-11-30 | 0.9 | CEO | Initial version, submitted for Founder approval. Replaces the standard part of the former Knowledge Base Governance document (archived as `archive/00.2 - Company - Knowledge Base Governance.md`); department-code IDs, kebab-case file names, relative links, Draft/Review/Approved/Archived statuses, department field, folder ownership, Git workflow, repository versioning | Repository audit v1 approved by the Founder (2026-11-30) |
