@@ -21,6 +21,7 @@
 | TPL-006 | [Performance Report](documents/TPL-006-performance-report.md) | DST-006 | approved |
 | TPL-007 | [Post-Mortem Report](documents/TPL-007-post-mortem-report.md) | DST-006 | approved |
 | TPL-008 | [Myth Investigation Record](documents/TPL-008-myth-investigation-record.md) | RES-007 | approved |
+| TPL-009 | [Documentary Script](documents/TPL-009-documentary-script.md) | STY-003 | approved |
 | CHK-001 | [G0 Greenlight](checklists/CHK-001-g0-greenlight.md) | PRD-001 | approved |
 | CHK-002 | [G1 Research Locked](checklists/CHK-002-g1-research-locked.md) | PRD-001 | approved |
 | CHK-003 | [G2 Script Locked](checklists/CHK-003-g2-script-locked.md) | PRD-001 | approved |
@@ -30,5 +31,6 @@
 | CHK-007 | [G6 Release Approval](checklists/CHK-007-g6-release-approval.md) | PRD-001 | approved |
 | CHK-008 | [G7 Published](checklists/CHK-008-g7-published.md) | PRD-001 | approved |
 | CHK-009 | [G8 Closed](checklists/CHK-009-g8-closed.md) | PRD-001 | approved |
+| CHK-010 | [Story Quality Review](checklists/CHK-010-story-quality-review.md) | STY-003 | approved |
 
 IDs are issued in the [Document Register](../company/COM-004-document-register.md).

@@ -3,7 +3,7 @@ id: PRD-006
 title: Stage Manual
 department: Production Management
 type: manual
-version: 1.1
+version: 1.2
 status: approved
 owner: Head of Production
 approver: CEO
@@ -11,7 +11,7 @@ created: 2026-11-30
 last_reviewed: 2026-11-30
 next_review: 2027-03-01
 depends_on: [PRD-001, PRD-002, ORG-003, ORG-004]
-related: [PRD-007, PRD-008, DST-006, RES-002, RES-005, RES-006, RES-007, STY-002, STY-003, PST-001, DST-001, LGL-001]
+related: [PRD-007, PRD-008, DST-006, RES-002, RES-005, RES-006, RES-007, STY-002, STY-005, STY-003, PST-001, DST-001, LGL-001]
 tags: [production, stages, checklists, definition-of-done]
 ---
 
@@ -316,7 +316,7 @@ These apply to all 36 stages and are not repeated on each card.
 | **Owner** | A: Head Writer · R: Head Writer (or Scriptwriter), Lead Researcher · C: Editor-in-Chief, Creative Director |
 | **Required inputs** | Locked research dossier and claims register; greenlight brief; audience brief. |
 | **Expected outputs** | `02-script/AS-NNNN-story-discovery.md`: protagonist and what they want, central question, stakes, the turn, the ending and its meaning, emotional spine (what the viewer should feel at start, middle and end), what the story is *not* about, list of the strongest verified moments. |
-| **Dependencies** | After: G1. Feeds: S09. Documents: STY-002 (when written), COM-009 §6–§7. |
+| **Dependencies** | After: G1. Feeds: S09. Documents: [STY-002](../storytelling/STY-002-storytelling-bible.md) §1–§3, [STY-005](../storytelling/STY-005-characters-and-narrative-devices.md) §1, COM-009 §6–§7. |
 | **Approval requirements** | Editor-in-Chief agrees the central question and angle before S09. |
 | **Quality standards** | The central question can be answered only by watching the film. The emotional spine is supported by verified moments, not by invented ones. The ending is true and earned. |
 | **KPIs** | Narrative strength rubric (preliminary score, PRD-007 §4). |
@@ -346,7 +346,7 @@ These apply to all 36 stages and are not repeated on each card.
 | **Owner** | A: Editor-in-Chief · R: Head Writer · C: Creative Director, Lead Editor, Packaging Lead (hook and promise) |
 | **Required inputs** | Agreed story discovery note; claims register; target runtime; packaging concept. |
 | **Expected outputs** | `02-script/AS-NNNN-beat-sheet.md`: cold open and hook (first 30 seconds), act structure with timings, beat list (each beat: claim IDs used, emotion, information, visual idea), emotional curve, revelation order, open loops and where they close, chapter points. |
-| **Dependencies** | After: S08. Feeds: S10, S16 (visual ideas). Documents: STY-002 (when written), PRD-007 §4–§5. |
+| **Dependencies** | After: S08. Feeds: S10, S16 (visual ideas). Documents: [STY-002](../storytelling/STY-002-storytelling-bible.md) §4–§9, PRD-007 §4–§5. |
 | **Approval requirements** | Editor-in-Chief approves the beat sheet. |
 | **Quality standards** | The hook states or implies the central question within 30 seconds and matches the packaging promise. No flat stretch longer than 90 seconds without a turn, reveal or emotional shift. Every beat references claim IDs. Emotional pacing score ≥ 4.0 on the PRD-007 rubric. |
 | **KPIs** | Narrative strength; emotional pacing (beat density, longest flat stretch). |
@@ -377,7 +377,7 @@ These apply to all 36 stages and are not repeated on each card.
 | **Owner** | A: Head Writer · R: Scriptwriter · C: Lead Researcher, Narration Director |
 | **Required inputs** | Approved beat sheet; claims register; STY-003 Scriptwriting Manual and STY-004 Arabic Language & Style Guide (when written). |
 | **Expected outputs** | `02-script/AS-NNNN-script-v0N.md` in two-column format (narration | picture/sound intention), with claim IDs inline for every factual statement, timings per section, and quotes marked with source. |
-| **Dependencies** | After: S09. Feeds: S11. Documents: STY-003, STY-004 (when written). |
+| **Dependencies** | After: S09. Feeds: S11. Documents: [STY-003](../storytelling/STY-003-scriptwriting-manual.md) (format, voice, quotations), [TPL-009](../templates/documents/TPL-009-documentary-script.md), STY-004 (when written). |
 | **Approval requirements** | Head Writer accepts the draft for story editing. |
 | **Quality standards** | Every factual sentence carries a claim ID. Words per minute fit the narration pace (approx. 120–140 spoken Arabic words per minute, assumption to calibrate). Space is left for pictures and sound to carry moments without narration. Language is MSA, clear when heard once. |
 | **KPIs** | Drafts to lock; words per minute; claims without ID (target 0). |
@@ -409,8 +409,8 @@ These apply to all 36 stages and are not repeated on each card.
 | **Owner** | A: Editor-in-Chief · R: Head Writer · C: Creative Director, Narration Director, Lead Editor, Fact-Checker (table read) |
 | **Required inputs** | Script draft accepted by the Head Writer; beat sheet; audience brief. |
 | **Expected outputs** | Story-edit notes ([TPL-003](../templates/documents/TPL-003-review-notes.md)); table-read notes; revised script versions; entries in the film's revision log. |
-| **Dependencies** | After: S10. Feeds: S12. Documents: STY-002, STY-003 (when written), ORG-004 §3.2 (table read), COM-009 §6. |
-| **Approval requirements** | Editor-in-Chief signs narrative review (narrative strength ≥ 4.0). |
+| **Dependencies** | After: S10. Feeds: S12. Documents: [STY-003 §8](../storytelling/STY-003-scriptwriting-manual.md#8-story-quality-review) Story Quality Review, [CHK-010](../templates/checklists/CHK-010-story-quality-review.md), ORG-004 §3.2 (table read), COM-009 §6. |
+| **Approval requirements** | Editor-in-Chief signs the Story Quality Review (CHK-010): historical integrity pass, narrative strength and pacing ≥ 4.0, seven-dimension pass rule (STY-003 §8.2). |
 | **Quality standards** | Narrative strength ≥ 4.0 and emotional pacing ≥ 4.0 (PRD-007 §4–§5). Fairness test: each side of a dispute would recognise its position. The hook is paid off. |
 | **KPIs** | Narrative strength; revision rounds; table-read retention markers (would you keep watching at 0:30, 2:00, midpoint?). |
 
@@ -1223,5 +1223,6 @@ Packaging work starts with the concept at G0 and runs as a parallel track (PRD-0
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-11-30 | 1.2 | CEO | Story stage cards (S08–S11) link to the Storytelling Bible; S11 approval is now the full Story Quality Review (adds clarity, emotional impact and originality to the existing narrative and pacing thresholds) | DEC-010 |
 | 2026-11-30 | 1.1 | CEO | Research stage cards (S05–S07, S13) now link to the Research Bible and its standards; no change to stage requirements (RES-005 keeps the same tiers and source rule) | DEC-009 |
 | 2026-11-30 | 1.0 | CEO | Initial version: 36 stage cards with purpose, owner, inputs, outputs, dependencies, approvals, quality standards, KPIs, checklist, common mistakes, failure conditions and definition of done | Founder brief "Documentary Production System" (2026-11-30); DEC-008 |

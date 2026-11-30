@@ -3,7 +3,7 @@ id: COM-004
 title: Document Register
 department: Company
 type: register
-version: 1.3
+version: 1.4
 status: approved
 owner: CEO
 approver: CEO
@@ -97,9 +97,10 @@ tags: [register, documentation]
 | ID | Title | Owner | Level | Phase | Status | Version | Next review |
 |---|---|---|---|---|---|---|---|
 | STY-001 | Idea Evaluation & Greenlight | Development Producer | 4 | 2 | planned | — | — |
-| STY-002 | Story Structure Manual | Head Writer | 4 | 2 | planned | — | — |
-| STY-003 | Scriptwriting Manual | Head Writer | 4 | 2 | planned | — | — |
+| STY-002 | [Storytelling Bible](../storytelling/STY-002-storytelling-bible.md) | Head Writer | 4 | 1 | approved | 1.0 | 2027-03-01 |
+| STY-003 | [Scriptwriting Manual](../storytelling/STY-003-scriptwriting-manual.md) | Head Writer | 4 | 1 | approved | 1.0 | 2027-03-01 |
 | STY-004 | Arabic Language & Style Guide | Arabic Language Editor | 4 | 2 | planned | — | — |
+| STY-005 | [Characters & Narrative Devices](../storytelling/STY-005-characters-and-narrative-devices.md) | Head Writer | 4 | 1 | approved | 1.0 | 2027-03-01 |
 
 ## 7. Production (PRD)
 
@@ -110,7 +111,7 @@ tags: [register, documentation]
 | PRD-003 | Final QC Standard | QA Lead | 5 | 2 | planned | — | — |
 | PRD-004 | Voiceover Manual | Narration Director | 4 | 2 | planned | — | — |
 | PRD-005 | Archive & Footage Sourcing | Head of Production | 4 | 2 | planned | — | — |
-| PRD-006 | [Stage Manual](../production/PRD-006-stage-manual.md) | Head of Production | 4 | 1 | approved | 1.1 | 2027-03-01 |
+| PRD-006 | [Stage Manual](../production/PRD-006-stage-manual.md) | Head of Production | 4 | 1 | approved | 1.2 | 2027-03-01 |
 | PRD-007 | [Production Metrics & KPIs](../production/PRD-007-production-metrics-and-kpis.md) | Head of Production | 5 | 1 | approved | 1.0 | 2027-03-01 |
 | PRD-008 | [AI & Automation in Production](../production/PRD-008-ai-and-automation-in-production.md) | Head of Production | 3 | 1 | approved | 1.0 | 2027-03-01 |
 
@@ -162,15 +163,17 @@ tags: [register, documentation]
 | TPL-006 | [Performance Report](../templates/documents/TPL-006-performance-report.md) | DST-006 | Head of Growth | approved | 1.0 |
 | TPL-007 | [Post-Mortem Report](../templates/documents/TPL-007-post-mortem-report.md) | DST-006 | Head of Growth | approved | 1.0 |
 | TPL-008 | [Myth Investigation Record](../templates/documents/TPL-008-myth-investigation-record.md) | RES-007 | Lead Researcher | approved | 1.0 |
+| TPL-009 | [Documentary Script](../templates/documents/TPL-009-documentary-script.md) | STY-003 | Head Writer | approved | 1.0 |
 | CHK-001 | [G0 Greenlight Checklist](../templates/checklists/CHK-001-g0-greenlight.md) | PRD-001 | Head of Production | approved | 1.0 |
 | CHK-002 | [G1 Research Locked Checklist](../templates/checklists/CHK-002-g1-research-locked.md) | PRD-001 | Head of Production | approved | 2.0 |
-| CHK-003 | [G2 Script Locked Checklist](../templates/checklists/CHK-003-g2-script-locked.md) | PRD-001 | Head of Production | approved | 1.0 |
+| CHK-003 | [G2 Script Locked Checklist](../templates/checklists/CHK-003-g2-script-locked.md) | PRD-001 | Head of Production | approved | 2.0 |
 | CHK-004 | [G3 Edit-Ready Checklist](../templates/checklists/CHK-004-g3-edit-ready.md) | PRD-001 | Head of Production | approved | 1.0 |
 | CHK-005 | [G4 Rough Cut Checklist](../templates/checklists/CHK-005-g4-rough-cut.md) | PRD-001 | Head of Production | approved | 1.0 |
 | CHK-006 | [G5 Final Cut & Rights Checklist](../templates/checklists/CHK-006-g5-final-cut.md) | PRD-001 | Head of Production | approved | 1.0 |
 | CHK-007 | [G6 Release Approval Checklist](../templates/checklists/CHK-007-g6-release-approval.md) | PRD-001 | Head of Production | approved | 1.0 |
 | CHK-008 | [G7 Published Checklist](../templates/checklists/CHK-008-g7-published.md) | PRD-001 | Head of Production | approved | 1.0 |
 | CHK-009 | [G8 Closed Checklist](../templates/checklists/CHK-009-g8-closed.md) | PRD-001 | Head of Production | approved | 1.0 |
+| CHK-010 | [Story Quality Review Scorecard](../templates/checklists/CHK-010-story-quality-review.md) | STY-003 | Head Writer | approved | 1.0 |
 
 Further templates and checklists are issued with the document they serve.
 
@@ -223,6 +226,7 @@ Before Repository v1.0, documents used `ATL-NN` IDs. Any old reference maps as f
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-11-30 | 1.4 | CEO | Storytelling Bible: STY-002 retitled "Storytelling Bible" and approved with STY-003 (both moved to phase 1); new STY-005 Characters & Narrative Devices, TPL-009 Documentary Script, CHK-010 Story Quality Review Scorecard; CHK-003 2.0, PRD-006 1.2 | DEC-010 |
 | 2026-11-30 | 1.3 | CEO | Research Bible: RES-002 retitled "Research & Historical Verification Bible" and approved (moved to phase 1); RES-003 approved; new RES-005, RES-006, RES-007, TPL-008; TPL-002 2.0, CHK-002 2.0, PRD-006 1.1 | DEC-009 |
 | 2026-11-30 | 1.2 | CEO | Documentary Production System: PRD-001, PRD-002, DST-006 approved (DST-006 moved to phase 1); new PRD-006 Stage Manual, PRD-007 Production Metrics & KPIs, PRD-008 AI & Automation in Production; TPL-002 to TPL-007; CHK-001 to CHK-009; ORG-003 2.0, ORG-004 2.0, ORG-002 1.1 | DEC-008 |
 | 2026-11-30 | 1.1 | CEO | Added COM-009, COM-010, COM-011 (planned), ORG-004; COM-005 and ORG-001 to ORG-004 approved; COM-001 2.0; owners of planned documents reassigned to department heads per ORG-001 | Organizational blueprint (DEC-007) |
