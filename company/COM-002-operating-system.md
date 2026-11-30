@@ -223,6 +223,7 @@ Anyone, at any level, may **stop a film from publishing** if they believe it con
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-11-30 | 1.1 | Founder | Approval confirmed under COM-003 (Level 2, approver Founder) | Repository v1.0 freeze |
 | 2026-11-30 | 1.1 | CEO | Brought to COM-003 standard: new ID and file name, department and type fields, H1 format, relative links, ID references mapped to new scheme. Fixed references to quarter goal notes, decision record template and project IDs | Repository v1.0 migration (minor: does not change what anyone does) |
 | 2026-11-30 | 1.0 | CEO | Full rewrite to the governance standard: GCC focus and AST time zone; balanced scorecard replaces fixed targets; output set to 2 films/month with a scale-up rule; decision levels L1–L4 and right to stop; escalation table; operating risks. Role details, RACI and QC checklist moved out to ORG-001, ORG-003 and PRD-003 | Align with the approved Charter and the Founder's brief; remove duplication |
 | 2026-11-30 | 0.1 | CEO | First draft (pre-governance) | Initial request |
