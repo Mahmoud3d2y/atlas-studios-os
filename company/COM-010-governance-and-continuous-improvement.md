@@ -40,7 +40,7 @@ Each governance area has one rule document, one owner and one control that prove
 |---|---|---|---|---|
 | **Documentation** | [COM-003](COM-003-documentation-standard.md) §1–16 | CEO; run by Knowledge & Asset Manager | Compliance checklist before review; quarterly documentation audit | Register (COM-004), audit report |
 | **Version control** | COM-003 §7, §17–18; `CHANGELOG.md` | CEO; run by KAM | Pull requests reviewed by CODEOWNERS; tags for repository versions | Git history, CHANGELOG |
-| **Decisions** | [COM-002 §6](COM-002-operating-system.md#6-decision-making), [COM-009](COM-009-decision-framework.md) | CEO | Decision records for L3/L4 | Decision Log (COM-005) |
+| **Decisions** | [COM-002 §6](COM-002-operating-system.md#6-decision-making), [COM-009](COM-009-decision-framework.md) | CEO | Decision records for L3/L4 | [Decision Log](COM-005-decision-log.md) |
 | **Approvals** | [ORG-003](../organization/ORG-003-raci-and-approval-matrix.md); Review & Approval Process (PRD-002) | Executive Producer | Gate log signed per film; three keys before release | Project README gate log |
 | **Quality reviews** | ORG-004 §4–6; Final QC Standard (PRD-003) | QA Lead | QC report per film; monthly defect trend | `09-review-qc/`, trend report |
 | **Rights** | Copyright & Fair Use Manual (LGL-001) | Rights Manager | Clearance log per film; Rights key | `08-rights/`, Licence Register (LGL-002) |
@@ -171,7 +171,8 @@ The operating system itself has KPIs, reviewed quarterly:
 
 ## Related Documents
 - [COM-004 Document Register](COM-004-document-register.md)
-- Decision Log (COM-005) and Improvement Register (COM-011): created when their first entries are made
+- [COM-005 Decision Log](COM-005-decision-log.md)
+- Improvement Register (COM-011): created when the first AIP or audit finding is recorded
 - [ORG-001](../organization/ORG-001-departments-and-organization.md), [ORG-003](../organization/ORG-003-raci-and-approval-matrix.md), [ORG-004](../organization/ORG-004-communication-and-collaboration.md)
 - Review & Approval Process (PRD-002), Final QC Standard (PRD-003), Post-Mortem Process (DST-006)
 

@@ -143,7 +143,7 @@ How each point is measured is defined in the Brand Bible (BRD-001), the Final QC
 
 - **Use:** when a decision is unclear, ask which option best serves this Charter. Quote the section in the decision record.
 - **Precedence:** this Charter is Level 1. It overrides every other document (see [Documentation Standard](COM-003-documentation-standard.md)).
-- **Changes:** only the Founder approves changes. Every change is a major version, is recorded in the Decision Log (COM-005), and is announced to the whole team.
+- **Changes:** only the Founder approves changes. Every change is a major version, is recorded in the [Decision Log](COM-005-decision-log.md), and is announced to the whole team.
 - **Review:** quarterly, at quarterly planning.
 
 ---

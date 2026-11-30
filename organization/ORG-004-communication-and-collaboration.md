@@ -52,7 +52,7 @@ tags: [organization, communication, meetings, reviews, feedback, conflict]
 | Quick question | Team channel / department thread | Answer within 4 working hours (1 hour if a gate is blocked) |
 | Anything about a film | Film's board card, film folder | The card holds status and links; the folder holds documents |
 | Feedback on a deliverable | Review notes file in the film folder (`05-edit/AS-NNNN-review-rough-cut.md` etc.) | Never only in chat |
-| Decision (L3/L4) | Decision record + Decision Log (COM-005) | Within 24 hours of the decision |
+| Decision (L3/L4) | Decision record + [Decision Log](../company/COM-005-decision-log.md) | Within 24 hours of the decision |
 | Rule or process | The owning document, via pull request | COM-003 §17 |
 | Urgent escalation (error after publish, strike, backlash) | Direct call/message to the escalation owner, then written record | COM-002 §7 |
 | Announcement | Team channel post with link | Pinned for a week |
