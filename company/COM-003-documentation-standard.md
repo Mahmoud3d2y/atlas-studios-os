@@ -3,7 +3,7 @@ id: COM-003
 title: Documentation Standard
 department: Company
 type: standard
-version: 1.0
+version: 1.1
 status: approved
 owner: CEO
 approver: Founder
@@ -186,7 +186,7 @@ Format `MAJOR.MINOR`.
 
 - When in doubt, it is major.
 - Every version change adds a revision history line (§16).
-- Major changes are also recorded in the Decision Log (COM-005).
+- Major changes are also recorded in the [Decision Log](COM-005-decision-log.md).
 - Films in production follow the versions in force at their greenlight; a major change applies from their next stage gate.
 
 ## 8. Ownership & Approval
@@ -445,7 +445,7 @@ tags: []
 ## Related Documents
 - [Operating System](COM-002-operating-system.md): cadence in which reviews and audits happen
 - [Document Register](COM-004-document-register.md): every document, owner, status and version
-- Decision Log (COM-005, planned): record of major changes
+- [Decision Log](COM-005-decision-log.md): record of major changes
 - `CHANGELOG.md`: repository architecture versions
 
 ## Future Improvements
@@ -457,5 +457,6 @@ tags: []
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-11-30 | 1.1 | CEO | Links to the Decision Log now that COM-005 exists | Minor: COM-003 §13 planned-document rule |
 | 2026-11-30 | 1.0 | Founder | Approved | Founder sign-off; Repository v1.0 freeze |
 | 2026-11-30 | 0.9 | CEO | Initial version, submitted for Founder approval. Replaces the standard part of the former Knowledge Base Governance document (archived as `archive/00.2 - Company - Knowledge Base Governance.md`); department-code IDs, kebab-case file names, relative links, Draft/Review/Approved/Archived statuses, department field, folder ownership, Git workflow, repository versioning | Repository audit v1 approved by the Founder (2026-11-30) |
