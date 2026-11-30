@@ -3,7 +3,7 @@ id: COM-001
 title: Charter
 department: Company
 type: policy
-version: 1.1
+version: 2.0
 status: approved
 owner: CEO
 approver: Founder
@@ -11,7 +11,7 @@ created: 2026-11-30
 last_reviewed: 2026-11-30
 next_review: 2027-03-01
 depends_on: []
-related: [COM-002, COM-003, RES-001, BRD-001]
+related: [COM-002, COM-003, COM-009, RES-001, BRD-001]
 tags: [company, charter, mission, values]
 ---
 
@@ -67,7 +67,7 @@ By 2036 Atlas Studios aims to be:
 
 ## 5. Production Philosophy
 
-These five priorities decide every creative conflict. When two good things compete, the left side wins.
+These six priorities decide every conflict, creative or operational. When two good things compete, the left side wins.
 
 | | Over | Meaning |
 |---|---|---|
@@ -76,6 +76,7 @@ These five priorities decide every creative conflict. When two good things compe
 | **Story** | information | Facts serve a narrative with a character, a conflict and a change. |
 | **Emotion** | statistics | We make the audience feel the stakes; numbers support, never lead. |
 | **History** | opinion | We explain what happened and why; we do not deliver hot takes. |
+| **Professionalism** | convenience | We follow our documented standards and processes even when a shortcut is faster; if a process is wrong, we change it, we do not skip it. |
 
 And four rules for every film:
 1. **Every creative decision must have a reason.**
@@ -169,6 +170,7 @@ How each point is measured is defined in the Brand Bible (BRD-001), the Final QC
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-11-30 | 2.0 | Founder | §5: added sixth priority "Professionalism over convenience"; priorities now govern operational as well as creative conflicts. Change group checked: COM-009, ORG-001 §8 and README already use six priorities | Founder brief "Company Architecture" (2026-11-30) lists it as company philosophy |
 | 2026-11-30 | 1.1 | CEO | Brought to COM-003 standard: new ID and file name, department and type fields, H1 format, relative links, ID references mapped to new scheme. No change to content | Repository v1.0 migration (minor: does not change what anyone does) |
 | 2026-11-30 | 1.0 | Founder | Approved | Founder sign-off |
 | 2026-11-30 | 0.9 | CEO | Initial version, submitted for Founder approval | Phase 1 foundation; based on the Founder's brief (mission, audience, language, production philosophy) |
