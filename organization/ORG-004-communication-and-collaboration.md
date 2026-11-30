@@ -3,7 +3,7 @@ id: ORG-004
 title: Communication & Collaboration System
 department: Executive Office
 type: process
-version: 1.0
+version: 2.0
 status: approved
 owner: CEO
 approver: CEO
@@ -11,7 +11,7 @@ created: 2026-11-30
 last_reviewed: 2026-11-30
 next_review: 2027-03-01
 depends_on: [COM-002, ORG-001, ORG-003]
-related: [ORG-002, COM-009, COM-010, PRD-001, PRD-002]
+related: [ORG-002, COM-009, COM-010, PRD-001, PRD-002, PRD-006, DST-006]
 tags: [organization, communication, meetings, reviews, feedback, conflict]
 ---
 
@@ -74,11 +74,12 @@ Every film has the same meeting set, linked to its gates.
 | **Kick-off** (30 min) | After G0 | Producer | EIC, RES, HW, CD, PKG, RM | Align on story, angle, look, packaging promise, risks, schedule | Kick-off note in `00-planning/` |
 | **Research hand-off** (30 min) | At G1 | Lead Researcher | HW, FC, Archive Producer | Walk through dossier, disputed points, archive availability | Questions list |
 | **Table read** (45 min) | Before G2 | Head Writer | EIC, CD, ND, ED, FC | Hear the script aloud; test the hook | Script notes |
+| **Storyboard review** (60 min) | Before G3 | Producer | CD, Visual Director, HW, EIC, RM, Lead Editor, MO, SND | Walk the storyboard line by line; confirm every visual, label and rights route | Consolidated notes; G3 sign-offs |
 | **VO session** | After G2 | Narration Director | Voice Artist, HW (optional) | Record narration | Session notes |
 | **Rough-cut review** (60 min) | G4 | Producer | EP, EIC, CD, ED, RM | Story and creative review | Consolidated notes |
 | **Final-cut review** (45 min) | G5 | Producer | EP, CD, FC, RM, SND, MO | Final creative, fact and rights review | Consolidated notes; G5 sign-offs |
 | **Go / no-go** (15 min) | G6 | EP | EIC, RM, QA, PKG, PUB | Three keys; release approval | Release approval record |
-| **Post-mortem** (30 min) | Day 7 and day 28 | Head of Growth | EIC, HW, ED, PKG, PRD | What worked, what to change | Post-mortem note; lessons (COM-010) |
+| **Post-mortem** (30–60 min) | Day 7, day 28 and day 90 | Head of Growth | EIC, HW, ED, PKG, PRD (day 28 also CD, HOP, QA, RES) | What worked, what failed, what we learned ([DST-006](../distribution/DST-006-post-mortem-process.md)) | Post-mortem report; actions in COM-011 |
 
 ### 3.3 Meeting rules
 - Agenda shared 24 hours before (Go/no-go: the three keys' status instead).
@@ -214,14 +215,16 @@ Nobody follows an unwritten new rule; nobody follows an outdated written one. If
 - [ORG-002 Role Cards](ORG-002-role-cards.md)
 - [COM-009 Decision Framework](../company/COM-009-decision-framework.md)
 - [COM-010 Governance & Continuous Improvement](../company/COM-010-governance-and-continuous-improvement.md)
-- Production Pipeline (PRD-001), Review & Approval Process (PRD-002)
+- [PRD-001 Production Pipeline](../production/PRD-001-production-pipeline.md), [PRD-002 Review & Approval Process](../production/PRD-002-review-and-approval-process.md)
+- [DST-006 Post-Mortem Process](../distribution/DST-006-post-mortem-process.md)
 
 ## Future Improvements
-- Turn the hand-off note, review notes and kick-off note into templates (TPL series).
+- Turn the hand-off note and kick-off note into templates (review notes: [TPL-003](../templates/documents/TPL-003-review-notes.md)).
 - Measure review turnaround and revision rounds per stage once the production board is chosen (OPS-004).
 - Add a communication guide for Arabic and English mixed teams.
 
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-11-30 | 2.0 | CEO | Added storyboard review meeting before G3; post-mortems at day 7, 28 and 90 per DST-006. Change group Workflow checked with ORG-003 v2.0 and PRD-001 | Documentary Production System; DEC-008 |
 | 2026-11-30 | 1.0 | CEO | Initial version: channels, leadership and film meetings, review protocol, feedback standard with severities, revision limits, hand-offs, conflict levels, creative disagreement protocol, documentation updates, external communication | Founder brief "Company Architecture" (2026-11-30) |

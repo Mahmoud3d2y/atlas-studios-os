@@ -3,7 +3,7 @@ id: ORG-002
 title: Role Cards
 department: Executive Office
 type: manual
-version: 1.0
+version: 1.1
 status: approved
 owner: CEO
 approver: CEO
@@ -409,7 +409,7 @@ tags: [organization, roles, job-descriptions]
 | **Success metrics** | On-time ≥ 90%; first-pass gates ≥ 80%; budget ± 10% |
 | **Quality standards** | No stage starts before its gate |
 | **Communication rules** | Common rules (§2.3), plus: weekly pipeline status in writing |
-| **Approval authority** | Schedule and resources; approves G3, G4 as production owner |
+| **Approval authority** | Schedule and resources; signs G3 (schedule, budget) and G8 (production lessons); approves spend within the film budget |
 | **Escalation path** | Executive Producer |
 
 ### PRO-02 — Producer
@@ -990,4 +990,5 @@ tags: [organization, roles, job-descriptions]
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-11-30 | 1.1 | CEO | Head of Production approval authority aligned with ORG-003 v2.0 (was inconsistent: G3 and G4 are approved by CD and EP) | Consistency with the approval matrix; DEC-008 |
 | 2026-11-30 | 1.0 | CEO | Initial version: 46 role cards with common rules | Founder brief "Company Architecture" (2026-11-30) |

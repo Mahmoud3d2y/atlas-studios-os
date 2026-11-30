@@ -2,7 +2,7 @@
 project_id: AS-0000
 working_title:
 final_title:
-status: idea            # idea | greenlit | research | script | production | post | review | published | archived
+status: idea            # idea | greenlit | research | script | pre-production | post | review | published | closed | on-hold | stopped | archived  (PRD-001 §10)
 current_gate:
 editor_in_chief:
 producer:
@@ -27,26 +27,33 @@ One sentence: protagonist, conflict, stakes.
 | G0 Greenlight | | | |
 | G1 Research locked | | | |
 | G2 Script locked | | | |
-| G3 Voiceover approved | | | |
+| G3 Edit-ready (storyboard & VO approved) | | | |
 | G4 Rough cut approved | | | |
 | G5 Final cut & rights cleared | | | |
-| G6 Final QC & packaging approved | | | |
+| G6 QC, packaging & release approved | | | |
 | G7 Published | | | |
+| G8 Closed | | | |
 
-Gate definitions: Production Pipeline (PRD-001) and Review & Approval Process (PRD-002).
+Gate definitions: [Production Pipeline (PRD-001)](../../../production/PRD-001-production-pipeline.md) and [Review & Approval Process (PRD-002)](../../../production/PRD-002-review-and-approval-process.md). Gate checklists: `templates/checklists/CHK-001` to `CHK-009`. No editing before G3.
+
+## AI Use Log
+Required by [PRD-008 §7](../../../production/PRD-008-ai-and-automation-in-production.md#7-ai-use-log-and-disclosure) for any AI assistance that touches content.
+
+| Date | Stage | Tool | What it did | Verified by | Disclosed on screen? |
+|---|---|---|---|---|---|
 
 ## Folder Map
 | Folder | Repository (documents) | Shared drive (media) |
 |---|---|---|
 | 00-planning | Idea brief, greenlight decision, schedule, budget | — |
-| 01-research | Research dossier, sources, fact-check log | Reference media |
+| 01-research | Research dossier with claims register (TPL-002) | Reference media |
 | 02-script | Outline, drafts, locked script, pronunciation sheet | — |
-| 03-storyboard | Visual plan, shot list, archive & graphics list | Animatics, mood boards |
+| 03-storyboard | Storyboard & visual plan (TPL-005), visual research | Animatics, mood boards |
 | 04-voiceover | VO brief, session notes, pickups | Raw and cleaned VO (WAV) |
 | 05-edit | Edit brief, review notes per cut | Project files, proxies, footage |
 | 06-motion-sound | Graphics list, music cue sheet | Motion projects, music, SFX, stems |
 | 07-packaging | Titles, thumbnail brief, description, chapters | Thumbnail files |
 | 08-rights | Clearance log: every asset and its legal basis | Licence PDFs |
-| 09-review-qc | Signed gate checklists, QC report | — |
+| 09-review-qc | Signed gate checklists, revision log (TPL-004), QC report, release sign-off sheet, film scorecard | — |
 | 10-release | Publish record, Shorts plan, sponsor deliverables | Masters, subtitles, Shorts |
-| 11-post-mortem | Day-7 and day-28 reviews, lessons | — |
+| 11-post-mortem | Performance reports day 1/7/28/90 (TPL-006), post-mortems day 7/28/90 (TPL-007) | — |
