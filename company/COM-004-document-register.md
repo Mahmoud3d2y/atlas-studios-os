@@ -1,0 +1,198 @@
+---
+id: COM-004
+title: Document Register
+department: Company
+type: register
+version: 1.0
+status: approved
+owner: CEO
+approver: CEO
+created: 2026-11-30
+last_reviewed: 2026-11-30
+next_review: 2027-03-01
+depends_on: [COM-003]
+related: [COM-001, COM-002]
+tags: [register, documentation]
+---
+
+# COM-004 — Document Register
+
+> **Purpose.** The single list of every document ID in Atlas Studios: issued, planned, approved or archived, with owner, status and version. IDs are issued here and nowhere else.
+> **Applies to.** Every document owner. Update this register in the same commit as any document you add, version or archive.
+
+## Contents
+1. [How to Use This Register](#1-how-to-use-this-register)
+2. [Company (COM)](#2-company-com)
+3. [Organization (ORG)](#3-organization-org)
+4. [Operations (OPS)](#4-operations-ops)
+5. [Research (RES)](#5-research-res)
+6. [Storytelling (STY)](#6-storytelling-sty)
+7. [Production (PRD)](#7-production-prd)
+8. [Post-Production (PST)](#8-post-production-pst)
+9. [Brand (BRD)](#9-brand-brd)
+10. [Distribution (DST)](#10-distribution-dst)
+11. [Legal (LGL)](#11-legal-lgl)
+12. [Templates (TPL) & Checklists (CHK)](#12-templates-tpl--checklists-chk)
+13. [Archived Documents](#13-archived-documents)
+14. [ID Migration Map (pre-v1.0)](#14-id-migration-map-pre-v10)
+
+---
+
+## 1. How to Use This Register
+
+- **New document:** take the next free number in the department's table, add a row with status `planned` or `draft`, then create the file (see [Documentation Standard §4](COM-003-documentation-standard.md#4-document-ids--file-naming)).
+- **Status values:** `planned` (ID reserved, no file yet) · `draft` · `review` · `approved` · `archived`.
+- **Phase** refers to the build roadmap: 1 Foundation · 2 Craft · 3 Audience · 4 Business.
+- Rows are never deleted. Archived documents move to §13.
+
+## 2. Company (COM)
+
+| ID | Title | Owner | Level | Phase | Status | Version | Next review |
+|---|---|---|---|---|---|---|---|
+| COM-001 | [Charter](COM-001-charter.md) | CEO | 1 | 1 | approved | 1.1 | 2027-03-01 |
+| COM-002 | [Operating System](COM-002-operating-system.md) | CEO | 2 | 1 | approved | 1.1 | 2027-03-01 |
+| COM-003 | [Documentation Standard](COM-003-documentation-standard.md) | CEO | 2 | 1 | review | 0.9 | — |
+| COM-004 | [Document Register](COM-004-document-register.md) | CEO | 5 | 1 | approved | 1.0 | 2027-03-01 |
+| COM-005 | Decision Log | CEO | 5 | 1 | planned | — | — |
+| COM-006 | Ten-Year Strategy | CEO | 2 | 4 | planned | — | — |
+| COM-007 | Glossary (Arabic / English) | Editor-in-Chief | 5 | 4 | planned | — | — |
+| COM-008 | Sponsorship & Brand-Safety Policy | CEO | 3 | 4 | planned | — | — |
+
+## 3. Organization (ORG)
+
+| ID | Title | Owner | Level | Phase | Status | Version | Next review |
+|---|---|---|---|---|---|---|---|
+| ORG-001 | Departments & Organization | CEO | 4 | 1 | planned | — | — |
+| ORG-002 | Role Cards | CEO | 4 | 1 | planned | — | — |
+| ORG-003 | RACI & Approval Matrix | CEO | 4 | 1 | planned | — | — |
+
+## 4. Operations (OPS)
+
+| ID | Title | Owner | Level | Phase | Status | Version | Next review |
+|---|---|---|---|---|---|---|---|
+| OPS-001 | Finance & Film Budgeting | Operations Manager | 4 | 4 | planned | — | — |
+| OPS-002 | Hiring & Onboarding | Operations Manager | 4 | 4 | planned | — | — |
+| OPS-003 | Freelancer Manual | Operations Manager | 4 | 4 | planned | — | — |
+| OPS-004 | Tools, Files & Asset Management | Operations Manager | 4 | 4 | planned | — | — |
+| OPS-005 | Security & Access | Operations Manager | 4 | 4 | planned | — | — |
+
+## 5. Research (RES)
+
+| ID | Title | Owner | Level | Phase | Status | Version | Next review |
+|---|---|---|---|---|---|---|---|
+| RES-001 | Editorial Standards & Ethics | Editor-in-Chief | 3 | 1 | planned | — | — |
+| RES-002 | Research & Fact-Checking Manual | Editor-in-Chief | 4 | 2 | planned | — | — |
+| RES-003 | Source Registry | Editor-in-Chief | 5 | 2 | planned | — | — |
+| RES-004 | Corrections Policy | Editor-in-Chief | 4 | 3 | planned | — | — |
+
+## 6. Storytelling (STY)
+
+| ID | Title | Owner | Level | Phase | Status | Version | Next review |
+|---|---|---|---|---|---|---|---|
+| STY-001 | Idea Evaluation & Greenlight | Editor-in-Chief | 4 | 2 | planned | — | — |
+| STY-002 | Story Structure Manual | Editor-in-Chief | 4 | 2 | planned | — | — |
+| STY-003 | Scriptwriting Manual | Editor-in-Chief | 4 | 2 | planned | — | — |
+| STY-004 | Arabic Language & Style Guide | Editor-in-Chief | 4 | 2 | planned | — | — |
+
+## 7. Production (PRD)
+
+| ID | Title | Owner | Level | Phase | Status | Version | Next review |
+|---|---|---|---|---|---|---|---|
+| PRD-001 | Production Pipeline | Head of Production | 4 | 1 | planned | — | — |
+| PRD-002 | Review & Approval Process | Head of Production | 4 | 1 | planned | — | — |
+| PRD-003 | Final QC Standard | Head of Production | 5 | 2 | planned | — | — |
+| PRD-004 | Voiceover Manual | Head of Production | 4 | 2 | planned | — | — |
+| PRD-005 | Archive & Footage Sourcing | Head of Production | 4 | 2 | planned | — | — |
+
+## 8. Post-Production (PST)
+
+| ID | Title | Owner | Level | Phase | Status | Version | Next review |
+|---|---|---|---|---|---|---|---|
+| PST-001 | Editing Manual | Head of Production | 4 | 2 | planned | — | — |
+| PST-002 | Motion Graphics Manual | Head of Production | 4 | 2 | planned | — | — |
+| PST-003 | Sound, Music & Mix | Head of Production | 4 | 2 | planned | — | — |
+| PST-004 | Colour & Delivery Specs | Head of Production | 5 | 2 | planned | — | — |
+
+## 9. Brand (BRD)
+
+| ID | Title | Owner | Level | Phase | Status | Version | Next review |
+|---|---|---|---|---|---|---|---|
+| BRD-001 | Brand Bible | Creative Director | 3 | 2 | planned | — | — |
+| BRD-002 | Visual Identity & Motion System | Creative Director | 4 | 4 | planned | — | — |
+| BRD-003 | Sonic Identity | Creative Director | 4 | 4 | planned | — | — |
+
+## 10. Distribution (DST)
+
+| ID | Title | Owner | Level | Phase | Status | Version | Next review |
+|---|---|---|---|---|---|---|---|
+| DST-001 | Title & Thumbnail Standards | Head of Growth | 4 | 3 | planned | — | — |
+| DST-002 | Publishing Manual | Head of Growth | 4 | 3 | planned | — | — |
+| DST-003 | Shorts & Social | Head of Growth | 4 | 3 | planned | — | — |
+| DST-004 | Community Management | Head of Growth | 4 | 3 | planned | — | — |
+| DST-005 | KPI Framework | Head of Growth | 4 | 3 | planned | — | — |
+| DST-006 | Post-Mortem Process | Head of Growth | 4 | 3 | planned | — | — |
+
+## 11. Legal (LGL)
+
+| ID | Title | Owner | Level | Phase | Status | Version | Next review |
+|---|---|---|---|---|---|---|---|
+| LGL-001 | Copyright & Fair Use Manual | Rights Manager | 3 | 1 | planned | — | — |
+| LGL-002 | Licence Register | Rights Manager | 5 | 2 | planned | — | — |
+| LGL-003 | Contracts & Releases | Rights Manager | 4 | 4 | planned | — | — |
+
+## 12. Templates (TPL) & Checklists (CHK)
+
+| ID | Title | Parent | Owner | Status | Version |
+|---|---|---|---|---|---|
+| TPL-001 | [Document Template](../templates/documents/TPL-001-document-template.md) | COM-003 | CEO | approved | 1.0 |
+
+Further templates and checklists are issued with the document they serve.
+
+## 13. Archived Documents
+
+| Former ID | Title | Archived | Superseded by | Location |
+|---|---|---|---|---|
+| ATL-00.2 | Knowledge Base Governance | 2026-11-30 | COM-003, COM-004 | [archive](../archive/00.2%20-%20Company%20-%20Knowledge%20Base%20Governance.md) |
+
+## 14. ID Migration Map (pre-v1.0)
+
+Before Repository v1.0, documents used `ATL-NN` IDs. Any old reference maps as follows:
+
+| Old | New | Old | New | Old | New |
+|---|---|---|---|---|---|
+| ATL-00 | COM-002 | ATL-03.2 | RES-004 | ATL-09 | PRD-002 |
+| ATL-00.1 | COM-001 | ATL-04 | RES-002 | ATL-09.1 | PRD-003 |
+| ATL-00.2 | COM-003 / COM-004 | ATL-04.1 | RES-003 | ATL-10 | DST-002 |
+| ATL-00.3 | COM-005 | ATL-05 | STY-001 | ATL-10.1 | DST-003 |
+| ATL-00.4 | COM-006 | ATL-05.1 | STY-002 | ATL-10.2 | DST-004 |
+| ATL-00.5 | COM-007 | ATL-05.2 | STY-003 | ATL-11 | DST-005 |
+| ATL-01 | ORG-001 | ATL-06 | DST-001 | ATL-11.1 | DST-006 |
+| ATL-01.1 | ORG-002 | ATL-07 | PRD-001 | ATL-12 | LGL-001 |
+| ATL-01.2 | ORG-003 | ATL-07.1 | PRD-004 | ATL-12.1 | LGL-002 |
+| ATL-02 | BRD-001 | ATL-07.2 | PRD-005 | ATL-12.2 | LGL-003 |
+| ATL-02.1 | BRD-002 | ATL-08 | PST-001 | ATL-13 | OPS-001 |
+| ATL-02.2 | BRD-003 | ATL-08.1 | PST-002 | ATL-13.1 | COM-008 |
+| ATL-03 | RES-001 | ATL-08.2 | PST-003 | ATL-14 | OPS-002 |
+| ATL-03.1 | STY-004 | ATL-08.3 | PST-004 | ATL-14.1 | OPS-003 |
+| | | | | ATL-15 | OPS-004 |
+| | | | | ATL-15.1 | OPS-005 |
+
+---
+
+## Dependencies
+| Document | Why |
+|---|---|
+| [Documentation Standard](COM-003-documentation-standard.md) | Defines IDs, statuses and levels used here |
+
+## Related Documents
+- [Charter](COM-001-charter.md)
+- [Operating System](COM-002-operating-system.md)
+
+## Future Improvements
+- Generate this register automatically from frontmatter (GitHub Action) so it can never drift from the files.
+- Add an "overdue review" view once documents reach their first review date.
+
+## Revision History
+| Date | Version | Author | Change | Reason |
+|---|---|---|---|---|
+| 2026-11-30 | 1.0 | CEO | Initial register with department IDs, archive and migration map | Split from former Knowledge Base Governance (repository audit R8) |
