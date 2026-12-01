@@ -3,12 +3,12 @@ id: COM-004
 title: Document Register
 department: Company
 type: register
-version: 1.7
+version: 1.8
 status: approved
 owner: CEO
 approver: CEO
 created: 2026-11-30
-last_reviewed: 2026-11-30
+last_reviewed: 2026-12-01
 next_review: 2027-03-01
 depends_on: [COM-003]
 related: [COM-001, COM-002]
@@ -32,6 +32,7 @@ tags: [register, documentation]
 9. [Brand (BRD)](#9-brand-brd)
 10. [Distribution (DST)](#10-distribution-dst)
 11. [Legal (LGL)](#11-legal-lgl)
+    - [11a. AI Workforce (AIS, AGT, PRM)](#11a-ai-workforce-ais-agt-prm)
 12. [Templates (TPL) & Checklists (CHK)](#12-templates-tpl--checklists-chk)
 13. [Archived Documents](#13-archived-documents)
 14. [ID Migration Map (pre-v1.0)](#14-id-migration-map-pre-v10)
@@ -51,7 +52,7 @@ tags: [register, documentation]
 |---|---|---|---|---|---|---|---|
 | COM-001 | [Charter](COM-001-charter.md) | CEO | 1 | 1 | approved | 2.0 | 2027-03-01 |
 | COM-002 | [Operating System](COM-002-operating-system.md) | CEO | 2 | 1 | approved | 1.2 | 2027-03-01 |
-| COM-003 | [Documentation Standard](COM-003-documentation-standard.md) | CEO | 2 | 1 | approved | 1.1 | 2027-03-01 |
+| COM-003 | [Documentation Standard](COM-003-documentation-standard.md) | CEO | 2 | 1 | approved | 1.2 | 2027-03-01 |
 | COM-004 | [Document Register](COM-004-document-register.md) | CEO (maintained by Knowledge & Asset Manager) | 5 | 1 | approved | 1.1 | 2027-03-01 |
 | COM-005 | [Decision Log](COM-005-decision-log.md) | CEO | 5 | 1 | approved | 1.0 | 2027-03-01 |
 | COM-006 | Ten-Year Strategy | CEO | 2 | 4 | planned | — | — |
@@ -113,7 +114,7 @@ tags: [register, documentation]
 | PRD-005 | Archive & Footage Sourcing | Head of Production | 4 | 2 | planned | — | — |
 | PRD-006 | [Stage Manual](../production/PRD-006-stage-manual.md) | Head of Production | 4 | 1 | approved | 1.5 | 2027-03-01 |
 | PRD-007 | [Production Metrics & KPIs](../production/PRD-007-production-metrics-and-kpis.md) | Head of Production | 5 | 1 | approved | 1.0 | 2027-03-01 |
-| PRD-008 | [AI & Automation in Production](../production/PRD-008-ai-and-automation-in-production.md) | Head of Production | 3 | 1 | approved | 1.3 | 2027-03-01 |
+| PRD-008 | [AI & Automation in Production](../production/PRD-008-ai-and-automation-in-production.md) | Head of Production | 3 | 1 | approved | 2.0 | 2027-03-01 |
 
 ## 8. Post-Production (PST)
 
@@ -153,6 +154,39 @@ tags: [register, documentation]
 | LGL-001 | [Copyright & Fair Use Manual](../legal/LGL-001-copyright-and-fair-use-manual.md) | Rights Manager | 3 | 1 | approved | 1.0 | 2027-03-01 |
 | LGL-002 | Licence Register | Rights Manager | 5 | 2 | planned | — | — |
 | LGL-003 | Contracts & Releases | Rights Manager | 4 | 4 | planned | — | — |
+
+## 11a. AI Workforce (AIS, AGT, PRM)
+
+Added in Repository v1.1. Prompts (`PRM`) are listed here when the prompt library is created.
+
+| ID | Title | Owner | Level | Phase | Status | Version | Next review |
+|---|---|---|---|---|---|---|---|
+| AIS-001 | [AI Workforce Operating Model](../ai/AIS-001-ai-workforce-operating-model.md) | CEO | 4 | 1 | approved | 1.0 | 2027-03-01 |
+| AGT-001 | [CEO Agent](../ai/agents/AGT-001-ceo-agent.md) | Founder/CEO | 5 | 1 | approved | 1.0 | 2027-03-01 |
+| AGT-002 | [Executive Producer Agent (Orchestrator)](../ai/agents/AGT-002-executive-producer-agent.md) | Executive Producer | 5 | 1 | approved | 1.0 | 2027-03-01 |
+| AGT-003 | [Documentation Manager Agent](../ai/agents/AGT-003-documentation-manager-agent.md) | Knowledge & Asset Manager | 5 | 1 | approved | 1.0 | 2027-03-01 |
+| AGT-004 | [Development Scout Agent](../ai/agents/AGT-004-development-scout-agent.md) | Development Producer | 5 | 1 | approved | 1.0 | 2027-03-01 |
+| AGT-005 | [Research Director Agent](../ai/agents/AGT-005-research-director-agent.md) | Lead Researcher | 5 | 1 | approved | 1.0 | 2027-03-01 |
+| AGT-006 | [Football Historian Agent](../ai/agents/AGT-006-football-historian-agent.md) | Lead Researcher | 5 | 1 | approved | 1.0 | 2027-03-01 |
+| AGT-007 | [Archivist Agent](../ai/agents/AGT-007-archivist-agent.md) | Archive Producer | 5 | 1 | approved | 1.0 | 2027-03-01 |
+| AGT-008 | [Fact Checker Agent](../ai/agents/AGT-008-fact-checker-agent.md) | Fact-Checker | 5 | 1 | approved | 1.0 | 2027-03-01 |
+| AGT-009 | [Story Editor Agent](../ai/agents/AGT-009-story-editor-agent.md) | Head Writer | 5 | 1 | approved | 1.0 | 2027-03-01 |
+| AGT-010 | [Scriptwriter Agent](../ai/agents/AGT-010-scriptwriter-agent.md) | Head Writer | 5 | 1 | approved | 1.0 | 2027-03-01 |
+| AGT-011 | [Hook Engineer Agent](../ai/agents/AGT-011-hook-engineer-agent.md) | Head Writer | 5 | 1 | approved | 1.0 | 2027-03-01 |
+| AGT-012 | [Arabic Language Agent](../ai/agents/AGT-012-arabic-language-agent.md) | Arabic Language Editor | 5 | 1 | approved | 1.0 | 2027-03-01 |
+| AGT-013 | [Standards & Ethics Agent](../ai/agents/AGT-013-standards-and-ethics-agent.md) | Editor-in-Chief | 5 | 1 | approved | 1.0 | 2027-03-01 |
+| AGT-014 | [Creative Director Agent](../ai/agents/AGT-014-creative-director-agent.md) | Creative Director | 5 | 1 | approved | 1.0 | 2027-03-01 |
+| AGT-015 | [Visual Director Agent](../ai/agents/AGT-015-visual-director-agent.md) | Visual Director | 5 | 1 | approved | 1.0 | 2027-03-01 |
+| AGT-016 | [Motion Graphics Director Agent](../ai/agents/AGT-016-motion-graphics-director-agent.md) | Lead Motion Designer | 5 | 1 | approved | 1.0 | 2027-03-01 |
+| AGT-017 | [Video Editor Agent](../ai/agents/AGT-017-video-editor-agent.md) | Lead Editor | 5 | 1 | approved | 1.0 | 2027-03-01 |
+| AGT-018 | [Sound Designer Agent](../ai/agents/AGT-018-sound-designer-agent.md) | Sound Lead | 5 | 1 | approved | 1.0 | 2027-03-01 |
+| AGT-019 | [Rights & Clearance Agent](../ai/agents/AGT-019-rights-and-clearance-agent.md) | Rights Manager | 5 | 1 | approved | 1.0 | 2027-03-01 |
+| AGT-020 | [QA Manager Agent](../ai/agents/AGT-020-quality-assurance-manager-agent.md) | QA Lead | 5 | 1 | approved | 1.0 | 2027-03-01 |
+| AGT-021 | [Thumbnail Director Agent](../ai/agents/AGT-021-thumbnail-director-agent.md) | Packaging Lead | 5 | 1 | approved | 1.0 | 2027-03-01 |
+| AGT-022 | [SEO Director Agent](../ai/agents/AGT-022-seo-director-agent.md) | Packaging Lead | 5 | 1 | approved | 1.0 | 2027-03-01 |
+| AGT-023 | [Publishing & Community Agent](../ai/agents/AGT-023-publishing-and-community-agent.md) | Publishing Manager | 5 | 1 | approved | 1.0 | 2027-03-01 |
+| AGT-024 | [Analytics Director Agent](../ai/agents/AGT-024-analytics-director-agent.md) | Audience Analyst | 5 | 1 | approved | 1.0 | 2027-03-01 |
+| AGT-025 | [Knowledge Curator Agent](../ai/agents/AGT-025-knowledge-curator-agent.md) | Knowledge & Asset Manager | 5 | 1 | approved | 1.0 | 2027-03-01 |
 
 ## 12. Templates (TPL) & Checklists (CHK)
 
@@ -234,6 +268,7 @@ Before Repository v1.0, documents used `ATL-NN` IDs. Any old reference maps as f
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 1.8 | CEO | Execution layer: new §11a AI Workforce with AIS-001 and AGT-001 to AGT-025 (Repository v1.1); PRD-008 2.0; COM-003 1.2 | DEC-014 |
 | 2026-12-01 | 1.7 | CEO | Visual Direction Bible: BRD-002 retitled "Visual Direction Bible" and approved (moved to phase 1); new BRD-004 Typography, Colour & Readability, BRD-005 Graphics System, BRD-006 Archive & Image Treatment, TPL-012 Film Visual Treatment, CHK-012 Visual Direction Review; CHK-004 1.1, CHK-005 2.0, CHK-006 3.0; PRD-006 1.5, PRD-008 1.3, ORG-001 1.1 | DEC-013 |
 | 2026-12-01 | 1.6 | CEO | Copyright & Fair Use: LGL-001 approved; new TPL-011 Clearance Log; CHK-006 2.0; PRD-001 1.1, PRD-006 1.4, PRD-008 1.2, RES-001 1.1 (links) | DEC-012 |
 | 2026-12-01 | 1.5 | CEO | Editorial Standards & Ethics: RES-001 approved; new TPL-010 Editorial Referral Record and CHK-011 Editorial Key Review; CHK-001 2.0, CHK-003 3.0, CHK-007 2.0; RES-002 1.1, PRD-006 1.3, PRD-008 1.1 (links) | DEC-011 |
