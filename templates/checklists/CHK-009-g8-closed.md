@@ -3,12 +3,12 @@ id: CHK-009
 title: G8 Closed Checklist
 department: Production Management
 type: checklist
-version: 1.0
+version: 2.0
 status: approved
 owner: Head of Production
 approver: Head of Production
 created: 2026-11-30
-last_reviewed: 2026-11-30
+last_reviewed: 2026-12-01
 next_review: 2027-03-01
 depends_on: [PRD-001, PRD-002, ORG-003]
 related: [PRD-006, PRD-007]
@@ -41,6 +41,7 @@ tags: [checklist, gate, g8]
 - [ ] Minor document changes merged with revision history lines (S36)
 - [ ] Major changes registered as AIPs with numbers
 - [ ] Source Registry and Glossary updated where relevant
+- [ ] Football knowledge base updated: every A/B claim about a recurring entity entered, new entities stubbed, entry IDs listed in the research package (KNW-001 §7)
 - [ ] Correction claims all resolved by the EIC
 - [ ] Project folder audited: every gate record present and signed in order
 - [ ] Project archived on the shared drive per OPS-004; README status set to closed
@@ -85,4 +86,5 @@ tags: [checklist, gate, g8]
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 2.0 | CEO | New pass line: football knowledge base updated (KNW-001 §7) | Major: new check; DEC-016 |
 | 2026-11-30 | 1.0 | CEO | Initial version | Documentary Production System (DEC-008) |

@@ -3,7 +3,7 @@ id: RES-002
 title: Research & Historical Verification Bible
 department: Research & Verification
 type: manual
-version: 1.1
+version: 2.0
 status: approved
 owner: Lead Researcher
 approver: Editor-in-Chief
@@ -267,8 +267,8 @@ Steps R03–R08 overlap in practice: a source found late (R03) may add evidence 
 | **Purpose** | Keep what this research taught us, so the next film starts further ahead. |
 | **Owner** | Lead Researcher · Knowledge & Asset Manager |
 | **Inputs** | Locked research package; later, the day-90 post-mortem (S35) |
-| **Actions** | Within 5 working days of G1: 1. Add new sources and reliability notes to the Source Registry (RES-003). 2. Add myths investigated and their verdicts to the myth file (RES-007 §6). 3. Add names and terms to the Glossary (COM-007). At S36: 4. Add research lessons from the post-mortem; propose changes to this Bible through COM-010. |
-| **Outputs** | Registry, myth file and glossary entries; lessons; AIPs where needed |
+| **Actions** | Within 5 working days of G1: 1. Add new sources and reliability notes to the Source Registry (RES-003). 2. Add myths investigated and their verdicts to the myth file (RES-007 §6). 3. Add names and terms to the Glossary (COM-007). 4. Add verified facts, disputes, myths and open questions about recurring entities to the football knowledge base ([KNW-001](../knowledge/KNW-001-football-knowledge-base-standard.md) §7). At S36: 5. Add research lessons and audience corrections from the post-mortem; propose changes to this Bible through COM-010. |
+| **Outputs** | Registry, myth file, glossary and knowledge-base entries; lessons; AIPs where needed |
 | **Done when** | Updates are merged and listed in the package's "Knowledge Base Updates" item. |
 
 ## 6. Research Support After G1
@@ -449,7 +449,7 @@ Every film makes Atlas Studios smarter. After each documentary:
 
 | When | Activity | Owner | Output |
 |---|---|---|---|
-| Within 5 days of G1 | Knowledge base update (R12) | Lead Researcher | Registry, myth file, glossary entries |
+| Within 5 days of G1 | Knowledge base update (R12) | Lead Researcher | Registry, myth file, glossary and football knowledge-base entries (KNW-001) |
 | At S27 (final fact-check) | Record every fact that changed after G1 and why | Fact-Checker | Escape list for the post-mortem |
 | Day-28 post-mortem | **Research review**: what we missed, what took too long, which sources were best or worst, which corrections or comments revealed gaps | Lead Researcher | Research section of the post-mortem (DST-006) |
 | S36 | Update best practices in this Bible and its standards; improve TPL-002; strengthen the Source Registry | Lead Researcher | Minor changes or AIPs (COM-010) |
@@ -507,5 +507,6 @@ A researcher works independently on a story-critical question only after the Lea
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 2.0 | CEO | R12: football knowledge-base entries added to the update after G1 and at S36 (KNW-001) | Major: new step; DEC-016 |
 | 2026-12-01 | 1.1 | CEO | Links to RES-001 now that it is approved | Minor: COM-003 §7 |
 | 2026-11-30 | 1.0 | CEO | Initial version: mission, 16 principles, roles, 12-step workflow (R01–R12), research support after G1, 21-item research package, documentation and citation standards, translation, interviews, sensitive topics, AI in research, quality metrics, continuous improvement, onboarding. Replaces the planned "Research & Fact-Checking Manual" under the same ID | Founder brief "Research & Historical Verification Bible" (2026-11-30); DEC-009 |

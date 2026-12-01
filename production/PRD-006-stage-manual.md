@@ -3,7 +3,7 @@ id: PRD-006
 title: Stage Manual
 department: Production Management
 type: manual
-version: 1.5
+version: 2.0
 status: approved
 owner: Head of Production
 approver: CEO
@@ -1176,7 +1176,7 @@ Packaging work starts with the concept at G0 and runs as a parallel track (PRD-0
 | **Purpose** | Write what the film taught us into the company's documents, so the knowledge outlives the people who learned it. |
 | **Owner** | A: Executive Producer (G8) · R: Knowledge & Asset Manager, owners of affected documents · C: Head of Production, Chief of Staff |
 | **Required inputs** | Approved post-mortem actions; COM-010 AIP process; COM-003 documentation standard. |
-| **Expected outputs** | Document changes merged (minor) or AIPs registered (major); Source Registry additions; glossary additions; lessons added to the relevant manuals; project archived on the shared drive per OPS-004; [CHK-009](../templates/checklists/CHK-009-g8-closed.md). |
+| **Expected outputs** | Document changes merged (minor) or AIPs registered (major); Source Registry additions; glossary additions; football knowledge-base entries enriched with corrections, story notes and open questions ([KNW-001](../knowledge/KNW-001-football-knowledge-base-standard.md) §7); lessons added to the relevant manuals; project archived on the shared drive per OPS-004; [CHK-009](../templates/checklists/CHK-009-g8-closed.md). |
 | **Dependencies** | After: S35 (day 90). Feeds: G8; future films via S01. Documents: COM-003, COM-004, COM-010, COM-011. |
 | **Approval requirements** | **G8**: Knowledge & Asset Manager confirms updates; Head of Production confirms production lessons; Executive Producer closes the film. |
 | **Quality standards** | Every post-mortem action that changes a document is either merged or registered as an AIP with a number. Project folder complete (every gate record present). |
@@ -1187,6 +1187,7 @@ Packaging work starts with the concept at G0 and runs as a parallel track (PRD-0
 - [ ] Minor changes merged with revision history lines.
 - [ ] Major changes registered as AIPs.
 - [ ] Source Registry and glossary updated.
+- [ ] Football knowledge base updated and entry IDs listed (KNW-001 §7 definition of done).
 - [ ] Project folder audited for completeness.
 
 **Common mistakes**
@@ -1223,6 +1224,7 @@ Packaging work starts with the concept at G0 and runs as a parallel track (PRD-0
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 2.0 | CEO | S36: football knowledge-base update added to outputs and checklist (KNW-001) | Major: new step; DEC-016 |
 | 2026-12-01 | 1.5 | CEO | Visual stage cards (S14, S16, S17, S23, S26, S28) link to the Visual Direction set; the S14 treatment uses TPL-012; no change to stage requirements | Minor: COM-003 §7 |
 | 2026-12-01 | 1.4 | CEO | Rights stage cards (S15, S18, S27, S28) link to LGL-001 and TPL-011; no change to stage requirements (the S27 private-upload claim check is set in LGL-001 §13 and CHK-006) | Minor: COM-003 §7 |
 | 2026-12-01 | 1.3 | CEO | S05 links to RES-001 now that it is approved | Minor: COM-003 §7 |
