@@ -19,5 +19,7 @@ Department manuals (use the department folder); finance, hiring and tools (use `
 | COM-005 | [Decision Log](COM-005-decision-log.md) | approved |
 | COM-009 | [Decision Framework](COM-009-decision-framework.md) | approved |
 | COM-010 | [Governance & Continuous Improvement](COM-010-governance-and-continuous-improvement.md) | approved |
+| COM-011 | [Improvement Register](COM-011-improvement-register.md) | approved |
+| COM-012 | [Long-Term Repository Architecture Roadmap](COM-012-long-term-repository-architecture.md) | approved (roadmap only) |
 
 *Update this index in the same commit as any document added, versioned or archived here.*

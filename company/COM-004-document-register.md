@@ -3,7 +3,7 @@ id: COM-004
 title: Document Register
 department: Company
 type: register
-version: 1.12
+version: 1.13
 status: approved
 owner: CEO
 approver: CEO
@@ -54,14 +54,15 @@ tags: [register, documentation]
 | COM-001 | [Charter](COM-001-charter.md) | CEO | 1 | 1 | approved | 2.0 | 2027-03-01 |
 | COM-002 | [Operating System](COM-002-operating-system.md) | CEO | 2 | 1 | approved | 1.2 | 2027-03-01 |
 | COM-003 | [Documentation Standard](COM-003-documentation-standard.md) | CEO | 2 | 1 | approved | 1.5 | 2027-03-01 |
-| COM-004 | [Document Register](COM-004-document-register.md) | CEO (maintained by Knowledge & Asset Manager) | 5 | 1 | approved | 1.1 | 2027-03-01 |
+| COM-004 | [Document Register](COM-004-document-register.md) | CEO (maintained by Knowledge & Asset Manager) | 5 | 1 | approved | 1.13 | 2027-03-01 |
 | COM-005 | [Decision Log](COM-005-decision-log.md) | CEO | 5 | 1 | approved | 1.0 | 2027-03-01 |
 | COM-006 | Ten-Year Strategy | CEO | 2 | 4 | planned | — | — |
 | COM-007 | Glossary (Arabic / English) | Arabic Language Editor | 5 | 4 | planned | — | — |
 | COM-008 | Sponsorship & Brand-Safety Policy | CEO (maintained by Head of Partnerships) | 3 | 4 | planned | — | — |
 | COM-009 | [Decision Framework](COM-009-decision-framework.md) | CEO | 3 | 1 | approved | 1.0 | 2027-03-01 |
-| COM-010 | [Governance & Continuous Improvement](COM-010-governance-and-continuous-improvement.md) | CEO | 4 | 1 | approved | 1.0 | 2027-03-01 |
-| COM-011 | Improvement Register | Chief of Staff | 5 | 1 | planned | — | — |
+| COM-010 | [Governance & Continuous Improvement](COM-010-governance-and-continuous-improvement.md) | CEO | 4 | 1 | approved | 1.1 | 2027-03-01 |
+| COM-011 | [Improvement Register](COM-011-improvement-register.md) | Chief of Staff | 5 | 1 | approved | 1.0 | 2027-03-01 |
+| COM-012 | [Long-Term Repository Architecture Roadmap](COM-012-long-term-repository-architecture.md) | CEO | 4 | 1 | approved | 1.0 | 2027-06-01 |
 
 ## 3. Organization (ORG)
 
@@ -147,7 +148,7 @@ tags: [register, documentation]
 | DST-003 | Shorts & Social | Head of Growth | 4 | 3 | planned | — | — |
 | DST-004 | Community Management | Head of Growth | 4 | 3 | planned | — | — |
 | DST-005 | KPI Framework | Head of Growth | 4 | 3 | planned | — | — |
-| DST-006 | [Post-Mortem Process](../distribution/DST-006-post-mortem-process.md) | Head of Growth | 4 | 1 | approved | 1.0 | 2027-03-01 |
+| DST-006 | [Post-Mortem Process](../distribution/DST-006-post-mortem-process.md) | Head of Growth | 4 | 1 | approved | 2.0 | 2027-03-01 |
 
 ## 11. Legal (LGL)
 
@@ -269,7 +270,7 @@ Added in Repository v1.3. Knowledge-base entries (`KB-XXX-NNNN`) are records lis
 | CHK-006 | [G5 Final Cut & Rights Checklist](../templates/checklists/CHK-006-g5-final-cut.md) | PRD-001 | Head of Production | approved | 3.0 |
 | CHK-007 | [G6 Release Approval Checklist](../templates/checklists/CHK-007-g6-release-approval.md) | PRD-001 | Head of Production | approved | 2.0 |
 | CHK-008 | [G7 Published Checklist](../templates/checklists/CHK-008-g7-published.md) | PRD-001 | Head of Production | approved | 1.0 |
-| CHK-009 | [G8 Closed Checklist](../templates/checklists/CHK-009-g8-closed.md) | PRD-001 | Head of Production | approved | 2.0 |
+| CHK-009 | [G8 Closed Checklist](../templates/checklists/CHK-009-g8-closed.md) | PRD-001 | Head of Production | approved | 3.0 |
 | CHK-010 | [Story Quality Review Scorecard](../templates/checklists/CHK-010-story-quality-review.md) | STY-003 | Head Writer | approved | 1.0 |
 | CHK-011 | [Editorial Key Review](../templates/checklists/CHK-011-editorial-key-review.md) | RES-001 | Editor-in-Chief | approved | 1.0 |
 | CHK-012 | [Visual Direction Review](../templates/checklists/CHK-012-visual-direction-review.md) | BRD-002 | Creative Director | approved | 1.0 |
@@ -330,6 +331,7 @@ Before Repository v1.0, documents used `ATL-NN` IDs. Any old reference maps as f
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 1.13 | CEO | Continuous learning: COM-011 Improvement Register approved; new COM-012 Long-Term Repository Architecture Roadmap; DST-006 2.0, CHK-009 3.0, COM-010 1.1; own row corrected to the current version | DEC-019 |
 | 2026-12-01 | 1.12 | CEO | Asset library: new BRD-007 Asset Library Standard; BRD-002 1.1, BRD-005 1.1, COM-003 1.5 | DEC-018 |
 | 2026-12-01 | 1.11 | CEO | Production template set: TPL-014 to TPL-016, CHK-013 to CHK-017; PRD-006 2.1 | DEC-017 |
 | 2026-12-01 | 1.10 | CEO | Football knowledge base: new §11b with KNW-001; TPL-013; RES-002 2.0, PRD-006 2.0, CHK-009 2.0, AIS-001 1.2, AGT-025 1.2, COM-003 1.4 (Repository v1.3) | DEC-016 |
