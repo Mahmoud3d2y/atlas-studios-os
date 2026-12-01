@@ -3,14 +3,14 @@ id: CHK-005
 title: G4 Rough Cut Approved Checklist
 department: Production Management
 type: checklist
-version: 1.0
+version: 2.0
 status: approved
 owner: Head of Production
 approver: Head of Production
 created: 2026-11-30
-last_reviewed: 2026-11-30
+last_reviewed: 2026-12-01
 next_review: 2027-03-01
-depends_on: [PRD-001, PRD-002, ORG-003]
+depends_on: [PRD-001, PRD-002, ORG-003, BRD-002]
 related: [PRD-006, PRD-007]
 tags: [checklist, gate, g4]
 ---
@@ -38,6 +38,7 @@ tags: [checklist, gate, g4]
 - [ ] Built to the approved storyboard; deviations listed with reasons
 - [ ] Every clip traceable to an asset ID in the clearance log
 - [ ] Temp graphics and temp music marked on screen
+- [ ] Visual Direction Review at G4 completed by the Creative Director ([CHK-012](CHK-012-visual-direction-review.md)); no open Blocker
 - [ ] Story works at full length: EIC story review recorded
 - [ ] Editing rhythm and retention potential scored (PRD-007 §7, §9)
 - [ ] Internal hook and checkpoint tests done (0:30, 2:00, midpoint)
@@ -87,4 +88,5 @@ tags: [checklist, gate, g4]
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 2.0 | CEO | Added the Visual Direction Review at G4 | DEC-013 |
 | 2026-11-30 | 1.0 | CEO | Initial version | Documentary Production System (DEC-008) |

@@ -3,14 +3,14 @@ id: CHK-006
 title: G5 Final Cut & Rights Cleared Checklist
 department: Production Management
 type: checklist
-version: 2.0
+version: 3.0
 status: approved
 owner: Head of Production
 approver: Head of Production
 created: 2026-11-30
 last_reviewed: 2026-12-01
 next_review: 2027-03-01
-depends_on: [PRD-001, PRD-002, ORG-003, LGL-001]
+depends_on: [PRD-001, PRD-002, ORG-003, LGL-001, BRD-002]
 related: [PRD-006, PRD-007]
 tags: [checklist, gate, g5]
 ---
@@ -44,6 +44,7 @@ tags: [checklist, gate, g5]
 - [ ] Permitted-use assessments signed; permitted-use footage ≤ 60 s and within LGL-001 §4.2; R3 assets carry a CEO decision reference
 - [ ] Online master uploaded private ≥ 24 h; Content ID claims resolved (LGL-001 §13)
 - [ ] Licences cover all GCC territories, planned platforms, term and use
+- [ ] Visual Direction Review at G5 passed ([CHK-012](CHK-012-visual-direction-review.md)), including photosensitivity test and archive treatment log
 - [ ] Sponsor disclosure checked (if sponsored)
 - [ ] No open Blocker or Major notes
 - [ ] Rights key turned in writing by the Rights Manager
@@ -91,5 +92,6 @@ tags: [checklist, gate, g5]
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 3.0 | CEO | Added the Visual Direction Review at G5 | DEC-013 |
 | 2026-12-01 | 2.0 | CEO | Rights criteria from LGL-001: legal basis and risk rating per asset, permitted-use limits, private upload claim check | DEC-012 |
 | 2026-11-30 | 1.0 | CEO | Initial version | Documentary Production System (DEC-008) |

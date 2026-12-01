@@ -3,12 +3,12 @@ id: CHK-004
 title: G3 Edit-Ready (Storyboard & Voiceover Approved) Checklist
 department: Production Management
 type: checklist
-version: 1.0
+version: 1.1
 status: approved
 owner: Head of Production
 approver: Head of Production
 created: 2026-11-30
-last_reviewed: 2026-11-30
+last_reviewed: 2026-12-01
 next_review: 2027-03-01
 depends_on: [PRD-001, PRD-002, ORG-003]
 related: [PRD-006, PRD-007]
@@ -34,7 +34,7 @@ tags: [checklist, gate, g3]
 | Submission round | 1 / 2 / 3 (approved by HOP) / 4 (approved by EP) |
 
 ## 1. Pass Criteria
-- [ ] Visual treatment approved by the Creative Director (S14)
+- [ ] Visual treatment ([TPL-012](../documents/TPL-012-film-visual-treatment.md)) approved by the Creative Director (S14)
 - [ ] Every planned third-party asset in the clearance log with a legal basis route; Rights Manager approved the plan (S15)
 - [ ] Storyboard covers 100 % of script lines with a visual ID; 0 placeholders (S16)
 - [ ] Every reconstruction, illustration or AI-assisted image listed, labelled and approved by the EIC (CEO decision for AI imagery)
@@ -95,4 +95,5 @@ tags: [checklist, gate, g3]
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 1.1 | CEO | Names the visual treatment template | Minor: COM-003 §7 |
 | 2026-11-30 | 1.0 | CEO | Initial version | Documentary Production System (DEC-008) |
