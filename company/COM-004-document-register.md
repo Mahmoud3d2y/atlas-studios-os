@@ -3,7 +3,7 @@ id: COM-004
 title: Document Register
 department: Company
 type: register
-version: 1.6
+version: 1.7
 status: approved
 owner: CEO
 approver: CEO
@@ -65,7 +65,7 @@ tags: [register, documentation]
 
 | ID | Title | Owner | Level | Phase | Status | Version | Next review |
 |---|---|---|---|---|---|---|---|
-| ORG-001 | [Departments & Organization](../organization/ORG-001-departments-and-organization.md) | CEO | 4 | 1 | approved | 1.0 | 2027-03-01 |
+| ORG-001 | [Departments & Organization](../organization/ORG-001-departments-and-organization.md) | CEO | 4 | 1 | approved | 1.1 | 2027-03-01 |
 | ORG-002 | [Role Cards](../organization/ORG-002-role-cards.md) | CEO | 4 | 1 | approved | 1.1 | 2027-03-01 |
 | ORG-003 | [RACI & Approval Matrix](../organization/ORG-003-raci-and-approval-matrix.md) | CEO | 4 | 1 | approved | 2.0 | 2027-03-01 |
 | ORG-004 | [Communication & Collaboration System](../organization/ORG-004-communication-and-collaboration.md) | CEO | 4 | 1 | approved | 2.0 | 2027-03-01 |
@@ -111,9 +111,9 @@ tags: [register, documentation]
 | PRD-003 | Final QC Standard | QA Lead | 5 | 2 | planned | — | — |
 | PRD-004 | Voiceover Manual | Narration Director | 4 | 2 | planned | — | — |
 | PRD-005 | Archive & Footage Sourcing | Head of Production | 4 | 2 | planned | — | — |
-| PRD-006 | [Stage Manual](../production/PRD-006-stage-manual.md) | Head of Production | 4 | 1 | approved | 1.4 | 2027-03-01 |
+| PRD-006 | [Stage Manual](../production/PRD-006-stage-manual.md) | Head of Production | 4 | 1 | approved | 1.5 | 2027-03-01 |
 | PRD-007 | [Production Metrics & KPIs](../production/PRD-007-production-metrics-and-kpis.md) | Head of Production | 5 | 1 | approved | 1.0 | 2027-03-01 |
-| PRD-008 | [AI & Automation in Production](../production/PRD-008-ai-and-automation-in-production.md) | Head of Production | 3 | 1 | approved | 1.2 | 2027-03-01 |
+| PRD-008 | [AI & Automation in Production](../production/PRD-008-ai-and-automation-in-production.md) | Head of Production | 3 | 1 | approved | 1.3 | 2027-03-01 |
 
 ## 8. Post-Production (PST)
 
@@ -129,8 +129,11 @@ tags: [register, documentation]
 | ID | Title | Owner | Level | Phase | Status | Version | Next review |
 |---|---|---|---|---|---|---|---|
 | BRD-001 | Brand Bible | Creative Director | 3 | 2 | planned | — | — |
-| BRD-002 | Visual Identity & Motion System | Creative Director | 4 | 4 | planned | — | — |
+| BRD-002 | [Visual Direction Bible](../brand/BRD-002-visual-direction-bible.md) | Creative Director | 4 | 1 | approved | 1.0 | 2027-03-01 |
 | BRD-003 | Sonic Identity | Creative Director | 4 | 4 | planned | — | — |
+| BRD-004 | [Typography, Colour & Readability](../brand/BRD-004-typography-colour-and-readability.md) | Creative Director | 5 | 1 | approved | 1.0 | 2027-03-01 |
+| BRD-005 | [Graphics System](../brand/BRD-005-graphics-system.md) | Creative Director | 5 | 1 | approved | 1.0 | 2027-03-01 |
+| BRD-006 | [Archive & Image Treatment](../brand/BRD-006-archive-and-image-treatment.md) | Creative Director | 5 | 1 | approved | 1.0 | 2027-03-01 |
 
 ## 10. Distribution (DST)
 
@@ -166,17 +169,19 @@ tags: [register, documentation]
 | TPL-009 | [Documentary Script](../templates/documents/TPL-009-documentary-script.md) | STY-003 | Head Writer | approved | 1.0 |
 | TPL-010 | [Editorial Referral Record](../templates/documents/TPL-010-editorial-referral-record.md) | RES-001 | Editor-in-Chief | approved | 1.0 |
 | TPL-011 | [Clearance Log](../templates/documents/TPL-011-clearance-log.md) | LGL-001 | Rights Manager | approved | 1.0 |
+| TPL-012 | [Film Visual Treatment](../templates/documents/TPL-012-film-visual-treatment.md) | BRD-002 | Creative Director | approved | 1.0 |
 | CHK-001 | [G0 Greenlight Checklist](../templates/checklists/CHK-001-g0-greenlight.md) | PRD-001 | Head of Production | approved | 2.0 |
 | CHK-002 | [G1 Research Locked Checklist](../templates/checklists/CHK-002-g1-research-locked.md) | PRD-001 | Head of Production | approved | 2.0 |
 | CHK-003 | [G2 Script Locked Checklist](../templates/checklists/CHK-003-g2-script-locked.md) | PRD-001 | Head of Production | approved | 3.0 |
-| CHK-004 | [G3 Edit-Ready Checklist](../templates/checklists/CHK-004-g3-edit-ready.md) | PRD-001 | Head of Production | approved | 1.0 |
-| CHK-005 | [G4 Rough Cut Checklist](../templates/checklists/CHK-005-g4-rough-cut.md) | PRD-001 | Head of Production | approved | 1.0 |
-| CHK-006 | [G5 Final Cut & Rights Checklist](../templates/checklists/CHK-006-g5-final-cut.md) | PRD-001 | Head of Production | approved | 2.0 |
+| CHK-004 | [G3 Edit-Ready Checklist](../templates/checklists/CHK-004-g3-edit-ready.md) | PRD-001 | Head of Production | approved | 1.1 |
+| CHK-005 | [G4 Rough Cut Checklist](../templates/checklists/CHK-005-g4-rough-cut.md) | PRD-001 | Head of Production | approved | 2.0 |
+| CHK-006 | [G5 Final Cut & Rights Checklist](../templates/checklists/CHK-006-g5-final-cut.md) | PRD-001 | Head of Production | approved | 3.0 |
 | CHK-007 | [G6 Release Approval Checklist](../templates/checklists/CHK-007-g6-release-approval.md) | PRD-001 | Head of Production | approved | 2.0 |
 | CHK-008 | [G7 Published Checklist](../templates/checklists/CHK-008-g7-published.md) | PRD-001 | Head of Production | approved | 1.0 |
 | CHK-009 | [G8 Closed Checklist](../templates/checklists/CHK-009-g8-closed.md) | PRD-001 | Head of Production | approved | 1.0 |
 | CHK-010 | [Story Quality Review Scorecard](../templates/checklists/CHK-010-story-quality-review.md) | STY-003 | Head Writer | approved | 1.0 |
 | CHK-011 | [Editorial Key Review](../templates/checklists/CHK-011-editorial-key-review.md) | RES-001 | Editor-in-Chief | approved | 1.0 |
+| CHK-012 | [Visual Direction Review](../templates/checklists/CHK-012-visual-direction-review.md) | BRD-002 | Creative Director | approved | 1.0 |
 
 Further templates and checklists are issued with the document they serve.
 
@@ -229,6 +234,7 @@ Before Repository v1.0, documents used `ATL-NN` IDs. Any old reference maps as f
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 1.7 | CEO | Visual Direction Bible: BRD-002 retitled "Visual Direction Bible" and approved (moved to phase 1); new BRD-004 Typography, Colour & Readability, BRD-005 Graphics System, BRD-006 Archive & Image Treatment, TPL-012 Film Visual Treatment, CHK-012 Visual Direction Review; CHK-004 1.1, CHK-005 2.0, CHK-006 3.0; PRD-006 1.5, PRD-008 1.3, ORG-001 1.1 | DEC-013 |
 | 2026-12-01 | 1.6 | CEO | Copyright & Fair Use: LGL-001 approved; new TPL-011 Clearance Log; CHK-006 2.0; PRD-001 1.1, PRD-006 1.4, PRD-008 1.2, RES-001 1.1 (links) | DEC-012 |
 | 2026-12-01 | 1.5 | CEO | Editorial Standards & Ethics: RES-001 approved; new TPL-010 Editorial Referral Record and CHK-011 Editorial Key Review; CHK-001 2.0, CHK-003 3.0, CHK-007 2.0; RES-002 1.1, PRD-006 1.3, PRD-008 1.1 (links) | DEC-011 |
 | 2026-11-30 | 1.4 | CEO | Storytelling Bible: STY-002 retitled "Storytelling Bible" and approved with STY-003 (both moved to phase 1); new STY-005 Characters & Narrative Devices, TPL-009 Documentary Script, CHK-010 Story Quality Review Scorecard; CHK-003 2.0, PRD-006 1.2 | DEC-010 |

@@ -3,7 +3,7 @@ id: PRD-008
 title: AI & Automation in Production
 department: Production Management
 type: policy
-version: 1.2
+version: 1.3
 status: approved
 owner: Head of Production
 approver: CEO
@@ -188,11 +188,12 @@ A breach of a red line is a Blocker at any gate and is reviewed in the film's po
 ## Future Improvements
 - Publish the approved AI tool list as an OPS register once OPS-004 exists.
 - Build automations 1–3 of §6 first, then measure their effect on cycle time and first-pass yield.
-- Write an on-screen label style for reconstructions in BRD-002.
+- ~~Write an on-screen label style for reconstructions in BRD-002.~~ Done: BRD-002 §13 and BRD-005.
 
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 1.3 | CEO | Future improvement on reconstruction labels marked done (BRD-002 §13) | Minor: COM-003 §7 |
 | 2026-12-01 | 1.2 | CEO | Links to LGL-001 now that it is approved | Minor: COM-003 §7 |
 | 2026-12-01 | 1.1 | CEO | Links to RES-001 now that it is approved | Minor: COM-003 §7 |
 | 2026-11-30 | 1.0 | CEO | Initial version: position, three control levels, red lines, AI and human control by stage, verification rules, workflow automation roadmap, AI use log and disclosure, tools, data and rights | Founder brief "Documentary Production System" (2026-11-30); DEC-008 |

@@ -24,6 +24,7 @@
 | TPL-009 | [Documentary Script](documents/TPL-009-documentary-script.md) | STY-003 | approved |
 | TPL-010 | [Editorial Referral Record](documents/TPL-010-editorial-referral-record.md) | RES-001 | approved |
 | TPL-011 | [Clearance Log](documents/TPL-011-clearance-log.md) | LGL-001 | approved |
+| TPL-012 | [Film Visual Treatment](documents/TPL-012-film-visual-treatment.md) | BRD-002 | approved |
 | CHK-001 | [G0 Greenlight](checklists/CHK-001-g0-greenlight.md) | PRD-001 | approved |
 | CHK-002 | [G1 Research Locked](checklists/CHK-002-g1-research-locked.md) | PRD-001 | approved |
 | CHK-003 | [G2 Script Locked](checklists/CHK-003-g2-script-locked.md) | PRD-001 | approved |
@@ -35,5 +36,6 @@
 | CHK-009 | [G8 Closed](checklists/CHK-009-g8-closed.md) | PRD-001 | approved |
 | CHK-010 | [Story Quality Review](checklists/CHK-010-story-quality-review.md) | STY-003 | approved |
 | CHK-011 | [Editorial Key Review](checklists/CHK-011-editorial-key-review.md) | RES-001 | approved |
+| CHK-012 | [Visual Direction Review](checklists/CHK-012-visual-direction-review.md) | BRD-002 | approved |
 
 IDs are issued in the [Document Register](../company/COM-004-document-register.md).

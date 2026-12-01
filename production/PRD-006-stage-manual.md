@@ -3,7 +3,7 @@ id: PRD-006
 title: Stage Manual
 department: Production Management
 type: manual
-version: 1.4
+version: 1.5
 status: approved
 owner: Head of Production
 approver: CEO
@@ -503,9 +503,9 @@ These apply to all 36 stages and are not repeated on each card.
 |---|---|
 | **Purpose** | Find out what the film can actually show: what archive, photographs, documents, locations and reference material exist, what they look like, and what visual language suits this story. |
 | **Owner** | A: Visual Director · R: Visual Director, Archive Producer · C: Creative Director, Lead Researcher, Rights Manager |
-| **Required inputs** | Research dossier (archive leads); greenlight visual approach; locked script (from G2; scouting may start at G1); brand documents (BRD-001, BRD-002, when written). |
-| **Expected outputs** | `03-storyboard/AS-NNNN-visual-research.md`: visual inventory by beat (available, possible, unavailable), reference board (look, colour, typography, pace), visual treatment proposal (archive, photographs, maps, graphics, reconstruction, location footage, interviews), mood board on the shared drive. |
-| **Dependencies** | After: G1 (scouting), G2 (treatment). Feeds: S15, S16, S17. Documents: BRD-001, BRD-002, PRD-005 (when written). |
+| **Required inputs** | Research dossier (archive leads); greenlight visual approach; locked script (from G2; scouting may start at G1); brand documents: [BRD-002](../brand/BRD-002-visual-direction-bible.md) Visual Direction Bible and its companions BRD-004 to BRD-006; BRD-001 (when written). |
+| **Expected outputs** | `03-storyboard/AS-NNNN-visual-research.md`: visual inventory by beat (available, possible, unavailable), reference board (look, colour, typography, pace), visual treatment proposal ([TPL-012](../templates/documents/TPL-012-film-visual-treatment.md): motifs, archive, photographs, maps, graphics, reconstruction, location footage, interviews, pace, deviations), mood board on the shared drive. |
+| **Dependencies** | After: G1 (scouting), G2 (treatment). Feeds: S15, S16, S17. Documents: [BRD-002](../brand/BRD-002-visual-direction-bible.md), [BRD-006](../brand/BRD-006-archive-and-image-treatment.md); BRD-001, PRD-005 (when written). |
 | **Approval requirements** | Creative Director approves the visual treatment. |
 | **Quality standards** | Every beat has at least one visual option marked with its availability and likely rights route. Treatment fits the brand and does not depend on unlicensed match footage. |
 | **KPIs** | % of beats with an available visual; visual research cycle time. |
@@ -566,7 +566,7 @@ These apply to all 36 stages and are not repeated on each card.
 | **Owner** | A: Creative Director (G3) · R: Visual Director · C: Head Writer, Lead Editor, Lead Motion Designer, Sound Lead, Archive Producer, Editor-in-Chief |
 | **Required inputs** | Locked script; beat sheet; visual inventory and approved treatment; rights plan. |
 | **Expected outputs** | `03-storyboard/AS-NNNN-storyboard.md` from [TPL-005](../templates/documents/TPL-005-storyboard-and-visual-plan.md): for every script line, the visual (asset ID or graphic ID or reconstruction ID), shot type, movement, on-screen text, sound intention, music intention, estimated duration, emotion; frames or animatic for key sequences on the shared drive. |
-| **Dependencies** | After: G2, S14, S15. Feeds: S17, S18, S19, G3. Documents: BRD-002, PST-001 (when written), PRD-007 §6. |
+| **Dependencies** | After: G2, S14, S15. Feeds: S17, S18, S19, G3. Documents: [BRD-002](../brand/BRD-002-visual-direction-bible.md) §5–§8, §13, PRD-007 §6; PST-001 (when written). |
 | **Approval requirements** | Storyboard review meeting; Editor-in-Chief (truth of visuals, reconstruction labels), Rights Manager (every asset has a route), Lead Editor (editability), Head Writer (fidelity) sign; Creative Director approves at G3. |
 | **Quality standards** | 100 % of script lines have a planned visual. No placeholder ("TBD", "find in edit"). Every reconstruction, re-enactment or AI-assisted image is labelled on screen as such (ORG-003 §5, PRD-008). No static image held longer than 8 seconds without motion or intention. Visual density score ≥ 4.0 (PRD-007 §6). |
 | **KPIs** | Visual density score; % lines with planned visual (target 100 %); storyboard revision rounds. |
@@ -596,9 +596,9 @@ These apply to all 36 stages and are not repeated on each card.
 |---|---|
 | **Purpose** | Specify every graphic before it is built: data, maps, timelines, titles, lower thirds, quotes and explanatory animation, with verified content and a consistent style. |
 | **Owner** | A: Creative Director · R: Lead Motion Designer · C: Fact-Checker, Visual Director, Lead Editor, Arabic Language Editor |
-| **Required inputs** | Storyboard (draft or approved); claims register; BRD-002 Visual Identity & Motion System and PST-002 Motion Graphics Manual (when written). |
+| **Required inputs** | Storyboard (draft or approved); claims register; [BRD-005 Graphics System](../brand/BRD-005-graphics-system.md) and [BRD-004 Typography, Colour & Readability](../brand/BRD-004-typography-colour-and-readability.md); PST-002 Motion Graphics Manual (when written). |
 | **Expected outputs** | `06-motion-sound/AS-NNNN-graphics-list.md`: graphic ID, purpose, content (with claim ID for every number, name and date), Arabic text as approved by the Language Editor, style template, duration, complexity, build estimate. |
-| **Dependencies** | After: S16 (draft). Feeds: S19, S23. Documents: BRD-002, PST-002 (when written). |
+| **Dependencies** | After: S16 (draft). Feeds: S19, S23. Documents: [BRD-005](../brand/BRD-005-graphics-system.md); PST-002 (when written). |
 | **Approval requirements** | Fact-Checker signs the content of every data graphic; Creative Director approves style and scope. |
 | **Quality standards** | Every number on a graphic carries a claim ID. Arabic typography follows the brand system; right-to-left layout correct. Maps use internationally neutral borders and names checked for regional sensitivity. Build estimate fits schedule. |
 | **KPIs** | Graphics changed after build for content errors (target 0); graphics build hours vs estimate. |
@@ -784,7 +784,7 @@ These apply to all 36 stages and are not repeated on each card.
 | **Owner** | A: Creative Director · R: Lead Motion Designer, Motion Designer(s) · C: Fact-Checker, Arabic Language Editor, Editor |
 | **Required inputs** | Approved graphics list; picture lock; brand templates. |
 | **Expected outputs** | Rendered graphics in the edit; motion project files on the shared drive; graphics QC record in `06-motion-sound/`. |
-| **Dependencies** | After: S17, S22. Feeds: S26, S27. Documents: BRD-002, PST-002 (when written). |
+| **Dependencies** | After: S17, S22. Feeds: S26, S27. Documents: [BRD-004](../brand/BRD-004-typography-colour-and-readability.md), [BRD-005](../brand/BRD-005-graphics-system.md); PST-002 (when written). |
 | **Approval requirements** | Fact-Checker re-checks the content on the rendered graphic; Creative Director approves style. |
 | **Quality standards** | Content identical to the approved graphics list; Arabic typesetting correct; safe areas respected; legible on mobile screens. |
 | **KPIs** | Graphics errors found at S27 or QC (target 0); build hours vs estimate. |
@@ -866,7 +866,7 @@ These apply to all 36 stages and are not repeated on each card.
 |---|---|
 | **Purpose** | Give the film a consistent, intentional look and produce the online master to delivery spec, treating archive with respect (restoration, not falsification). |
 | **Owner** | A: Head of Production · R: Colourist, Editor · C: Creative Director, Visual Director |
-| **Required inputs** | Picture lock with graphics; PST-004 Colour & Delivery Specs and BRD-002 (when written). |
+| **Required inputs** | Picture lock with graphics; [BRD-002](../brand/BRD-002-visual-direction-bible.md) §4 (Atlas grade), [BRD-006](../brand/BRD-006-archive-and-image-treatment.md); PST-004 Colour & Delivery Specs (when written). |
 | **Expected outputs** | Graded, conformed online master; textless version; delivery files per spec. |
 | **Dependencies** | After: S22, S23. Feeds: S27, S31. Documents: PST-004 (when written). |
 | **Approval requirements** | Creative Director approves the grade at G5. |
@@ -933,7 +933,7 @@ Packaging work starts with the concept at G0 and runs as a parallel track (PRD-0
 | **Owner** | A: Head of Growth · R: Packaging Lead, Thumbnail Designer · C: Editor-in-Chief (truth veto), Creative Director (brand veto), Rights Manager |
 | **Required inputs** | Packaging concept from G0; audience brief; frozen master (stills); cleared images; DST-001 Title & Thumbnail Standards (when written). |
 | **Expected outputs** | `07-packaging/AS-NNNN-thumbnail-brief.md`; 3–5 thumbnail options; test results (internal panel or platform test); final thumbnail and two alternates for testing after launch; source of every image element recorded. |
-| **Dependencies** | After: G0 (concept), G5 (final). Feeds: S30, S31. Documents: [LGL-001](../legal/LGL-001-copyright-and-fair-use-manual.md) §4.3, §6; DST-001, BRD-002 (when written). |
+| **Dependencies** | After: G0 (concept), G5 (final). Feeds: S30, S31. Documents: [LGL-001](../legal/LGL-001-copyright-and-fair-use-manual.md) §4.3, §6; [BRD-004](../brand/BRD-004-typography-colour-and-readability.md); DST-001 (when written). |
 | **Approval requirements** | Packaging review: Editor-in-Chief (truth), Creative Director (brand), Rights Manager (images cleared); Head of Growth approves. |
 | **Quality standards** | Every image element cleared and recorded. Shows something that is in the film or faithfully represents it. Legible at 160 px width. Arabic text, if any, ≤ 4 words and correctly rendered. No fake reactions, misleading arrows or invented scenes. |
 | **KPIs** | CTR at 24 h and 7 days vs channel median (DST-005); packaging truth check first-pass rate. |
@@ -1223,6 +1223,7 @@ Packaging work starts with the concept at G0 and runs as a parallel track (PRD-0
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 1.5 | CEO | Visual stage cards (S14, S16, S17, S23, S26, S28) link to the Visual Direction set; the S14 treatment uses TPL-012; no change to stage requirements | Minor: COM-003 §7 |
 | 2026-12-01 | 1.4 | CEO | Rights stage cards (S15, S18, S27, S28) link to LGL-001 and TPL-011; no change to stage requirements (the S27 private-upload claim check is set in LGL-001 §13 and CHK-006) | Minor: COM-003 §7 |
 | 2026-12-01 | 1.3 | CEO | S05 links to RES-001 now that it is approved | Minor: COM-003 §7 |
 | 2026-11-30 | 1.2 | CEO | Story stage cards (S08–S11) link to the Storytelling Bible; S11 approval is now the full Story Quality Review (adds clarity, emotional impact and originality to the existing narrative and pacing thresholds) | DEC-010 |

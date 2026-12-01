@@ -3,12 +3,12 @@ id: ORG-001
 title: Departments & Organization
 department: Executive Office
 type: manual
-version: 1.0
+version: 1.1
 status: approved
 owner: CEO
 approver: CEO
 created: 2026-11-30
-last_reviewed: 2026-11-30
+last_reviewed: 2026-12-01
 next_review: 2027-03-01
 depends_on: [COM-001, COM-002, COM-003]
 related: [ORG-002, ORG-003, ORG-004, COM-009, COM-010, PRD-001]
@@ -336,7 +336,7 @@ Every department is specified with the same fields. KPI targets marked *quarterl
 
 **Responsibilities**
 - Brand Bible: positioning, tone, visual language, "Atlas quality" bars (BRD-001).
-- Visual identity and motion system; typography for Arabic and Latin (BRD-002).
+- Visual Direction Bible and its companions: typography and colour, graphics system, archive treatment (BRD-002, BRD-004 to BRD-006).
 - Visual treatment for each film (look, colour palette, graphic style) before edit starts.
 - Creative review at rough cut (G4) and final cut (G5).
 - Approve brand assets in `assets/`.
@@ -358,7 +358,7 @@ Every department is specified with the same fields. KPI targets marked *quarterl
 
 **Depends on:** D04 (script tone), D08–D10 (execution), D12 (packaging), D16 (assets).
 
-**Owns:** BRD-001 Brand Bible · BRD-002 Visual Identity & Motion System · BRD-003 Sonic Identity. **Maintains:** `assets/` (with D16).
+**Owns:** BRD-001 Brand Bible · [BRD-002 Visual Direction Bible](../brand/BRD-002-visual-direction-bible.md) · [BRD-004](../brand/BRD-004-typography-colour-and-readability.md) to [BRD-006](../brand/BRD-006-archive-and-image-treatment.md) · BRD-003 Sonic Identity. **Maintains:** `assets/` (with D16).
 
 ---
 
@@ -898,4 +898,5 @@ Common working rules for all departments:
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 1.1 | CEO | D05 responsibilities and owned documents updated to the Visual Direction set (BRD-002 retitled, BRD-004 to BRD-006 added) | DEC-013 |
 | 2026-11-30 | 1.0 | CEO | Initial version: 18 departments in 8 divisions, hierarchy, authority questions, staffing stages, full department specifications, interfaces, shared standards | Founder brief "Company Architecture" (2026-11-30) |
