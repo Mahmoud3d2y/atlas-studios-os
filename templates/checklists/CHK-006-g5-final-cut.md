@@ -3,14 +3,14 @@ id: CHK-006
 title: G5 Final Cut & Rights Cleared Checklist
 department: Production Management
 type: checklist
-version: 1.0
+version: 2.0
 status: approved
 owner: Head of Production
 approver: Head of Production
 created: 2026-11-30
-last_reviewed: 2026-11-30
+last_reviewed: 2026-12-01
 next_review: 2027-03-01
-depends_on: [PRD-001, PRD-002, ORG-003]
+depends_on: [PRD-001, PRD-002, ORG-003, LGL-001]
 related: [PRD-006, PRD-007]
 tags: [checklist, gate, g5]
 ---
@@ -40,7 +40,9 @@ tags: [checklist, gate, g5]
 - [ ] Final mix within loudness and peak spec; narration intelligible on phone and headphones; stems and cue sheet delivered (S25)
 - [ ] Online master and textless version to spec; colourised or upscaled archive labelled where it could mislead (S26)
 - [ ] Final fact-check of every spoken and on-screen claim at timecode (S27)
-- [ ] Every asset in the timeline matched to the clearance log by timecode
+- [ ] Every asset in the timeline matched to the clearance log ([TPL-011](../documents/TPL-011-clearance-log.md)) by timecode, with a legal basis code and risk rating (LGL-001 §3, §9)
+- [ ] Permitted-use assessments signed; permitted-use footage ≤ 60 s and within LGL-001 §4.2; R3 assets carry a CEO decision reference
+- [ ] Online master uploaded private ≥ 24 h; Content ID claims resolved (LGL-001 §13)
 - [ ] Licences cover all GCC territories, planned platforms, term and use
 - [ ] Sponsor disclosure checked (if sponsored)
 - [ ] No open Blocker or Major notes
@@ -89,4 +91,5 @@ tags: [checklist, gate, g5]
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 2.0 | CEO | Rights criteria from LGL-001: legal basis and risk rating per asset, permitted-use limits, private upload claim check | DEC-012 |
 | 2026-11-30 | 1.0 | CEO | Initial version | Documentary Production System (DEC-008) |

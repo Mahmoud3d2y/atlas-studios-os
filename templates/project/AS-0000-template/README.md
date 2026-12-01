@@ -59,7 +59,7 @@ Required by [RES-001 §12](../../../research/RES-001-editorial-standards-and-eth
 | 05-edit | Edit brief, review notes per cut | Project files, proxies, footage |
 | 06-motion-sound | Graphics list, music cue sheet | Motion projects, music, SFX, stems |
 | 07-packaging | Titles, thumbnail brief, description, chapters | Thumbnail files |
-| 08-rights | Clearance log: every asset and its legal basis | Licence PDFs |
+| 08-rights | Clearance log (TPL-011): every asset, its legal basis and risk rating; permitted-use assessments | Licence PDFs, permissions, releases |
 | 09-review-qc | Signed gate checklists, revision log (TPL-004), QC report, Editorial key review (CHK-011), release sign-off sheet, film scorecard | — |
 | 10-release | Publish record, Shorts plan, sponsor deliverables | Masters, subtitles, Shorts |
 | 11-post-mortem | Performance reports day 1/7/28/90 (TPL-006), post-mortems day 7/28/90 (TPL-007) | — |
