@@ -2,14 +2,14 @@
 
 > Template: [TPL-014](../../../templates/documents/TPL-014-greenlight-and-research-brief.md) · Gate: G0 ([CHK-001](../../../templates/checklists/CHK-001-g0-greenlight.md)) · Pilot film approved by the Founder, 2026-12-01.
 >
-> **Status: DRAFT for the G0 decision.** Every fact below is **UNVERIFIED** until the Lead Researcher checks it in S05–S07. Facts are listed only to show the story exists; the leads in §3 say where they come from. Nothing here is narration.
+> **Status: APPROVED at G0 by the Founder, 2026-12-01, with the conditions in §9.** Every fact below is **UNVERIFIED** until the Lead Researcher checks it in S05–S07. Facts are listed only to show the story exists; the leads in §3 say where they come from. Nothing here is narration.
 
 | Field | Value |
 |---|---|
 | Working title | الساحر — بابلو أيمار (*The Magician — Pablo Aimar*), working |
 | Development Producer / date | Draft by AI (AGT-002 Executive Producer Agent role, PRM-043) for the Founder, 2026-12-01 |
 | Target runtime | 22–28 min |
-| Version | v01 |
+| Version | v02 (G0 conditions added) |
 
 **Pilot shortcut.** For the pilot, S01 (idea card), S02 (opportunity analysis) and S03 (audience brief) are folded into this brief (§1 and §5). This is logged as a process lesson in COM-011 if it works, so the next film does not repeat three separate documents for one decision.
 
@@ -18,7 +18,7 @@
 |---|---|
 | Logline | The playmaker Messi grew up wanting to be, whose body never let his talent finish its story, finds his ending not on the pitch but on the bench in Lusail, crying as the boy who copied him lifts the World Cup. |
 | Angle (why Atlas, why now) | The 2022 World Cup was won in Qatar, the Gulf's own stage, so the ending is local to our first audience. Arabic YouTube has Messi films everywhere and almost nothing on the people who made him. This film gives a new angle on a story the audience already loves. |
-| Central question | What is a great footballer worth if his greatness never shows in trophies or numbers? |
+| Central question | **How did one of football's greatest talents become remembered mainly as "Messi's idol"?** (set by the Founder at G0; replaces v01) |
 | Protagonist | Pablo César Aimar, born in Río Cuarto, Córdoba, Argentina (born 3 Nov 1979, UNVERIFIED). |
 | Three-act sketch | **Act 1, the gift:** a small, frail boy from Río Cuarto; River Plate; the 10 that Maradona and a young Messi watched. **Act 2, the cost:** Valencia's title years, then injuries, moves (Zaragoza, Benfica, Johor in Malaysia), and a body that keeps stopping him; return to River and retirement in 2015; a one-match comeback at his hometown club Estudiantes de Río Cuarto. **Turn:** he becomes a teacher, first of youth national teams, then assistant to Scaloni (from 2018). **Ending:** Qatar 2022, the bench at Lusail, the champion he could not be as a player. |
 | Emotional promise (STY-002) | Tenderness and vindication: talent is not wasted if it is passed on. |
@@ -90,10 +90,21 @@ What finding would stop or reshape this film:
 
 ---
 
-## G0 decision needed
+## 9. G0 Conditions (Founder, 2026-12-01)
+1. **Research:** in Spanish, English, Arabic and Portuguese where useful; primary or highly trusted sources (FIFA, CONMEBOL, UEFA, AFA, clubs, official interviews, books, archived newspapers, match reports, broadcast footage, historical databases). Every important claim carries its original source; disagreements between sources are documented; no statement enters the script unverified.
+2. **Editorial goal:** a cinematic documentary, not a biography. The audience should finish thinking "I never knew this story": forgotten moments, hidden connections, emotional turning points, surprising facts. No Wikipedia-style narration.
+3. **Central question:** every chapter moves toward answering it.
+4. **Audience:** Saudi Arabia, UAE, Qatar, Kuwait, Bahrain, Oman first; all Arabic-speaking fans second. It must work for viewers who never saw Aimar play.
+5. **Visual thinking:** for every important scene, suggest archive footage, photographs, newspapers, TV graphics, maps, tactical boards, motion graphics, match footage, statistics, quotes and sound ideas.
+6. **Before narration:** complete research dossier, timeline, fact verification report, source bibliography, documentary structure, emotional arc, scene cards, visual references, motion-graphics opportunities, hook analysis, thumbnail ideas, title candidates.
+7. **Standard:** optimise for excellence, not speed. If research reveals a stronger story, recommend a new structure before the script.
+
+**How this works with the AI red lines (PRD-008):** the AI research team finds, sources, grades and cross-checks every claim (RES-005, RES-006) and documents conflicts; the Founder signs G1. Narration is written by a human writer after the research phase is approved (red line 4, kept by the Founder on 2026-12-01).
+
+## G0 sign-off
 | Sign-off | Who | Status |
 |---|---|---|
 | Capacity | Head of Production | pending |
 | Rights feasibility | Rights Manager | pending |
 | Packaging concept | Packaging Lead | pending |
-| **G0 approval** | Editor-in-Chief (at this stage: the Founder) | **pending** |
+| **G0 approval** | Editor-in-Chief (at this stage: the Founder) | **approved 2026-12-01, with conditions (§9)** |

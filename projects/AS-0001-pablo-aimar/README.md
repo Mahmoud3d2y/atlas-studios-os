@@ -2,12 +2,12 @@
 project_id: AS-0001
 working_title: الساحر — بابلو أيمار (The Magician — Pablo Aimar)
 final_title:
-status: idea            # idea | greenlit | research | script | pre-production | post | review | published | closed | on-hold | stopped | archived  (PRD-001 §10)
-current_gate: G0 (pending)
+status: research            # idea | greenlit | research | script | pre-production | post | review | published | closed | on-hold | stopped | archived  (PRD-001 §10)
+current_gate: G0 passed; next G1
 editor_in_chief:
 producer:
 editor:
-greenlight_date:
+greenlight_date: 2026-12-01
 target_publish_date: 2027-02-19
 published_date:
 youtube_url:
@@ -24,7 +24,7 @@ The playmaker Messi grew up wanting to be, whose body never let his talent finis
 ## Gate Log
 | Gate | Date passed | Approved by | Notes |
 |---|---|---|---|
-| G0 Greenlight | | | |
+| G0 Greenlight | 2026-12-01 | Founder (acting Editor-in-Chief) | Approved with conditions: four-language research, original source for every important claim, disagreements documented, central question "How did one of football's greatest talents become remembered mainly as Messi's idol?", Gulf audience, visual suggestions per scene, full research package approved before any narration |
 | G1 Research locked | | | |
 | G2 Script locked | | | |
 | G3 Edit-ready (storyboard & VO approved) | | | |
