@@ -3,12 +3,12 @@ id: DST-006
 title: Post-Mortem Process
 department: Audience Development
 type: process
-version: 1.0
+version: 2.0
 status: approved
 owner: Head of Growth
 approver: CEO
 created: 2026-11-30
-last_reviewed: 2026-11-30
+last_reviewed: 2026-12-01
 next_review: 2027-03-01
 depends_on: [PRD-001, PRD-007, COM-010]
 related: [PRD-002, PRD-006, DST-005, COM-003, COM-011]
@@ -72,7 +72,7 @@ The Producer collects inputs into the report template ([TPL-007](../templates/do
 | Review notes and QC report | Film folder | | ✓ | |
 | Budget vs actual | Head of Production | | ✓ | |
 | AI use log | Project README | | ✓ | |
-| Status of earlier actions | Improvement Register (COM-011) | | | ✓ |
+| Status of earlier actions | [Improvement Register (COM-011)](../company/COM-011-improvement-register.md) | | | ✓ |
 
 ## 4. The Post-Mortem Meeting
 
@@ -114,7 +114,7 @@ A lesson is accepted only if it passes all four tests.
 | **Causal** | "Retention was low." | "The hook promised the final, which appears at 18:00; packaging and structure promised different films." |
 | **Actionable** | "Be more careful with facts." | "Add 'implication check' to the S13 checklist and CHK-003 (owner: Lead Researcher, by next review)." |
 
-Each lesson is tagged with **stage** (S01–S36), **area** (Truth, Story, Picture, Sound, Packaging, Audience, Process, Tools, People) and **document** affected.
+Each lesson is tagged with **stage** (S01–S36), **area** (Truth, Story, Picture, Sound, Packaging, Audience, Process, Tools, People, AI, Knowledge) and **document** affected.
 
 ## 7. From Lesson to Knowledge Base
 
@@ -131,6 +131,10 @@ Stage S36 turns lessons into permanent changes. The Knowledge & Asset Manager ro
 | Rights | LGL-001, LGL-002, PRD-005 | Rights Manager |
 | Process, gates, reviews | PRD-001, PRD-002, PRD-006, PRD-007, CHK-001 to CHK-009 | Head of Production |
 | AI and tools | PRD-008, OPS-004 | Head of Production, Knowledge & Asset Manager |
+| AI agents and prompts | AIS-001, agent cards (AGT), prompts (PRM) under AIS-002 | Agent owners; CEO for scope or authority changes |
+| Football knowledge | Knowledge-base entries under KNW-001 | Lead Researcher |
+| Templates and checklists | TPL and CHK documents | Owner of the parent process |
+| Brand assets | Asset library under BRD-007 | Creative Director |
 | People and roles | ORG-002, OPS-002, OPS-003 | CEO, Operations Manager |
 
 **Routing rules (COM-003, COM-010):**
@@ -139,9 +143,11 @@ Stage S36 turns lessons into permanent changes. The Knowledge & Asset Manager ro
 - Where the affected document is still planned, the lesson is added to that document's entry in the Improvement Register so it is written in from the start.
 - New verified sources go to the Source Registry (RES-003); new terms and spellings to the Glossary (COM-007).
 
+**Six-way learning check.** After every film's day-90 post-mortem, the Knowledge & Asset Manager completes the film's row in COM-011 §2: what changed, with IDs, in (1) the football knowledge base, (2) prompts, (3) templates and checklists, (4) best practices in the manuals, (5) AI agents, and (6) standards and brand assets. Each cell is *updated*, *no change needed* (with a reason) or *action open*. G8 checks the row (CHK-009).
+
 ## 8. Actions and Follow-through
 
-- Every action is entered in the **Improvement Register (COM-011)** with the film number, lesson, owner, due date and status. Until COM-011 is created, the Chief of Staff keeps the list in the leadership sync notes.
+- Every action is entered in the **[Improvement Register (COM-011)](../company/COM-011-improvement-register.md)** with the film number, lesson, owner, due date and status.
 - Open actions are reviewed at the weekly leadership sync (ORG-004 §3.1) and at each day-90 review.
 - **Target:** ≥ 70 % of actions closed within one quarter (PRD-007 §10).
 - An action overdue by more than 30 days is escalated to the CEO.
@@ -186,7 +192,7 @@ The review record is filed with the quarterly planning notes and summarised in t
 - [PRD-006 Stage Manual](../production/PRD-006-stage-manual.md), stages S33–S36
 - [COM-003 Documentation Standard](../company/COM-003-documentation-standard.md)
 - [ORG-004 Communication & Collaboration System](../organization/ORG-004-communication-and-collaboration.md)
-- DST-005 KPI Framework (planned); COM-011 Improvement Register (planned)
+- DST-005 KPI Framework (planned); [COM-011 Improvement Register](../company/COM-011-improvement-register.md)
 
 ## Future Improvements
 - Generate the input pack automatically from the board and analytics (PRD-008 §6).
@@ -196,4 +202,5 @@ The review record is filed with the quarterly planning notes and summarised in t
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 2.0 | CEO | §7: routing for AI agents, prompts, football knowledge, templates and brand assets; six-way learning check after every film (COM-011 §2); §6: areas AI and Knowledge; §8: links to COM-011 now that it exists | Major: new step; DEC-019 |
 | 2026-11-30 | 1.0 | CEO | Initial version: principles, day 1/7/28/90 schedule, inputs, meeting, nine-section report, lesson tests, routing to the knowledge base, actions, quarterly learning review, roles | Founder brief "Documentary Production System" (2026-11-30); DEC-008 |

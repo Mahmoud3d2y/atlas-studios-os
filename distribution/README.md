@@ -12,7 +12,7 @@ Film-specific publish records (`projects/`).
 ## Documents
 | ID | Title | Status |
 |---|---|---|
-| DST-006 | [Post-Mortem Process](DST-006-post-mortem-process.md): day 7/28/90 reviews, lessons, knowledge base updates | approved 1.0 |
+| DST-006 | [Post-Mortem Process](DST-006-post-mortem-process.md): day 7/28/90 reviews, lessons, routing, six-way learning check | approved 2.0 |
 
 Planned: DST-001 to DST-005 ([Document Register](../company/COM-004-document-register.md)).
 

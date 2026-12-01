@@ -3,12 +3,12 @@ id: COM-010
 title: Governance & Continuous Improvement
 department: Company
 type: process
-version: 1.0
+version: 1.1
 status: approved
 owner: CEO
 approver: CEO
 created: 2026-11-30
-last_reviewed: 2026-11-30
+last_reviewed: 2026-12-01
 next_review: 2027-03-01
 depends_on: [COM-001, COM-002, COM-003]
 related: [COM-004, COM-005, ORG-001, ORG-003, ORG-004, PRD-002, PRD-003, DST-006]
@@ -47,7 +47,7 @@ Each governance area has one rule document, one owner and one control that prove
 | **Organization** | [ORG-001](../organization/ORG-001-departments-and-organization.md), [ORG-002](../organization/ORG-002-role-cards.md) | CEO | Role and reporting changes as L3 decisions | Decision Log |
 | **Risk** | COM-002 §10 | CEO | Quarterly risk review | Quarterly planning notes |
 | **Audits** | This document §3 | CEO | Audit calendar | Audit reports |
-| **Continuous improvement** | This document §4–5 | CEO; run by Chief of Staff | AIP process; monthly retrospective | Improvement Register (COM-011) |
+| **Continuous improvement** | This document §4–5 | CEO; run by Chief of Staff | AIP process; monthly retrospective | [Improvement Register (COM-011)](COM-011-improvement-register.md) |
 
 ## 2. Governance Calendar
 
@@ -83,7 +83,7 @@ Audits check that what we *say* we do is what we *actually* do. An auditor is ne
 | **Major** | Gate signed by the wrong role; overdue Level 1–3 review | 30 days |
 | **Minor** | Broken link; missing revision line | Next monthly retrospective |
 
-Every finding has an owner and a due date and is tracked in the Improvement Register until closed.
+Every finding has an owner and a due date and is tracked in the [Improvement Register](COM-011-improvement-register.md) until closed.
 
 ## 4. Continuous Improvement System
 
@@ -184,4 +184,5 @@ The operating system itself has KPIs, reviewed quarterly:
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 1.1 | CEO | Links to COM-011 Improvement Register now that it exists | Minor: COM-003 §7; DEC-019 |
 | 2026-11-30 | 1.0 | CEO | Initial version: governance map, calendar, audit programme, continuous improvement system, AIP process, system KPIs, non-compliance handling | Founder brief "Company Architecture" (2026-11-30) |

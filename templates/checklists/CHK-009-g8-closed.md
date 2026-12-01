@@ -3,7 +3,7 @@ id: CHK-009
 title: G8 Closed Checklist
 department: Production Management
 type: checklist
-version: 2.0
+version: 3.0
 status: approved
 owner: Head of Production
 approver: Head of Production
@@ -38,6 +38,7 @@ tags: [checklist, gate, g8]
 - [ ] Post-mortem reports filed for day 7, 28 and 90 (S35)
 - [ ] Every lesson passes the four tests (specific, evidenced, causal, actionable; DST-006 §6)
 - [ ] Every action has an owner, a due date and an Improvement Register entry
+- [ ] Six-way learning check row complete in COM-011 §2: knowledge base, prompts, templates, best practices, AI agents, standards and assets (DST-006 §7)
 - [ ] Minor document changes merged with revision history lines (S36)
 - [ ] Major changes registered as AIPs with numbers
 - [ ] Source Registry and Glossary updated where relevant
@@ -86,5 +87,6 @@ tags: [checklist, gate, g8]
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 3.0 | CEO | New pass line: six-way learning check (COM-011 §2) | Major: new check; DEC-019 |
 | 2026-12-01 | 2.0 | CEO | New pass line: football knowledge base updated (KNW-001 §7) | Major: new check; DEC-016 |
 | 2026-11-30 | 1.0 | CEO | Initial version | Documentary Production System (DEC-008) |
