@@ -3,7 +3,7 @@ id: AIS-002
 title: Prompt Library Standard
 department: Executive Office
 type: standard
-version: 1.0
+version: 1.1
 status: approved
 owner: CEO
 approver: CEO
@@ -39,6 +39,7 @@ tags: [ai, prompts, versioning, evaluation]
 ai/prompts/
   README.md                 index of every prompt
   core/                     L1 constitution (one prompt)
+  workspace/                master prompts for single-workspace use (e.g. a custom GPT or Claude Project); always loaded after L1
   agents/                   L2 role prompts (one per agent card)
   research/                 L3 task prompts, by department
   verification/
@@ -156,4 +157,5 @@ A prompt is archived when its task disappears, its agent retires or a new prompt
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 1.1 | CEO | §1: `workspace/` folder for master prompts used in a single AI workspace (PRM-043) | Minor: COM-003 §7; DEC-020 |
 | 2026-12-01 | 1.0 | CEO | Initial version: library structure, file format, writing rules, versioning, golden sets, running, security, retirement | Founder brief "Execution System & Long-Term Architecture" (2026-12-01); DEC-015 |

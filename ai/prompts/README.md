@@ -4,7 +4,7 @@
 > **Owner.** CEO (each prompt: its owner) · **ID code:** `PRM` · Standard: [AIS-002 Prompt Library Standard](../AIS-002-prompt-library-standard.md) · Architecture: [AIS-001 §6](../AIS-001-ai-workforce-operating-model.md#6-prompt-architecture)
 
 ## What belongs here
-Approved prompts in the format of AIS-002 §2: `core/` (L1), `agents/` (L2), and one folder per department for L3 task prompts.
+Approved prompts in the format of AIS-002 §2: `core/` (L1), `workspace/` (master prompts for one AI workspace), `agents/` (L2), and one folder per department for L3 task prompts.
 
 ## What does not belong here
 Context packs and outputs (project folders); golden sets (`ai/evals/`, from the third film); credentials or confidential material (never).
@@ -16,6 +16,7 @@ L1 + the agent's L2 + the task's L3, loaded from `main`, plus the context pack t
 | ID | Prompt | Layer | Agents | Owner | Version |
 |---|---|---|---|---|---|
 | PRM-001 | [Atlas Agent Constitution](core/PRM-001-atlas-constitution.md) | L1 | All agents | CEO | 1.0 |
+| PRM-043 | [Atlas Executive Team Master Prompt](workspace/PRM-043-atlas-executive-team-master-prompt.md) ("Atlas GPT"; single-workspace use, after PRM-001) | L2 (workspace) | All agents, by role | CEO | 1.0 |
 | PRM-002 | [CEO Agent Role Prompt](agents/PRM-002-ceo-agent-role.md) | L2 | AGT-001 | Founder/CEO | 1.0 |
 | PRM-003 | [Executive Producer Agent (Orchestrator) Role Prompt](agents/PRM-003-executive-producer-agent-role.md) | L2 | AGT-002 | Executive Producer | 1.0 |
 | PRM-004 | [Documentation Manager Agent Role Prompt](agents/PRM-004-documentation-manager-agent-role.md) | L2 | AGT-003 | Knowledge & Asset Manager | 1.0 |
@@ -58,6 +59,6 @@ L1 + the agent's L2 + the task's L3, loaded from `main`, plus the context pack t
 | PRM-041 | [Gate Pre-Check](qa/PRM-041-gate-pre-check.md) | L3 | AGT-020, AGT-002 | QA Lead | 1.0 |
 | PRM-042 | [Music and SFX Cue Sheet](sound/PRM-042-cue-sheet.md) | L3 | AGT-018 | Sound Lead | 1.0 |
 
-**Next number:** PRM-043. New L3 prompts are added when a task repeats on two films (AIS-002 §3).
+**Next number:** PRM-044. New L3 prompts are added when a task repeats on two films (AIS-002 §3).
 
 *Update this index in the same commit as any prompt added, versioned or retired.*
