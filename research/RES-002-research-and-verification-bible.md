@@ -3,12 +3,12 @@ id: RES-002
 title: Research & Historical Verification Bible
 department: Research & Verification
 type: manual
-version: 1.0
+version: 1.1
 status: approved
 owner: Lead Researcher
 approver: Editor-in-Chief
 created: 2026-11-30
-last_reviewed: 2026-11-30
+last_reviewed: 2026-12-01
 next_review: 2027-03-01
 depends_on: [COM-001, COM-009, PRD-001, PRD-006, PRD-008]
 related: [RES-003, RES-005, RES-006, RES-007, RES-001, RES-004, PRD-002, PRD-007, DST-006]
@@ -19,7 +19,7 @@ tags: [research, verification, methodology, truth, history]
 
 > **Purpose.** The method by which Atlas Studios establishes what is true about football history: the philosophy, the twelve-step research workflow, the research package every film receives, the documentation and citation standard, the rules for translation, witnesses, sensitive topics and AI, and how research gets better after every film.
 > **Applies to.** Every researcher, fact-checker, writer and editor who handles facts, staff or freelance. A researcher who follows this Bible and its companion standards should be able to deliver a research package that meets the company's bar without further guidance.
-> **Authority.** Approved by the Editor-in-Chief. Editorial ethics in general are set by Editorial Standards & Ethics (RES-001, planned); where RES-001 is written and the two differ, RES-001 applies.
+> **Authority.** Approved by the Editor-in-Chief. Editorial ethics in general are set by [Editorial Standards & Ethics (RES-001)](RES-001-editorial-standards-and-ethics.md); where the two differ, RES-001 applies.
 > **Companion standards.** [RES-005 Source Hierarchy & Evidence Standard](RES-005-source-hierarchy-and-evidence-standard.md) (how to rate a source) · [RES-006 Fact Verification & Confidence Framework](RES-006-fact-verification-and-confidence-framework.md) (how to verify a claim) · [RES-007 Myths & Disputed Events](RES-007-myths-and-disputed-events.md) (how to handle legend and controversy) · [RES-003 Source Registry](RES-003-source-registry.md) (what we already know about sources).
 
 ## Contents
@@ -495,7 +495,8 @@ A researcher works independently on a story-critical question only after the Lea
 - [RES-003 Source Registry](RES-003-source-registry.md)
 - [TPL-002 Research Dossier](../templates/documents/TPL-002-research-dossier.md) and [CHK-002 G1 Research Locked](../templates/checklists/CHK-002-g1-research-locked.md)
 - [PRD-002 Review & Approval Process](../production/PRD-002-review-and-approval-process.md), [PRD-007 Production Metrics & KPIs](../production/PRD-007-production-metrics-and-kpis.md), [DST-006 Post-Mortem Process](../distribution/DST-006-post-mortem-process.md)
-- Planned: RES-001 Editorial Standards & Ethics, RES-004 Corrections Policy, COM-007 Glossary, LGL-003 Contracts & Releases
+- [RES-001 Editorial Standards & Ethics](RES-001-editorial-standards-and-ethics.md)
+- Planned: RES-004 Corrections Policy, COM-007 Glossary, LGL-003 Contracts & Releases
 
 ## Future Improvements
 - Add worked examples from the first three Atlas films (one per research step).
@@ -506,4 +507,5 @@ A researcher works independently on a story-critical question only after the Lea
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 1.1 | CEO | Links to RES-001 now that it is approved | Minor: COM-003 §7 |
 | 2026-11-30 | 1.0 | CEO | Initial version: mission, 16 principles, roles, 12-step workflow (R01–R12), research support after G1, 21-item research package, documentation and citation standards, translation, interviews, sensitive topics, AI in research, quality metrics, continuous improvement, onboarding. Replaces the planned "Research & Fact-Checking Manual" under the same ID | Founder brief "Research & Historical Verification Bible" (2026-11-30); DEC-009 |

@@ -3,12 +3,12 @@ id: PRD-006
 title: Stage Manual
 department: Production Management
 type: manual
-version: 1.2
+version: 1.3
 status: approved
 owner: Head of Production
 approver: CEO
 created: 2026-11-30
-last_reviewed: 2026-11-30
+last_reviewed: 2026-12-01
 next_review: 2027-03-01
 depends_on: [PRD-001, PRD-002, ORG-003, ORG-004]
 related: [PRD-007, PRD-008, DST-006, RES-002, RES-005, RES-006, RES-007, STY-002, STY-005, STY-003, PST-001, DST-001, LGL-001]
@@ -216,7 +216,7 @@ These apply to all 36 stages and are not repeated on each card.
 | **Owner** | A: Lead Researcher · R: Researcher(s) · C: Head Writer (story questions), Archive Producer (visual leads) |
 | **Required inputs** | Signed greenlight brief with research questions; Source Registry (RES-003, when written); access to archives, databases and press libraries. |
 | **Expected outputs** | `01-research/AS-NNNN-research-dossier.md` from [TPL-002](../templates/documents/TPL-002-research-dossier.md): timeline, people, places, matches and numbers, quotes with original language and context, context section, competing accounts, open questions, archive and interview leads. |
-| **Dependencies** | After: G0. Feeds: S06, S07, S14 (visual leads). Documents: [RES-002](../research/RES-002-research-and-verification-bible.md) steps R02–R04, R06, R08; RES-001 (when written). |
+| **Dependencies** | After: G0. Feeds: S06, S07, S14 (visual leads). Documents: [RES-002](../research/RES-002-research-and-verification-bible.md) steps R02–R04, R06, R08; [RES-001](../research/RES-001-editorial-standards-and-ethics.md). |
 | **Approval requirements** | Lead Researcher accepts the dossier as complete before S06. |
 | **Quality standards** | Every entry has at least one source with tier and access date. Quotes carry the original language text and the source of the translation. Contemporary sources are sought for every key event. Each research question in the brief is answered or marked open. |
 | **KPIs** | Research completeness (% of research questions answered); source mix (% T1 sources); research cycle time. |
@@ -1223,6 +1223,7 @@ Packaging work starts with the concept at G0 and runs as a parallel track (PRD-0
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 1.3 | CEO | S05 links to RES-001 now that it is approved | Minor: COM-003 §7 |
 | 2026-11-30 | 1.2 | CEO | Story stage cards (S08–S11) link to the Storytelling Bible; S11 approval is now the full Story Quality Review (adds clarity, emotional impact and originality to the existing narrative and pacing thresholds) | DEC-010 |
 | 2026-11-30 | 1.1 | CEO | Research stage cards (S05–S07, S13) now link to the Research Bible and its standards; no change to stage requirements (RES-005 keeps the same tiers and source rule) | DEC-009 |
 | 2026-11-30 | 1.0 | CEO | Initial version: 36 stage cards with purpose, owner, inputs, outputs, dependencies, approvals, quality standards, KPIs, checklist, common mistakes, failure conditions and definition of done | Founder brief "Documentary Production System" (2026-11-30); DEC-008 |
