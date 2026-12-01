@@ -3,7 +3,7 @@ id: PRD-006
 title: Stage Manual
 department: Production Management
 type: manual
-version: 2.0
+version: 2.1
 status: approved
 owner: Head of Production
 approver: CEO
@@ -176,7 +176,7 @@ These apply to all 36 stages and are not repeated on each card.
 | **Purpose** | Put the whole film on two pages so the company can make an informed yes or no: story, angle, sources, rights, look, packaging concept, risks, schedule and budget. |
 | **Owner** | A: Editor-in-Chief (G0) · R: Development Producer · C: Head of Production, Rights Manager, Packaging Lead, Creative Director, Lead Researcher |
 | **Required inputs** | Idea card; opportunity analysis; audience brief; rights feasibility note from the Rights Manager; capacity check from the Head of Production. |
-| **Expected outputs** | `00-planning/AS-NNNN-greenlight-brief.md`: logline, angle, central question, protagonist, three-act sketch, known sources (tier), research questions, rights feasibility and visual approach, packaging concept, sensitivity assessment, target runtime, schedule, budget, kill criteria (what finding would stop the film). Project folder created from the template; project number issued. |
+| **Expected outputs** | `00-planning/AS-NNNN-greenlight-brief.md` from [TPL-014](../templates/documents/TPL-014-greenlight-and-research-brief.md): logline, angle, central question, protagonist, three-act sketch, known sources (tier), research questions, rights feasibility and visual approach, packaging concept, sensitivity assessment, target runtime, schedule, budget, kill criteria (what finding would stop the film). Project folder created from the template; project number issued. |
 | **Dependencies** | After: S01–S03. Feeds: G0, then S05. Documents: STY-001 (when written), ORG-003 §2, CHK-001. |
 | **Approval requirements** | **G0** per ORG-003: sign-offs by Head of Production (capacity), Rights Manager (feasibility), Packaging Lead (packaging concept); approval by the Editor-in-Chief; CEO informed at slate lock. |
 | **Quality standards** | Logline in one sentence with protagonist, conflict and stakes. At least three credible sources named. Visual approach does not depend on unlicensed match footage. Kill criteria written. |
@@ -315,7 +315,7 @@ These apply to all 36 stages and are not repeated on each card.
 | **Purpose** | Find the story inside the facts: the human centre, the central dramatic question, the emotional spine and the ending that gives the film meaning, without bending a single fact. |
 | **Owner** | A: Head Writer · R: Head Writer (or Scriptwriter), Lead Researcher · C: Editor-in-Chief, Creative Director |
 | **Required inputs** | Locked research dossier and claims register; greenlight brief; audience brief. |
-| **Expected outputs** | `02-script/AS-NNNN-story-discovery.md`: protagonist and what they want, central question, stakes, the turn, the ending and its meaning, emotional spine (what the viewer should feel at start, middle and end), what the story is *not* about, list of the strongest verified moments. |
+| **Expected outputs** | `02-script/AS-NNNN-story-discovery.md` ([TPL-015](../templates/documents/TPL-015-documentary-outline.md) part A): protagonist and what they want, central question, stakes, the turn, the ending and its meaning, emotional spine (what the viewer should feel at start, middle and end), what the story is *not* about, list of the strongest verified moments. |
 | **Dependencies** | After: G1. Feeds: S09. Documents: [STY-002](../storytelling/STY-002-storytelling-bible.md) §1–§3, [STY-005](../storytelling/STY-005-characters-and-narrative-devices.md) §1, COM-009 §6–§7. |
 | **Approval requirements** | Editor-in-Chief agrees the central question and angle before S09. |
 | **Quality standards** | The central question can be answered only by watching the film. The emotional spine is supported by verified moments, not by invented ones. The ending is true and earned. |
@@ -345,7 +345,7 @@ These apply to all 36 stages and are not repeated on each card.
 | **Purpose** | Design the structure before writing prose: the hook, the acts, the order of revelations, the rhythm of tension and release, and where each emotional and informational beat falls in time. |
 | **Owner** | A: Editor-in-Chief · R: Head Writer · C: Creative Director, Lead Editor, Packaging Lead (hook and promise) |
 | **Required inputs** | Agreed story discovery note; claims register; target runtime; packaging concept. |
-| **Expected outputs** | `02-script/AS-NNNN-beat-sheet.md`: cold open and hook (first 30 seconds), act structure with timings, beat list (each beat: claim IDs used, emotion, information, visual idea), emotional curve, revelation order, open loops and where they close, chapter points. |
+| **Expected outputs** | `02-script/AS-NNNN-beat-sheet.md` from [TPL-015](../templates/documents/TPL-015-documentary-outline.md): cold open and hook (first 30 seconds), act structure with timings, beat list (each beat: claim IDs used, emotion, information, visual idea), emotional curve, revelation order, open loops and where they close, chapter points. |
 | **Dependencies** | After: S08. Feeds: S10, S16 (visual ideas). Documents: [STY-002](../storytelling/STY-002-storytelling-bible.md) §4–§9, PRD-007 §4–§5. |
 | **Approval requirements** | Editor-in-Chief approves the beat sheet. |
 | **Quality standards** | The hook states or implies the central question within 30 seconds and matches the packaging promise. No flat stretch longer than 90 seconds without a turn, reveal or emotional shift. Every beat references claim IDs. Emotional pacing score ≥ 4.0 on the PRD-007 rubric. |
@@ -597,7 +597,7 @@ These apply to all 36 stages and are not repeated on each card.
 | **Purpose** | Specify every graphic before it is built: data, maps, timelines, titles, lower thirds, quotes and explanatory animation, with verified content and a consistent style. |
 | **Owner** | A: Creative Director · R: Lead Motion Designer · C: Fact-Checker, Visual Director, Lead Editor, Arabic Language Editor |
 | **Required inputs** | Storyboard (draft or approved); claims register; [BRD-005 Graphics System](../brand/BRD-005-graphics-system.md) and [BRD-004 Typography, Colour & Readability](../brand/BRD-004-typography-colour-and-readability.md); PST-002 Motion Graphics Manual (when written). |
-| **Expected outputs** | `06-motion-sound/AS-NNNN-graphics-list.md`: graphic ID, purpose, content (with claim ID for every number, name and date), Arabic text as approved by the Language Editor, style template, duration, complexity, build estimate. |
+| **Expected outputs** | `06-motion-sound/AS-NNNN-graphics-list.md` from [TPL-016](../templates/documents/TPL-016-motion-graphics-plan.md): graphic ID, purpose, content (with claim ID for every number, name and date), Arabic text as approved by the Language Editor, style template, duration, complexity, build estimate. |
 | **Dependencies** | After: S16 (draft). Feeds: S19, S23. Documents: [BRD-005](../brand/BRD-005-graphics-system.md); PST-002 (when written). |
 | **Approval requirements** | Fact-Checker signs the content of every data graphic; Creative Director approves style and scope. |
 | **Quality standards** | Every number on a graphic carries a claim ID. Arabic typography follows the brand system; right-to-left layout correct. Maps use internationally neutral borders and names checked for regional sensitivity. Build estimate fits schedule. |
@@ -657,7 +657,7 @@ These apply to all 36 stages and are not repeated on each card.
 | **Purpose** | Turn the storyboard into an executable post-production plan: project setup, media management, sequence order, rhythm targets, review points and the schedule to G5. |
 | **Owner** | A: Head of Production · R: Lead Editor · C: Producer, Lead Motion Designer, Sound Lead, Colourist, Media Librarian |
 | **Required inputs** | Storyboard; graphics list; music plan; clearance log status; PST-001 Editing Manual and PST-004 Colour & Delivery Specs (when written). |
-| **Expected outputs** | `05-edit/AS-NNNN-editing-plan.md`: editor assignment, project template, media and proxy plan, rhythm targets per act (average shot length range, pace intentions), sequence build order, hand-off points to motion, sound and colour, review dates for G4 and G5, risk list. Edit project prepared, media ingested and logged (no cutting). |
+| **Expected outputs** | Asset checklist for G3 ([CHK-013](../templates/checklists/CHK-013-asset-checklist.md)); `05-edit/AS-NNNN-editing-plan.md`: editor assignment, project template, media and proxy plan, rhythm targets per act (average shot length range, pace intentions), sequence build order, hand-off points to motion, sound and colour, review dates for G4 and G5, risk list. Edit project prepared, media ingested and logged (no cutting). |
 | **Dependencies** | After: S16–S18. Feeds: G3, S21. Documents: PST-001, PST-004, OPS-004 (when written). |
 | **Approval requirements** | Head of Production approves schedule and resources; signed at G3. |
 | **Quality standards** | Schedule fits PRD-001 §8 and WIP limits. Media naming and folder structure follow OPS-004. Rhythm targets stated per act. Every dependency (VO, assets, graphics) has a date. |
@@ -722,7 +722,7 @@ These apply to all 36 stages and are not repeated on each card.
 | **Purpose** | Build the whole film at full length to the storyboard so the team can judge whether the story works on screen, and lock the structure. |
 | **Owner** | A: Executive Producer (G4) · R: Editor (Lead Editor supervises) · C: Producer, Editor-in-Chief, Creative Director, Rights Manager |
 | **Required inputs** | **G3 signed**; approved VO; storyboard; available assets; editing plan. |
-| **Expected outputs** | Assembly (internal); rough cut `AS-NNNN-cut-v0N` with temp graphics and temp music marked; rough-cut review notes; revision log entries; Shorts candidate moments marked. |
+| **Expected outputs** | Assembly (internal); rough cut `AS-NNNN-cut-v0N` with temp graphics and temp music marked; editor's self-check ([CHK-014](../templates/checklists/CHK-014-editing-checklist.md)); rough-cut review notes; revision log entries; Shorts candidate moments marked. |
 | **Dependencies** | After: G3. Feeds: G4, S22. Documents: PST-001 (when written), ORG-004 §3.2 (rough-cut review). |
 | **Approval requirements** | **G4** per ORG-003: Editor-in-Chief (story), Creative Director (creative), Rights Manager (preliminary clearance) sign; Executive Producer approves. |
 | **Quality standards** | Full length within ±10 % of target. Follows the storyboard; every deviation is noted with a reason. Every clip in the timeline has an asset ID in the clearance log. Editing rhythm and retention potential scored (PRD-007 §7, §9). |
@@ -754,7 +754,7 @@ These apply to all 36 stages and are not repeated on each card.
 | **Purpose** | Refine rhythm, transitions, performance of the narration in picture, and emotional timing until the cut is ready to lock. |
 | **Owner** | A: Head of Production · R: Editor · C: Lead Editor, Creative Director, Producer |
 | **Required inputs** | G4 signed; consolidated rough-cut notes; licensed assets arriving. |
-| **Expected outputs** | Fine cut versions; picture lock (`AS-NNNN-cut-lock`); hand-off packages (EDL/XML, references) for motion, sound and colour. |
+| **Expected outputs** | Fine cut versions; picture lock (`AS-NNNN-cut-lock`) with the editor's self-check ([CHK-014](../templates/checklists/CHK-014-editing-checklist.md)); hand-off packages (EDL/XML, references) for motion, sound and colour. |
 | **Dependencies** | After: G4. Feeds: S23–S26. Documents: PST-001 (when written). |
 | **Approval requirements** | Creative Director and Producer agree picture lock; recorded in the revision log. |
 | **Quality standards** | All rough-cut Blocker and Major notes resolved. Rhythm within targets from the editing plan. Final runtime set. No new unverified content. |
@@ -811,7 +811,7 @@ These apply to all 36 stages and are not repeated on each card.
 | **Purpose** | Build the world of the film through sound: atmosphere, crowd, effects and silence that make history feel present, without misrepresenting what happened. |
 | **Owner** | A: Head of Production · R: Sound Lead, Sound Designer · C: Creative Director, Editor |
 | **Required inputs** | Picture lock; storyboard sound intentions; licensed SFX libraries; PST-003 (when written). |
-| **Expected outputs** | Sound design tracks; SFX source log (library and licence) in `06-motion-sound/`. |
+| **Expected outputs** | Sound design tracks; SFX source log (library and licence) in `06-motion-sound/`; sections 1–2 of [CHK-015](../templates/checklists/CHK-015-sound-design-and-mix-checklist.md). |
 | **Dependencies** | After: S22. Feeds: S25. Documents: PST-003, BRD-003 (when written). |
 | **Approval requirements** | Sound Lead approves; Creative Director reviews at G5. |
 | **Quality standards** | Every effect from a licensed library or own recording. Added crowd or ambient sound on archive does not create a false impression (e.g. adding cheering to a silent stadium moment that was actually silent). |
@@ -839,7 +839,7 @@ These apply to all 36 stages and are not repeated on each card.
 | **Purpose** | Place and edit the music to the film, then mix narration, sound and music to the technical and emotional standard, with narration always intelligible. |
 | **Owner** | A: Head of Production · R: Sound Lead, Music Supervisor · C: Creative Director, Rights Manager |
 | **Required inputs** | Music plan; licensed music; sound design; approved VO; picture lock; PST-003 and PST-004 (when written). |
-| **Expected outputs** | Final mix; stems (narration, music, effects, ambience); music cue sheet with licences in `06-motion-sound/`; mix notes. |
+| **Expected outputs** | Final mix; stems (narration, music, effects, ambience); music cue sheet with licences in `06-motion-sound/`; mix notes; [CHK-015](../templates/checklists/CHK-015-sound-design-and-mix-checklist.md) complete. |
 | **Dependencies** | After: S18, S24. Feeds: S27, G5. Documents: PST-003, PST-004 (when written). |
 | **Approval requirements** | Sound Lead signs at G5; Creative Director approves; Rights Manager receives the cue sheet. |
 | **Quality standards** | Loudness and peak targets per PST-004 (planning assumption: −14 LUFS integrated for YouTube, true peak ≤ −1 dBTP). Narration intelligible over music at all times. Stems delivered for future versions and localisation. |
@@ -895,7 +895,7 @@ These apply to all 36 stages and are not repeated on each card.
 | **Purpose** | Prove, on the finished picture and sound, that every claim is true and every asset is cleared, so that the Rights key can be turned and G5 passed. |
 | **Owner** | A: Executive Producer (G5) · R: Fact-Checker, Rights Manager, Clearance Coordinator · C: Editor, Producer |
 | **Required inputs** | Online master; final mix; fact-check log from S13; clearance log; cue sheet; SFX log. |
-| **Expected outputs** | Final fact-check log (every on-screen and spoken claim with timecode); completed clearance log (every asset with timecode and legal basis); [CHK-006](../templates/checklists/CHK-006-g5-final-cut.md). |
+| **Expected outputs** | Final fact-check log (every on-screen and spoken claim with timecode); completed clearance log (every asset with timecode and legal basis); asset checklist for G5 ([CHK-013](../templates/checklists/CHK-013-asset-checklist.md)); [CHK-006](../templates/checklists/CHK-006-g5-final-cut.md). |
 | **Dependencies** | After: S22–S26. Feeds: G5, S28–S31. Documents: RES-002, [LGL-001](../legal/LGL-001-copyright-and-fair-use-manual.md) §10, §13; LGL-002 (when written). |
 | **Approval requirements** | **G5** per ORG-003: Fact-Checker (final fact-check), Rights Manager (**Rights key**), Creative Director (brand), Sound Lead (mix) sign; Executive Producer approves. |
 | **Quality standards** | 100 % of on-screen text, graphics, captions and narration checked at timecode. 100 % of third-party assets with a recorded legal basis covering all GCC territories and planned platforms. 0 open Blocker or Major notes. |
@@ -932,7 +932,7 @@ Packaging work starts with the concept at G0 and runs as a parallel track (PRD-0
 | **Purpose** | Create the image that earns the click honestly: one clear idea, one emotion, readable at small size, true to what the film shows. |
 | **Owner** | A: Head of Growth · R: Packaging Lead, Thumbnail Designer · C: Editor-in-Chief (truth veto), Creative Director (brand veto), Rights Manager |
 | **Required inputs** | Packaging concept from G0; audience brief; frozen master (stills); cleared images; DST-001 Title & Thumbnail Standards (when written). |
-| **Expected outputs** | `07-packaging/AS-NNNN-thumbnail-brief.md`; 3–5 thumbnail options; test results (internal panel or platform test); final thumbnail and two alternates for testing after launch; source of every image element recorded. |
+| **Expected outputs** | `07-packaging/AS-NNNN-thumbnail-brief.md`; [CHK-016](../templates/checklists/CHK-016-thumbnail-checklist.md) for the final thumbnail and each alternate; 3–5 thumbnail options; test results (internal panel or platform test); final thumbnail and two alternates for testing after launch; source of every image element recorded. |
 | **Dependencies** | After: G0 (concept), G5 (final). Feeds: S30, S31. Documents: [LGL-001](../legal/LGL-001-copyright-and-fair-use-manual.md) §4.3, §6; [BRD-004](../brand/BRD-004-typography-colour-and-readability.md); DST-001 (when written). |
 | **Approval requirements** | Packaging review: Editor-in-Chief (truth), Creative Director (brand), Rights Manager (images cleared); Head of Growth approves. |
 | **Quality standards** | Every image element cleared and recorded. Shows something that is in the film or faithfully represents it. Legible at 160 px width. Arabic text, if any, ≤ 4 words and correctly rendered. No fake reactions, misleading arrows or invented scenes. |
@@ -1055,7 +1055,7 @@ Packaging work starts with the concept at G0 and runs as a parallel track (PRD-0
 | **Purpose** | Publish the approved film exactly as approved, at the planned time, with everything around it working, and start monitoring. |
 | **Owner** | A: Head of Growth (G7) · R: Publishing Manager · C: Community Manager, Shorts Editor, Head of Partnerships |
 | **Required inputs** | **G6 signed with release approval**; frozen upload files; metadata pack; thumbnail and alternates. |
-| **Expected outputs** | `10-release/AS-NNNN-publish-record.md`: upload file name and checksum, publish time, URL, settings screenshot, post-publish checks; community posts; Shorts and social plan launched; sponsor deliverables confirmed. |
+| **Expected outputs** | [CHK-017](../templates/checklists/CHK-017-publishing-checklist.md) completed before upload; `10-release/AS-NNNN-publish-record.md`: upload file name and checksum, publish time, URL, settings screenshot, post-publish checks; community posts; Shorts and social plan launched; sponsor deliverables confirmed. |
 | **Dependencies** | After: G6. Feeds: G7, S33, S34. Documents: DST-002, DST-003 (when written). |
 | **Approval requirements** | **G7** per ORG-003: Publishing Manager submits; Head of Growth signs after the post-publish check. |
 | **Quality standards** | Uploaded file matches the approved master (file name and checksum). Within 30 minutes of going live: playback, subtitles, chapters, end screens, cards, description links, thumbnail and title verified on desktop and mobile. Comments monitored for the first 24 hours. |
@@ -1224,6 +1224,7 @@ Packaging work starts with the concept at G0 and runs as a parallel track (PRD-0
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 2.1 | CEO | Template and self-check links for existing outputs: TPL-014 (S04), TPL-015 (S08–S09), TPL-016 (S17), CHK-013 (S19, S27), CHK-014 (S21–S22), CHK-015 (S24–S25), CHK-016 (S28), CHK-017 (S32); checklists restate existing standards | Minor: COM-003 §7; DEC-017 |
 | 2026-12-01 | 2.0 | CEO | S36: football knowledge-base update added to outputs and checklist (KNW-001) | Major: new step; DEC-016 |
 | 2026-12-01 | 1.5 | CEO | Visual stage cards (S14, S16, S17, S23, S26, S28) link to the Visual Direction set; the S14 treatment uses TPL-012; no change to stage requirements | Minor: COM-003 §7 |
 | 2026-12-01 | 1.4 | CEO | Rights stage cards (S15, S18, S27, S28) link to LGL-001 and TPL-011; no change to stage requirements (the S27 private-upload claim check is set in LGL-001 §13 and CHK-006) | Minor: COM-003 §7 |

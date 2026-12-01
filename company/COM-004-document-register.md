@@ -3,7 +3,7 @@ id: COM-004
 title: Document Register
 department: Company
 type: register
-version: 1.10
+version: 1.11
 status: approved
 owner: CEO
 approver: CEO
@@ -113,7 +113,7 @@ tags: [register, documentation]
 | PRD-003 | Final QC Standard | QA Lead | 5 | 2 | planned | — | — |
 | PRD-004 | Voiceover Manual | Narration Director | 4 | 2 | planned | — | — |
 | PRD-005 | Archive & Footage Sourcing | Head of Production | 4 | 2 | planned | — | — |
-| PRD-006 | [Stage Manual](../production/PRD-006-stage-manual.md) | Head of Production | 4 | 1 | approved | 2.0 | 2027-03-01 |
+| PRD-006 | [Stage Manual](../production/PRD-006-stage-manual.md) | Head of Production | 4 | 1 | approved | 2.1 | 2027-03-01 |
 | PRD-007 | [Production Metrics & KPIs](../production/PRD-007-production-metrics-and-kpis.md) | Head of Production | 5 | 1 | approved | 1.0 | 2027-03-01 |
 | PRD-008 | [AI & Automation in Production](../production/PRD-008-ai-and-automation-in-production.md) | Head of Production | 3 | 1 | approved | 2.0 | 2027-03-01 |
 
@@ -257,6 +257,9 @@ Added in Repository v1.3. Knowledge-base entries (`KB-XXX-NNNN`) are records lis
 | TPL-011 | [Clearance Log](../templates/documents/TPL-011-clearance-log.md) | LGL-001 | Rights Manager | approved | 1.0 |
 | TPL-012 | [Film Visual Treatment](../templates/documents/TPL-012-film-visual-treatment.md) | BRD-002 | Creative Director | approved | 1.0 |
 | TPL-013 | [Knowledge Base Entry](../templates/documents/TPL-013-knowledge-base-entry.md) | KNW-001 | Lead Researcher | approved | 1.0 |
+| TPL-014 | [Greenlight & Research Brief](../templates/documents/TPL-014-greenlight-and-research-brief.md) | PRD-006 (S04) | Development Producer | approved | 1.0 |
+| TPL-015 | [Documentary Outline (Beat Sheet)](../templates/documents/TPL-015-documentary-outline.md) | STY-002 | Head Writer | approved | 1.0 |
+| TPL-016 | [Motion Graphics Plan](../templates/documents/TPL-016-motion-graphics-plan.md) | BRD-005 | Lead Motion Designer | approved | 1.0 |
 | CHK-001 | [G0 Greenlight Checklist](../templates/checklists/CHK-001-g0-greenlight.md) | PRD-001 | Head of Production | approved | 2.0 |
 | CHK-002 | [G1 Research Locked Checklist](../templates/checklists/CHK-002-g1-research-locked.md) | PRD-001 | Head of Production | approved | 2.0 |
 | CHK-003 | [G2 Script Locked Checklist](../templates/checklists/CHK-003-g2-script-locked.md) | PRD-001 | Head of Production | approved | 3.0 |
@@ -269,6 +272,11 @@ Added in Repository v1.3. Knowledge-base entries (`KB-XXX-NNNN`) are records lis
 | CHK-010 | [Story Quality Review Scorecard](../templates/checklists/CHK-010-story-quality-review.md) | STY-003 | Head Writer | approved | 1.0 |
 | CHK-011 | [Editorial Key Review](../templates/checklists/CHK-011-editorial-key-review.md) | RES-001 | Editor-in-Chief | approved | 1.0 |
 | CHK-012 | [Visual Direction Review](../templates/checklists/CHK-012-visual-direction-review.md) | BRD-002 | Creative Director | approved | 1.0 |
+| CHK-013 | [Asset Checklist](../templates/checklists/CHK-013-asset-checklist.md) | LGL-001, BRD-006 | Archive Producer | approved | 1.0 |
+| CHK-014 | [Editing Checklist](../templates/checklists/CHK-014-editing-checklist.md) | BRD-002 | Lead Editor | approved | 1.0 |
+| CHK-015 | [Sound Design & Mix Checklist](../templates/checklists/CHK-015-sound-design-and-mix-checklist.md) | PRD-006 | Sound Lead | approved | 1.0 |
+| CHK-016 | [Thumbnail Checklist](../templates/checklists/CHK-016-thumbnail-checklist.md) | RES-001 | Packaging Lead | approved | 1.0 |
+| CHK-017 | [Publishing Checklist](../templates/checklists/CHK-017-publishing-checklist.md) | PRD-006 | Publishing Manager | approved | 1.0 |
 
 Further templates and checklists are issued with the document they serve.
 
@@ -321,6 +329,7 @@ Before Repository v1.0, documents used `ATL-NN` IDs. Any old reference maps as f
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 1.11 | CEO | Production template set: TPL-014 to TPL-016, CHK-013 to CHK-017; PRD-006 2.1 | DEC-017 |
 | 2026-12-01 | 1.10 | CEO | Football knowledge base: new §11b with KNW-001; TPL-013; RES-002 2.0, PRD-006 2.0, CHK-009 2.0, AIS-001 1.2, AGT-025 1.2, COM-003 1.4 (Repository v1.3) | DEC-016 |
 | 2026-12-01 | 1.9 | CEO | Prompt library: AIS-002 and PRM-001 to PRM-042 in §11a; AIS-001 1.1, AGT-001 to AGT-025 1.1; COM-003 1.3 (Repository v1.2) | DEC-015 |
 | 2026-12-01 | 1.8 | CEO | Execution layer: new §11a AI Workforce with AIS-001 and AGT-001 to AGT-025 (Repository v1.1); PRD-008 2.0; COM-003 1.2 | DEC-014 |

@@ -14,7 +14,7 @@ Post-production craft manuals (`post-production/`); film-specific files (`projec
 |---|---|---|
 | PRD-001 | [Production Pipeline](PRD-001-production-pipeline.md): 7 phases, 36 stages, gates G0–G8 | approved 1.0 |
 | PRD-002 | [Review & Approval Process](PRD-002-review-and-approval-process.md): review loop, returns, revisions, release sign-off | approved 1.0 |
-| PRD-006 | [Stage Manual](PRD-006-stage-manual.md): the card for every stage | approved 2.0 |
+| PRD-006 | [Stage Manual](PRD-006-stage-manual.md): the card for every stage | approved 2.1 |
 | PRD-007 | [Production Metrics & KPIs](PRD-007-production-metrics-and-kpis.md): rubrics, thresholds, scorecard | approved 1.0 |
 | PRD-008 | [AI & Automation in Production](PRD-008-ai-and-automation-in-production.md): red lines and human control by stage | approved 2.0 |
 
