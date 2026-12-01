@@ -1,7 +1,7 @@
 ---
 id: PRM-003
 title: Executive Producer Agent (Orchestrator) Role Prompt
-department: Production
+department: Executive Office
 type: prompt
 version: 1.0
 status: approved

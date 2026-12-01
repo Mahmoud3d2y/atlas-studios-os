@@ -1,7 +1,7 @@
 ---
 id: PRM-033
 title: Arabic Language Check
-department: Editorial
+department: Writing
 type: prompt
 version: 1.0
 status: approved

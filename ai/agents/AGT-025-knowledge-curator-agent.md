@@ -1,7 +1,7 @@
 ---
 id: AGT-025
 title: Knowledge Curator Agent
-department: Operations
+department: Knowledge & Asset Management
 type: standard
 version: 1.2
 status: approved

@@ -1,7 +1,7 @@
 ---
 id: PRM-012
 title: Hook Engineer Agent Role Prompt
-department: Editorial
+department: Writing
 type: prompt
 version: 1.0
 status: approved

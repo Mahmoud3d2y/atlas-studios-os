@@ -1,7 +1,7 @@
 ---
 id: AGT-023
 title: Publishing & Community Agent
-department: Audience
+department: Publishing & SEO
 type: standard
 version: 1.1
 status: approved

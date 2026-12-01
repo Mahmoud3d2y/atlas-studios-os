@@ -1,7 +1,7 @@
 ---
 id: PRM-022
 title: Thumbnail Director Agent Role Prompt
-department: Audience
+department: Packaging
 type: prompt
 version: 1.0
 status: approved

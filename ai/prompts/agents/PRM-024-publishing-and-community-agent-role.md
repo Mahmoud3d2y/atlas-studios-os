@@ -1,7 +1,7 @@
 ---
 id: PRM-024
 title: Publishing & Community Agent Role Prompt
-department: Audience
+department: Publishing & SEO
 type: prompt
 version: 1.0
 status: approved

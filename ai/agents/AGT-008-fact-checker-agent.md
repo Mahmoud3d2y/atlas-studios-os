@@ -1,7 +1,7 @@
 ---
 id: AGT-008
 title: Fact Checker Agent
-department: Editorial
+department: Research & Verification
 type: standard
 version: 1.1
 status: approved

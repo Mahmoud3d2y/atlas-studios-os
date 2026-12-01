@@ -1,7 +1,7 @@
 ---
 id: AGT-024
 title: Analytics Director Agent
-department: Audience
+department: Audience Development
 type: standard
 version: 1.1
 status: approved

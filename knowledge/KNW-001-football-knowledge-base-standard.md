@@ -1,7 +1,7 @@
 ---
 id: KNW-001
 title: Football Knowledge Base Standard
-department: Editorial
+department: Research & Verification
 type: standard
 version: 1.0
 status: approved

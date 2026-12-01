@@ -1,7 +1,7 @@
 ---
 id: AGT-011
 title: Hook Engineer Agent
-department: Editorial
+department: Writing
 type: standard
 version: 1.1
 status: approved

@@ -1,7 +1,7 @@
 ---
 id: PRM-017
 title: Motion Graphics Director Agent Role Prompt
-department: Post-Production
+department: Motion Graphics & Design
 type: prompt
 version: 1.0
 status: approved

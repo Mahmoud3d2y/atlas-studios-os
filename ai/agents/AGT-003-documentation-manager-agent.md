@@ -1,7 +1,7 @@
 ---
 id: AGT-003
 title: Documentation Manager Agent
-department: Operations
+department: Knowledge & Asset Management
 type: standard
 version: 1.1
 status: approved

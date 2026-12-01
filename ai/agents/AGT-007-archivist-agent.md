@@ -1,7 +1,7 @@
 ---
 id: AGT-007
 title: Archivist Agent
-department: Production
+department: Production Management
 type: standard
 version: 1.1
 status: approved

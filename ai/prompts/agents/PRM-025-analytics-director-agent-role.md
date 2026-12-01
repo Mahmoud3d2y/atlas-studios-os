@@ -1,7 +1,7 @@
 ---
 id: PRM-025
 title: Analytics Director Agent Role Prompt
-department: Audience
+department: Audience Development
 type: prompt
 version: 1.0
 status: approved

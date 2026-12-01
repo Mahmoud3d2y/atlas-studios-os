@@ -1,7 +1,7 @@
 ---
 id: AGT-009
 title: Story Editor Agent
-department: Editorial
+department: Writing
 type: standard
 version: 1.1
 status: approved

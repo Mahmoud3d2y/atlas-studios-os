@@ -1,7 +1,7 @@
 ---
 id: PRM-005
 title: Development Scout Agent Role Prompt
-department: Editorial
+department: Story Development
 type: prompt
 version: 1.0
 status: approved

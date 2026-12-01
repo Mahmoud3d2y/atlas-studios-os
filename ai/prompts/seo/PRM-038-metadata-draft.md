@@ -1,7 +1,7 @@
 ---
 id: PRM-038
 title: Metadata Draft
-department: Audience
+department: Packaging
 type: prompt
 version: 1.0
 status: approved

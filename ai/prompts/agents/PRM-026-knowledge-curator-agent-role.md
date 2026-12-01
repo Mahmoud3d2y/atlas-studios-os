@@ -1,7 +1,7 @@
 ---
 id: PRM-026
 title: Knowledge Curator Agent Role Prompt
-department: Operations
+department: Knowledge & Asset Management
 type: prompt
 version: 1.0
 status: approved

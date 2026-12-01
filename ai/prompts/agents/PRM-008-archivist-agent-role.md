@@ -1,7 +1,7 @@
 ---
 id: PRM-008
 title: Archivist Agent Role Prompt
-department: Production
+department: Production Management
 type: prompt
 version: 1.0
 status: approved

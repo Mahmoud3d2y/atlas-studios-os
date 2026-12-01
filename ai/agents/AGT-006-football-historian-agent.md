@@ -1,7 +1,7 @@
 ---
 id: AGT-006
 title: Football Historian Agent
-department: Editorial
+department: Research & Verification
 type: standard
 version: 1.1
 status: approved

@@ -1,7 +1,7 @@
 ---
 id: PRM-037
 title: Thumbnail Concepts and Promise Test
-department: Audience
+department: Packaging
 type: prompt
 version: 1.0
 status: approved

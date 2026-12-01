@@ -1,7 +1,7 @@
 ---
 id: PRM-031
 title: Script Draft Diagnostic
-department: Editorial
+department: Writing
 type: prompt
 version: 1.0
 status: approved

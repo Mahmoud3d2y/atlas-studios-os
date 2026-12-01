@@ -1,7 +1,7 @@
 ---
 id: AGT-017
 title: Video Editor Agent
-department: Post-Production
+department: Editing
 type: standard
 version: 1.1
 status: approved

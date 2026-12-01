@@ -1,7 +1,7 @@
 ---
 id: AGT-002
 title: Executive Producer Agent (Orchestrator)
-department: Production
+department: Executive Office
 type: standard
 version: 1.1
 status: approved

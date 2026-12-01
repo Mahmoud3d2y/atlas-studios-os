@@ -1,7 +1,7 @@
 ---
 id: AGT-016
 title: Motion Graphics Director Agent
-department: Post-Production
+department: Motion Graphics & Design
 type: standard
 version: 1.1
 status: approved

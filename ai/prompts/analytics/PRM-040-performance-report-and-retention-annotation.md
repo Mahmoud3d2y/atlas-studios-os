@@ -1,7 +1,7 @@
 ---
 id: PRM-040
 title: Performance Report and Retention Annotation
-department: Audience
+department: Audience Development
 type: prompt
 version: 1.0
 status: approved

@@ -1,7 +1,7 @@
 ---
 id: AGT-004
 title: Development Scout Agent
-department: Editorial
+department: Story Development
 type: standard
 version: 1.1
 status: approved

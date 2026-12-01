@@ -1,7 +1,7 @@
 ---
 id: PRM-036
 title: Music Shortlist
-department: Post-Production
+department: Sound & Music
 type: prompt
 version: 1.0
 status: approved

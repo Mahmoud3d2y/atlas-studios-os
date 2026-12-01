@@ -1,7 +1,7 @@
 ---
 id: AGT-005
 title: Research Director Agent
-department: Editorial
+department: Research & Verification
 type: standard
 version: 1.1
 status: approved

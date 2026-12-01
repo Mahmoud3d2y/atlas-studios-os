@@ -1,7 +1,7 @@
 ---
 id: PRM-009
 title: Fact Checker Agent Role Prompt
-department: Editorial
+department: Research & Verification
 type: prompt
 version: 1.0
 status: approved

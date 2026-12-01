@@ -1,7 +1,7 @@
 ---
 id: PRM-034
 title: Graphics List and Data Check
-department: Post-Production
+department: Motion Graphics & Design
 type: prompt
 version: 1.0
 status: approved

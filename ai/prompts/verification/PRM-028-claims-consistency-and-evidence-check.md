@@ -1,7 +1,7 @@
 ---
 id: PRM-028
 title: Claims Consistency and Evidence Check
-department: Editorial
+department: Research & Verification
 type: prompt
 version: 1.0
 status: approved

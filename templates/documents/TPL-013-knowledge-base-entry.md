@@ -1,7 +1,7 @@
 ---
 id: TPL-013
 title: Knowledge Base Entry
-department: Editorial
+department: Research & Verification
 type: template
 version: 1.0
 status: approved

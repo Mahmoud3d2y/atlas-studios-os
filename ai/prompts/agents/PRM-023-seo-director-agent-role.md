@@ -1,7 +1,7 @@
 ---
 id: PRM-023
 title: SEO Director Agent Role Prompt
-department: Audience
+department: Packaging
 type: prompt
 version: 1.0
 status: approved

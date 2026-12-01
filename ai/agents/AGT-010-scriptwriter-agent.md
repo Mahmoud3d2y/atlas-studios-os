@@ -1,7 +1,7 @@
 ---
 id: AGT-010
 title: Scriptwriter Agent
-department: Editorial
+department: Writing
 type: standard
 version: 1.1
 status: approved

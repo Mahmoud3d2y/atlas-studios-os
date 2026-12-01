@@ -1,7 +1,7 @@
 ---
 id: PRM-006
 title: Research Director Agent Role Prompt
-department: Editorial
+department: Research & Verification
 type: prompt
 version: 1.0
 status: approved

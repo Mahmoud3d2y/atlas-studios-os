@@ -1,7 +1,7 @@
 ---
 id: PRM-007
 title: Football Historian Agent Role Prompt
-department: Editorial
+department: Research & Verification
 type: prompt
 version: 1.0
 status: approved

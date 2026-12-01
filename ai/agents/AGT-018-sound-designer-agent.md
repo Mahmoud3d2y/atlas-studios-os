@@ -1,7 +1,7 @@
 ---
 id: AGT-018
 title: Sound Designer Agent
-department: Post-Production
+department: Sound & Music
 type: standard
 version: 1.1
 status: approved

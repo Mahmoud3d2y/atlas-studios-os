@@ -1,7 +1,7 @@
 ---
 id: PRM-042
 title: Music and SFX Cue Sheet
-department: Post-Production
+department: Sound & Music
 type: prompt
 version: 1.0
 status: approved

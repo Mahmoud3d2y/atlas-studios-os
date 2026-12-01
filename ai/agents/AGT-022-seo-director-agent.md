@@ -1,7 +1,7 @@
 ---
 id: AGT-022
 title: SEO Director Agent
-department: Audience
+department: Packaging
 type: standard
 version: 1.1
 status: approved

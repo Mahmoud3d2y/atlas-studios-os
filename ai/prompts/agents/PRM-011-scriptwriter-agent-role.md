@@ -1,7 +1,7 @@
 ---
 id: PRM-011
 title: Scriptwriter Agent Role Prompt
-department: Editorial
+department: Writing
 type: prompt
 version: 1.0
 status: approved

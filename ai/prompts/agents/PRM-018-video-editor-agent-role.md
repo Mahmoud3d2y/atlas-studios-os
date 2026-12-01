@@ -1,7 +1,7 @@
 ---
 id: PRM-018
 title: Video Editor Agent Role Prompt
-department: Post-Production
+department: Editing
 type: prompt
 version: 1.0
 status: approved

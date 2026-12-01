@@ -1,7 +1,7 @@
 ---
 id: PRM-035
 title: Cut Metrics and Asset Reconciliation
-department: Post-Production
+department: Editing
 type: prompt
 version: 1.0
 status: approved

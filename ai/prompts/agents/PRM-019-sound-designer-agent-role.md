@@ -1,7 +1,7 @@
 ---
 id: PRM-019
 title: Sound Designer Agent Role Prompt
-department: Post-Production
+department: Sound & Music
 type: prompt
 version: 1.0
 status: approved

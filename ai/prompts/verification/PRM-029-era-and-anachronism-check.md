@@ -1,7 +1,7 @@
 ---
 id: PRM-029
 title: Era and Anachronism Check
-department: Editorial
+department: Research & Verification
 type: prompt
 version: 1.0
 status: approved

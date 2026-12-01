@@ -1,7 +1,7 @@
 ---
 id: PRM-039
 title: Comment Triage
-department: Audience
+department: Publishing & SEO
 type: prompt
 version: 1.0
 status: approved

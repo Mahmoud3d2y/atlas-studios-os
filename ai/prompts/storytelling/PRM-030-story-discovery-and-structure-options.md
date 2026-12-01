@@ -1,7 +1,7 @@
 ---
 id: PRM-030
 title: Story Discovery and Structure Options
-department: Editorial
+department: Writing
 type: prompt
 version: 1.0
 status: approved

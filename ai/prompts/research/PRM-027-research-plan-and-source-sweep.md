@@ -1,7 +1,7 @@
 ---
 id: PRM-027
 title: Research Plan and Source Sweep
-department: Editorial
+department: Research & Verification
 type: prompt
 version: 1.0
 status: approved

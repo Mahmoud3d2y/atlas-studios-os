@@ -1,7 +1,7 @@
 ---
 id: AGT-021
 title: Thumbnail Director Agent
-department: Audience
+department: Packaging
 type: standard
 version: 1.1
 status: approved
