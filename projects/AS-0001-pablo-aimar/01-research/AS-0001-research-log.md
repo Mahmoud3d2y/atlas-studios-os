@@ -124,6 +124,17 @@
 - Malaysia is not a detour: he scored at Larkin Stadium at 17 and signed there at 33.
 - Mexico appears twice: 2006 (both he and Messi came off the bench on Messi's 19th birthday) and 2022 (Messi's goal, his tears).
 
+## Session 4 — 2026-12-01
+
+| # | Finding | Source | Grade | Status | Note |
+|---|---|---|---|---|---|
+| K2 | 2026 World Cup semi-final opponent: England (the staff's "own past" v England, "el recuerdo del Sub 20"). | Página 12, 15 Jul 2026 (subtitle and metadata only) | C | ? | Score and date needed (FIFA). Rhymes with 26 Jun 1997. |
+| K3 | Staff since Aug 2018: Scaloni, Aimar, Ayala, Samuel. Aimar (FIFA channel, Jun 2026): "Es una amistad y una cuestión de camaradería entre todos, no solo nosotros cuatro". | Diario Uno, 19 Jun 2026 | B | R | |
+| K4 | 29 Jul 2026, Beccacece: "Si él decide frenar, estaría bueno ver una continuidad en Aimar" — Aimar named as a possible successor. | Derecha Diario, 29 Jul 2026 | C | R | |
+| K5 | 12 Nov 2026: Samuel leaves the staff; Scaloni continues (Tapia: 2027–2030); Aimar stays as assistant with Ayala. | El Economista, 12 Nov 2026 | B | R | Current status: check again before publication. |
+| G1 | Aimar (The Guardian, 8 Apr 2021): "We didn't want a Spiderman costume. We wanted to buy Maradona's boots and his shirt." · "We wanted to be Maradona, and we aspired to being the one who lifted the World Cup in Mexico in 1986." · "Today, I feel like I am where I want to be – coach of the Argentina Under 17s". | PressReader copy of The Guardian, 8 Apr 2021 | B | R | **Mirror:** he idolised Maradona the way Messi idolised him. |
+| G2 | Página 12, 19 Apr 2002: no Maradona quote; Aimar knocked by Jeremies in a friendly v Germany: "Estoy bien. No tengo nada". | Página 12, 19 Apr 2002 | B | R | Maradona's "pay to watch" line still unsourced. |
+
 ## Open leads (next sessions)
 - Valencia 2001–2006: transfer date and fee, the 2001 Champions League final, the La Liga titles of 2002 and 2004 and the 2004 UEFA Cup, Benítez's words about him.
 - Zaragoza 2006–2008, Benfica 2008–2013 (Portuguese press), Johor 2014 (Malaysian press: **return to Malaysia 17 years after Shah Alam**).
