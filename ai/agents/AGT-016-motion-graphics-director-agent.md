@@ -3,7 +3,7 @@ id: AGT-016
 title: Motion Graphics Director Agent
 department: Post-Production
 type: standard
-version: 1.0
+version: 1.1
 status: approved
 owner: Lead Motion Designer
 approver: CEO
@@ -108,13 +108,13 @@ Decides nothing that is reserved to a person in [ORG-003](../../organization/ORG
 
 | Layer | Content for this agent |
 |---|---|
-| L1 Constitution | The shared Atlas constitution in `ai/prompts/core/` |
-| L2 Role | `ai/prompts/agents/AGT-016-motion-graphics-director-agent.md`, built from this card (mission, scope, authority, refusals) |
-| L3 Tasks | Graphics list; Data sheet; Map check; Render check (in `ai/prompts/<department>/`) |
+| L1 Constitution | [PRM-001 Atlas Agent Constitution](../prompts/core/PRM-001-atlas-constitution.md) |
+| L2 Role | [PRM-017 Motion Graphics Director Agent Role Prompt](../prompts/agents/PRM-017-motion-graphics-director-agent-role.md), built from this card (mission, scope, authority, refusals) |
+| L3 Tasks | Written: [PRM-034](../prompts/motion-graphics/PRM-034-graphics-list-and-data-check.md). Planned task set: Graphics list; Data sheet; Map check; Render check (AIS-002 §3: a task prompt is written when the task repeats) |
 | L4 Context pack | The inputs in §3, latest approved versions |
 | L5 Output contract | The templates and locations in §4, plus the output header |
 
-Prompts are versioned in the prompt library; a run states the L1, L2 and L3 versions it used (AIS-001 §6).
+Prompts are versioned in the [prompt library](../prompts/README.md) under AIS-002; a run states the L1, L2 and L3 versions it used (AIS-001 §6).
 
 ## 11. Interaction with Other Agents
 
@@ -151,4 +151,5 @@ Prompts are versioned in the prompt library; a run states the L1, L2 and L3 vers
 
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 1.1 | CEO | §10 links to the L1, L2 and L3 prompts now in the prompt library | Minor: COM-003 §7; DEC-015 |
 | 2026-12-01 | 1.0 | CEO | Initial card | Founder brief "Execution System & Long-Term Architecture" (2026-12-01); DEC-014 |

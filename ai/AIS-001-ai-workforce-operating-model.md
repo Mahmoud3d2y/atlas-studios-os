@@ -3,7 +3,7 @@ id: AIS-001
 title: AI Workforce Operating Model
 department: Executive Office
 type: process
-version: 1.0
+version: 1.1
 status: approved
 owner: CEO
 approver: CEO
@@ -19,7 +19,7 @@ tags: [ai, agents, workforce, automation, execution]
 
 > **Purpose.** How Atlas Studios works as an AI-first documentary company: the 25 specialised AI agents, what each may and may not do, how they receive work, hand it on, escalate and improve, and how humans stay accountable. The agents are the execution layer of the operating manuals: they apply the standards; they do not replace them.
 > **Applies to.** Every person who runs, configures or relies on an AI agent, and every agent prompt in `ai/`.
-> **Authority.** Level 4 process under [PRD-008 AI & Automation in Production](../production/PRD-008-ai-and-automation-in-production.md), whose red lines bind every agent. Agent cards live in [`ai/agents/`](agents/README.md); agent prompts in `ai/prompts/` (prompt library).
+> **Authority.** Level 4 process under [PRD-008 AI & Automation in Production](../production/PRD-008-ai-and-automation-in-production.md), whose red lines bind every agent. Agent cards live in [`ai/agents/`](agents/README.md); agent prompts in the [prompt library](prompts/README.md) under [AIS-002](AIS-002-prompt-library-standard.md).
 
 ## Contents
 1. [Position: AI-First, Human-Accountable](#1-position-ai-first-human-accountable)
@@ -235,16 +235,17 @@ Each step up is a CEO decision recorded in the Decision Log, based on the agent 
 | [RES-001](../research/RES-001-editorial-standards-and-ethics.md), [LGL-001](../legal/LGL-001-copyright-and-fair-use-manual.md), [COM-009](../company/COM-009-decision-framework.md) | Tier 0 rules every agent obeys |
 
 ## Related Documents
-- [Agent cards](agents/README.md)
+- [Agent cards](agents/README.md), [AIS-002 Prompt Library Standard](AIS-002-prompt-library-standard.md), [prompt library](prompts/README.md)
 - [PRD-001 Production Pipeline](../production/PRD-001-production-pipeline.md), [PRD-007 Production Metrics & KPIs](../production/PRD-007-production-metrics-and-kpis.md)
 - [COM-010 Governance & Continuous Improvement](../company/COM-010-governance-and-continuous-improvement.md)
 
 ## Future Improvements
-- Add the prompt library (L1–L3) and golden sets.
+- ~~Add the prompt library (L1–L3).~~ Done: AIS-002 and `ai/prompts/`. Add golden sets from the third film.
 - Add the knowledge-base read paths once the football knowledge base exists.
 - Measure the first three films and recalibrate KPIs.
 
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 1.1 | CEO | Links to AIS-002 and the prompt library now that they exist | Minor: COM-003 §7; DEC-015 |
 | 2026-12-01 | 1.0 | CEO | Initial version: position, principles, 25-agent workforce, authority levels, card standard, five-layer prompt architecture, orchestration, communication, escalation, evaluation, knowledge, tools, scaling path, change rules | Founder brief "Execution System & Long-Term Architecture" (2026-12-01); DEC-014 |
