@@ -3,7 +3,7 @@ id: PRD-008
 title: AI & Automation in Production
 department: Production Management
 type: policy
-version: 1.3
+version: 2.0
 status: approved
 owner: Head of Production
 approver: CEO
@@ -72,10 +72,10 @@ These apply at every stage, without exception below the CEO; items 1–4 cannot 
 | S05 Historical Research | Finding leads; translating foreign-language sources for orientation; transcribing archive interviews; building draft timelines (B) | What counts as a fact; quotes are always taken from the original |
 | S06 Source Verification | Detecting duplicate or derivative articles (circular sourcing) (B) | Tiering sources; independence judgements |
 | S07 Fact Checking | Cross-checking numbers and dates across documents for inconsistencies (B) | Every verification decision |
-| S08 Story Discovery | — | The story, the question, the meaning |
-| S09 Narrative Design | Timing calculations; beat-sheet formatting (A) | Structure, hook, emotional curve |
+| S08 Story Discovery | Listing candidate questions, turns, contradictions and arcs found in the locked dossier, for the writers to judge (B) | The story, the question, the meaning |
+| S09 Narrative Design | Timing calculations; beat-sheet formatting (A); two or three structural options as beat-sheet skeletons, never narration (B) | Structure, hook, emotional curve |
 | S10 Script Writing | Spelling and grammar flags (B) | Every line of narration |
-| S11 Story Editing | Reading-time estimates (A) | All story judgement |
+| S11 Story Editing | Reading-time estimates (A); diagnostic notes against CHK-010 (retention risks, clarity, repetition, set-ups and payoffs), never rewritten lines (B) | All story judgement |
 | S12 Arabic Language Edit | Grammar and consistency checking against the glossary (B) | Final language decisions; tashkeel |
 | S13 Script Fact-Check | Matching script sentences to claim IDs; flagging sentences without IDs (B) | Every verification decision |
 | S14 Visual Research | Searching archive catalogues; tagging and describing found material (B) | Visual treatment |
@@ -181,6 +181,7 @@ A breach of a red line is a Blocker at any gate and is reviewed in the film's po
 ## Related Documents
 - [PRD-002 Review & Approval Process](PRD-002-review-and-approval-process.md)
 - [PRD-007 Production Metrics & KPIs](PRD-007-production-metrics-and-kpis.md)
+- [AIS-001 AI Workforce Operating Model](../ai/AIS-001-ai-workforce-operating-model.md) and the [agent cards](../ai/agents/README.md): how agents apply this policy
 - [RES-001 Editorial Standards & Ethics](../research/RES-001-editorial-standards-and-ethics.md)
 - [LGL-001 Copyright & Fair Use Manual](../legal/LGL-001-copyright-and-fair-use-manual.md), §7 (rights in AI material)
 - Planned: OPS-004 Tools, Files & Asset Management, OPS-005 Security & Access
@@ -193,6 +194,7 @@ A breach of a red line is a Blocker at any gate and is reviewed in the film's po
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 2.0 | CEO | §4: level B assist added at S08 (candidate questions and turns), S09 (structural options) and S11 (diagnostic notes), all for human judgement; red line 4 unchanged (no AI narration, confirmed by the Founder 2026-12-01); link to AIS-001 and agent cards | Major: changes what AI may do at story stages; DEC-014 |
 | 2026-12-01 | 1.3 | CEO | Future improvement on reconstruction labels marked done (BRD-002 §13) | Minor: COM-003 §7 |
 | 2026-12-01 | 1.2 | CEO | Links to LGL-001 now that it is approved | Minor: COM-003 §7 |
 | 2026-12-01 | 1.1 | CEO | Links to RES-001 now that it is approved | Minor: COM-003 §7 |
