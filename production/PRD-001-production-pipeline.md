@@ -3,12 +3,12 @@ id: PRD-001
 title: Production Pipeline
 department: Production Management
 type: process
-version: 1.0
+version: 1.1
 status: approved
 owner: Head of Production
 approver: CEO
 created: 2026-11-30
-last_reviewed: 2026-11-30
+last_reviewed: 2026-12-01
 next_review: 2027-03-01
 depends_on: [COM-001, COM-002, ORG-003, ORG-004, COM-009]
 related: [PRD-002, PRD-006, PRD-007, PRD-008, DST-006, ORG-001, ORG-002, COM-010]
@@ -307,7 +307,7 @@ Every stage produces its record as part of the work, not after it. These records
 | Editing plan, review notes per cut | S19, S21–S22 | `05-edit/` | [TPL-003](../templates/documents/TPL-003-review-notes.md) |
 | Graphics list, music cue sheet, mix notes | S17–S18, S23–S25 | `06-motion-sound/` | PST-002, PST-003 (when written) |
 | Packaging tests and final package, metadata pack | S28–S30 | `07-packaging/` | DST-001 (when written) |
-| Clearance log | S15 → S27 | `08-rights/` | LGL-001 (when written) |
+| Clearance log | S15 → S27 | `08-rights/` | [LGL-001](../legal/LGL-001-copyright-and-fair-use-manual.md), [TPL-011](../templates/documents/TPL-011-clearance-log.md) |
 | **Review notes** for every review | Every review | Folder of the reviewed deliverable | [TPL-003](../templates/documents/TPL-003-review-notes.md) |
 | **Revision log** (one per film, all stages) | First return | `09-review-qc/` | [TPL-004](../templates/documents/TPL-004-revision-log.md) |
 | Signed gate checklists, QC report, department sign-off sheet | Each gate | `09-review-qc/` | CHK-001 to CHK-009 |
@@ -394,4 +394,5 @@ Anniversaries, retirements, deaths and tournament moments create pressure to pub
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 1.1 | CEO | Stage records table links to LGL-001 and TPL-011 | Minor: COM-003 §7 |
 | 2026-11-30 | 1.0 | CEO | Initial version: 7 phases, 36 stages, gates G0–G8 (G3 redefined as Edit-ready, G8 Closed added), hard rules, parallel tracks, standard schedule and WIP limits, stage records, film status, stop/pause/reshape, reactive films. Change group Workflow checked: ORG-003 v2.0, ORG-004 v2.0, PRD-002, PRD-006, CHK-001 to CHK-009 issued together | Founder brief "Documentary Production System" (2026-11-30); DEC-008 |

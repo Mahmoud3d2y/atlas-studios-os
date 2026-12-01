@@ -12,6 +12,8 @@ Signed contracts and licence PDFs (shared drive, linked from the Licence Registe
 ## Documents
 | ID | Title | Status |
 |---|---|---|
-| — | No documents yet; see the [Document Register](../company/COM-004-document-register.md) for planned IDs | — |
+| LGL-001 | [Copyright & Fair Use Manual](LGL-001-copyright-and-fair-use-manual.md): legal bases, permitted use, clearance, claims | approved 1.0 |
+
+Planned: LGL-002 Licence Register, LGL-003 Contracts & Releases (see the [Document Register](../company/COM-004-document-register.md)).
 
 *Update this index in the same commit as any document added, versioned or archived here.*

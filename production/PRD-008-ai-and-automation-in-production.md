@@ -3,7 +3,7 @@ id: PRD-008
 title: AI & Automation in Production
 department: Production Management
 type: policy
-version: 1.1
+version: 1.2
 status: approved
 owner: Head of Production
 approver: CEO
@@ -182,7 +182,8 @@ A breach of a red line is a Blocker at any gate and is reviewed in the film's po
 - [PRD-002 Review & Approval Process](PRD-002-review-and-approval-process.md)
 - [PRD-007 Production Metrics & KPIs](PRD-007-production-metrics-and-kpis.md)
 - [RES-001 Editorial Standards & Ethics](../research/RES-001-editorial-standards-and-ethics.md)
-- Planned: LGL-001 Copyright & Fair Use Manual, OPS-004 Tools, Files & Asset Management, OPS-005 Security & Access
+- [LGL-001 Copyright & Fair Use Manual](../legal/LGL-001-copyright-and-fair-use-manual.md), §7 (rights in AI material)
+- Planned: OPS-004 Tools, Files & Asset Management, OPS-005 Security & Access
 
 ## Future Improvements
 - Publish the approved AI tool list as an OPS register once OPS-004 exists.
@@ -192,5 +193,6 @@ A breach of a red line is a Blocker at any gate and is reviewed in the film's po
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 1.2 | CEO | Links to LGL-001 now that it is approved | Minor: COM-003 §7 |
 | 2026-12-01 | 1.1 | CEO | Links to RES-001 now that it is approved | Minor: COM-003 §7 |
 | 2026-11-30 | 1.0 | CEO | Initial version: position, three control levels, red lines, AI and human control by stage, verification rules, workflow automation roadmap, AI use log and disclosure, tools, data and rights | Founder brief "Documentary Production System" (2026-11-30); DEC-008 |

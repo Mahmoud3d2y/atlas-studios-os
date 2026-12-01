@@ -3,7 +3,7 @@ id: PRD-006
 title: Stage Manual
 department: Production Management
 type: manual
-version: 1.3
+version: 1.4
 status: approved
 owner: Head of Production
 approver: CEO
@@ -533,9 +533,9 @@ These apply to all 36 stages and are not repeated on each card.
 |---|---|
 | **Purpose** | Secure, or plan to secure, every third-party asset the film needs, with a recorded legal basis, cost and deadline, so that nothing in the edit later fails clearance. |
 | **Owner** | A: Head of Production · R: Archive Producer, Clearance Coordinator · C: Rights Manager, Visual Director, Producer |
-| **Required inputs** | Visual inventory; approved treatment; budget; LGL-001 Copyright & Fair Use Manual and PRD-005 Archive & Footage Sourcing (when written). |
-| **Expected outputs** | `08-rights/AS-NNNN-clearance-log.md` opened: every asset with ID, description, owner, source, legal basis (licence, permission, public domain, own material, permitted use under applicable law as assessed by the Rights Manager), cost, status (requested, quoted, licensed, refused), deadline; orders placed; media on the shared drive in `08-rights/` and `05-edit/` mirrors. |
-| **Dependencies** | After: S14. Feeds: S16, S21, S27. Documents: LGL-001, LGL-002, PRD-005 (when written). |
+| **Required inputs** | Visual inventory; approved treatment; budget; [LGL-001 Copyright & Fair Use Manual](../legal/LGL-001-copyright-and-fair-use-manual.md); PRD-005 Archive & Footage Sourcing (when written). |
+| **Expected outputs** | `08-rights/AS-NNNN-clearance-log.md` ([TPL-011](../templates/documents/TPL-011-clearance-log.md)) opened: every asset with ID, description, owner, source, legal basis (licence, permission, public domain, own material, permitted use under applicable law as assessed by the Rights Manager), cost, status (requested, quoted, licensed, refused), deadline; orders placed; media on the shared drive in `08-rights/` and `05-edit/` mirrors. |
+| **Dependencies** | After: S14. Feeds: S16, S21, S27. Documents: [LGL-001](../legal/LGL-001-copyright-and-fair-use-manual.md) §3–§11; LGL-002, PRD-005 (when written). |
 | **Approval requirements** | Rights Manager approves the rights plan for every asset; Head of Production approves spend. |
 | **Quality standards** | No asset enters the storyboard without a rights route. Every licence records territory (including all GCC markets), platform (YouTube and others planned), term and use. Backup option for every high-risk asset. |
 | **KPIs** | % of planned assets licensed by G4; assets replaced for rights reasons after G3 (target ≤ 10 %); archive spend vs budget; copyright claims after publish (target 0). |
@@ -628,7 +628,7 @@ These apply to all 36 stages and are not repeated on each card.
 | **Owner** | A: Creative Director · R: Music Supervisor · C: Sound Lead, Lead Editor, Rights Manager |
 | **Required inputs** | Storyboard with sound and music intentions; emotional curve from the beat sheet; BRD-003 Sonic Identity and PST-003 Sound, Music & Mix (when written); music library licences. |
 | **Expected outputs** | `06-motion-sound/AS-NNNN-music-plan.md`: musical concept, cue plan (cue, in/out points, emotion, intensity), silence plan, source per cue (library, commissioned) with licence route, sonic logo placement. |
-| **Dependencies** | After: S16. Feeds: S19, S25. Documents: BRD-003, PST-003, LGL-001 (when written). |
+| **Dependencies** | After: S16. Feeds: S19, S25. Documents: [LGL-001](../legal/LGL-001-copyright-and-fair-use-manual.md) §5 (music); BRD-003, PST-003 (when written). |
 | **Approval requirements** | Creative Director approves the concept; Rights Manager confirms every source is licensable for all planned platforms and territories. |
 | **Quality standards** | Music supports, never manipulates against the facts (COM-009 §5). Narration intelligibility first. Only licensed sources; no commercial tracks without written licence. Cultural appropriateness for the primary markets considered. |
 | **KPIs** | Music-related copyright claims (target 0); cues replaced after G4. |
@@ -896,7 +896,7 @@ These apply to all 36 stages and are not repeated on each card.
 | **Owner** | A: Executive Producer (G5) · R: Fact-Checker, Rights Manager, Clearance Coordinator · C: Editor, Producer |
 | **Required inputs** | Online master; final mix; fact-check log from S13; clearance log; cue sheet; SFX log. |
 | **Expected outputs** | Final fact-check log (every on-screen and spoken claim with timecode); completed clearance log (every asset with timecode and legal basis); [CHK-006](../templates/checklists/CHK-006-g5-final-cut.md). |
-| **Dependencies** | After: S22–S26. Feeds: G5, S28–S31. Documents: RES-002, LGL-001, LGL-002 (when written). |
+| **Dependencies** | After: S22–S26. Feeds: G5, S28–S31. Documents: RES-002, [LGL-001](../legal/LGL-001-copyright-and-fair-use-manual.md) §10, §13; LGL-002 (when written). |
 | **Approval requirements** | **G5** per ORG-003: Fact-Checker (final fact-check), Rights Manager (**Rights key**), Creative Director (brand), Sound Lead (mix) sign; Executive Producer approves. |
 | **Quality standards** | 100 % of on-screen text, graphics, captions and narration checked at timecode. 100 % of third-party assets with a recorded legal basis covering all GCC territories and planned platforms. 0 open Blocker or Major notes. |
 | **KPIs** | Late findings (Blockers at G5 that should have been caught at G2–G4, the "escape rate"); first-pass G5 yield. |
@@ -933,7 +933,7 @@ Packaging work starts with the concept at G0 and runs as a parallel track (PRD-0
 | **Owner** | A: Head of Growth · R: Packaging Lead, Thumbnail Designer · C: Editor-in-Chief (truth veto), Creative Director (brand veto), Rights Manager |
 | **Required inputs** | Packaging concept from G0; audience brief; frozen master (stills); cleared images; DST-001 Title & Thumbnail Standards (when written). |
 | **Expected outputs** | `07-packaging/AS-NNNN-thumbnail-brief.md`; 3–5 thumbnail options; test results (internal panel or platform test); final thumbnail and two alternates for testing after launch; source of every image element recorded. |
-| **Dependencies** | After: G0 (concept), G5 (final). Feeds: S30, S31. Documents: DST-001, BRD-002, LGL-001 (when written). |
+| **Dependencies** | After: G0 (concept), G5 (final). Feeds: S30, S31. Documents: [LGL-001](../legal/LGL-001-copyright-and-fair-use-manual.md) §4.3, §6; DST-001, BRD-002 (when written). |
 | **Approval requirements** | Packaging review: Editor-in-Chief (truth), Creative Director (brand), Rights Manager (images cleared); Head of Growth approves. |
 | **Quality standards** | Every image element cleared and recorded. Shows something that is in the film or faithfully represents it. Legible at 160 px width. Arabic text, if any, ≤ 4 words and correctly rendered. No fake reactions, misleading arrows or invented scenes. |
 | **KPIs** | CTR at 24 h and 7 days vs channel median (DST-005); packaging truth check first-pass rate. |
@@ -1213,7 +1213,7 @@ Packaging work starts with the concept at G0 and runs as a parallel track (PRD-0
 - [PRD-008 AI & Automation in Production](PRD-008-ai-and-automation-in-production.md): what AI may do at each stage
 - [DST-006 Post-Mortem Process](../distribution/DST-006-post-mortem-process.md)
 - [ORG-002 Role Cards](../organization/ORG-002-role-cards.md)
-- Department manuals (planned): RES-002, STY-001 to STY-004, PRD-003 to PRD-005, PST-001 to PST-004, DST-001 to DST-005, LGL-001
+- Department manuals (planned): RES-002, STY-001 to STY-004, PRD-003 to PRD-005, PST-001 to PST-004, DST-001 to DST-005
 
 ## Future Improvements
 - As each department manual is written, move craft detail out of the stage card and link to the manual; keep the card as the checklist.
@@ -1223,6 +1223,7 @@ Packaging work starts with the concept at G0 and runs as a parallel track (PRD-0
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 1.4 | CEO | Rights stage cards (S15, S18, S27, S28) link to LGL-001 and TPL-011; no change to stage requirements (the S27 private-upload claim check is set in LGL-001 §13 and CHK-006) | Minor: COM-003 §7 |
 | 2026-12-01 | 1.3 | CEO | S05 links to RES-001 now that it is approved | Minor: COM-003 §7 |
 | 2026-11-30 | 1.2 | CEO | Story stage cards (S08–S11) link to the Storytelling Bible; S11 approval is now the full Story Quality Review (adds clarity, emotional impact and originality to the existing narrative and pacing thresholds) | DEC-010 |
 | 2026-11-30 | 1.1 | CEO | Research stage cards (S05–S07, S13) now link to the Research Bible and its standards; no change to stage requirements (RES-005 keeps the same tiers and source rule) | DEC-009 |

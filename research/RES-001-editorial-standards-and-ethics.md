@@ -3,7 +3,7 @@ id: RES-001
 title: Editorial Standards & Ethics
 department: Editorial
 type: policy
-version: 1.0
+version: 1.1
 status: approved
 owner: Editor-in-Chief
 approver: CEO
@@ -20,7 +20,7 @@ tags: [policy, editorial, ethics, fairness, privacy, independence, corrections]
 > **Purpose.** The editorial policy of Atlas Studios: what we always do and never do so that every film, title, thumbnail, description, Short and post can be trusted. It turns Charter §5, §7 and §8 into rules people can apply, and says who decides when a case is hard.
 > **Applies to.** Everyone who makes, checks, packages or publishes Atlas content, staff and freelancers alike, at every stage from idea (S01) to post-publication (S36).
 > **Authority.** Level 3 policy (COM-003 §9). On editorial questions it prevails over every Level 4 and 5 document, including RES-002, the STY manuals and PRD-008. It sits below the Charter and COM-009; it may never be read as allowing what those forbid. The Editor-in-Chief holds the Editorial veto (ORG-003 §9) to enforce it.
-> **Not covered here.** How to research and verify → [RES-002](RES-002-research-and-verification-bible.md), [RES-006](RES-006-fact-verification-and-confidence-framework.md). Story craft → [STY-002](../storytelling/STY-002-storytelling-bible.md). AI tools → [PRD-008](../production/PRD-008-ai-and-automation-in-production.md). Rights → LGL-001 (planned). Sponsorship → COM-008 (planned).
+> **Not covered here.** How to research and verify → [RES-002](RES-002-research-and-verification-bible.md), [RES-006](RES-006-fact-verification-and-confidence-framework.md). Story craft → [STY-002](../storytelling/STY-002-storytelling-bible.md). AI tools → [PRD-008](../production/PRD-008-ai-and-automation-in-production.md). Rights → [LGL-001](../legal/LGL-001-copyright-and-fair-use-manual.md). Sponsorship → COM-008 (planned).
 
 ## Contents
 1. [Our Editorial Commitments](#1-our-editorial-commitments)
@@ -301,7 +301,8 @@ A referral is how a hard case reaches the right person early. Anyone may raise o
 - [STY-003 Scriptwriting Manual](../storytelling/STY-003-scriptwriting-manual.md) and [STY-005 Characters & Narrative Devices](../storytelling/STY-005-characters-and-narrative-devices.md)
 - [PRD-008 AI & Automation in Production](../production/PRD-008-ai-and-automation-in-production.md)
 - [TPL-010 Editorial Referral Record](../templates/documents/TPL-010-editorial-referral-record.md), [CHK-011 Editorial Key Review](../templates/checklists/CHK-011-editorial-key-review.md)
-- Planned: RES-004 Corrections Policy, LGL-001 Copyright & Fair Use Manual, LGL-003 Contracts & Releases, COM-008 Sponsorship & Brand-Safety Policy, DST-001 Title & Thumbnail Standards
+- [LGL-001 Copyright & Fair Use Manual](../legal/LGL-001-copyright-and-fair-use-manual.md)
+- Planned: RES-004 Corrections Policy, LGL-003 Contracts & Releases, COM-008 Sponsorship & Brand-Safety Policy, DST-001 Title & Thumbnail Standards
 
 ## Future Improvements
 - Replace §12 with a pointer once RES-004 Corrections Policy is approved.
@@ -312,4 +313,5 @@ A referral is how a hard case reaches the right person early. Anyone may raise o
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 1.1 | CEO | Links to LGL-001 now that it is approved | Minor: COM-003 §7 |
 | 2026-12-01 | 1.0 | CEO | Initial version: ten commitments; accuracy, fairness and right of reply; respect; politics, religion and national identity; allegations; privacy, minors and distressing content; contributors; honest pictures and packaging; independence; interim corrections rules; referrals; gate checks; breaches | Planned Level 3 policy named in the Charter's related documents and COM-003 §9; DEC-011 |
