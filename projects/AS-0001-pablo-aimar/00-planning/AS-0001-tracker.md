@@ -2,16 +2,16 @@
 
 > One page, updated whenever a stage moves. Columns are the ones we actually check each week. If a column is never used by G2, it is removed; if we keep wanting another, it is added (pilot lesson for the production tracker).
 
-**Now:** research phase (G0 passed 2026-12-01). **Next gate:** G1 Research locked, target 2026-12-18.
+**Now:** research package delivered 2026-12-01; Founder decides structure; 7 story-critical checks open before G1. **Next gate:** G1 Research locked, target 2026-12-18.
 
 | Stage | What | Owner (R) | Status | Due | Blocker / note |
 |---|---|---|---|---|---|
 | S01–S04 | Greenlight brief (TPL-014), S01–S03 folded in | Development Producer (AI draft) | done | 2026-12-01 | — |
 | G0 | Greenlight | Editor-in-Chief (Founder) | passed with conditions | 2026-12-01 | — |
-| S05 | Historical research: dossier TPL-002, R1–R9 | Lead Researcher (AI agents AGT-003/004 draft) | in progress | 2026-12-09 | AI research team; Founder signs G1 |
-| S06 | Source verification: source registry entries (RES-003) | Lead Researcher | not started | 2026-12-11 | Spanish-language sources |
-| S07 | Fact checking: claims with confidence levels; myth records (TPL-008) | Fact-checker | not started | 2026-12-15 | — |
-| KB | Draft knowledge-base entries (TPL-013) for Aimar, clubs, 2022 World Cup | Lead Researcher approves | not started | 2026-12-17 | — |
+| S05 | Historical research: dossier TPL-002, R1–R9 | Lead Researcher (AI agents AGT-003/004 draft) | done v1 | 2026-12-01 | Founder signs G1 |
+| S06 | Source verification: bibliography done; RES-003 registry IDs pending | Lead Researcher | in progress | 2026-12-11 | El Gráfico pages need a human archive pass |
+| S07 | Fact checking: 45 claims graded; 7 story-critical at D | Fact-checker | in progress | 2026-12-15 | FIFA/UEFA match reports, Malaysian press, Marca |
+| KB | Draft knowledge-base entries (TPL-013) | Lead Researcher approves | drafted | 2026-12-17 | Founder approval at G1 |
 | G1 | Research locked (CHK-002) | Editor-in-Chief | not started | 2026-12-18 | — |
 | S08–S12 | Story discovery, outline (TPL-015), script | Writer (human; narration is never AI) | not started | 2027-01-08 | Writer to be named |
 
@@ -21,4 +21,6 @@ Each line becomes a COM-011 lesson at the pilot report. Fix now only if it block
 | Date | Where | Gap | Blocking? |
 |---|---|---|---|
 | 2026-12-01 | S01–S04 | Three documents (idea card, opportunity, audience) before one brief is too heavy for a small team; folded into TPL-014 | No |
+| 2026-12-01 | Research | About 1 in 5 pages fail to load (El Gráfico, ESPN); budget a human archive pass per film | No |
+| 2026-12-01 | Research | Arabic coverage read late; it changed the hook. Read it first on every film | No |
 | 2026-12-01 | Workspace | PRM-043 §7 needed ~30 files uploaded by hand; solved with `tools/build_workspace_pack.py` | Solved |

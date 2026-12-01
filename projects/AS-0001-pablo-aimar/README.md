@@ -41,6 +41,7 @@ Required by [PRD-008 §7](../../production/PRD-008-ai-and-automation-in-producti
 
 | Date | Stage | Tool | What it did | Verified by | Disclosed on screen? |
 |---|---|---|---|---|---|
+| 2026-12-01 | S05–S09 | Claude (PRM-001 + PRM-043) + web reading agents | Research in 4 languages; dossier, timeline, claims register, bibliography; story options, scene cards, title and thumbnail ideas; KB drafts. No narration written | Pending (Founder at G1) | N/A (internal) |
 | 2026-12-01 | S04 | Claude (PRM-001 + PRM-043) | Drafted the greenlight brief and research questions from web leads; all facts marked UNVERIFIED | Pending (Lead Researcher at S05–S07) | N/A (internal document) |
 
 ## Corrections Log
