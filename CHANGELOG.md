@@ -2,6 +2,13 @@
 
 Architecture versions of `atlas-studios-os` (folders, naming rules, document standard). Rules: [COM-003 §18](company/COM-003-documentation-standard.md#18-repository-versioning--backward-compatibility). Adding documents inside existing folders does not change the repository version.
 
+## [1.4] — 2026-12-01 — Production tools
+
+Approved by the Founder ("Transition from Documentation to Production", 2026-12-01; pilot film AS-0001 approved). Minor architecture change (COM-003 §18): one new top-level folder.
+
+- New top-level folder `tools/` (owner: Head of Production) for scripts that remove repetitive production work. First tool: `build_workspace_pack.py` (PRM-043 §7).
+- `dist/` (build output) added to `.gitignore`.
+
 ## [1.3] — 2026-12-01 — Football knowledge base
 
 Approved by the CEO under the Founder brief "Execution System & Long-Term Architecture"; DEC-016. Minor architecture change (COM-003 §18): one new top-level folder and a new department code.

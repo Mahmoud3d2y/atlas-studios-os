@@ -3,7 +3,7 @@ id: COM-003
 title: Documentation Standard
 department: Company
 type: standard
-version: 1.5
+version: 1.6
 status: approved
 owner: CEO
 approver: Founder
@@ -73,6 +73,7 @@ tags: [documentation, standard, governance]
 | `templates/` | TPL / CHK | `documents/`, `checklists/`, `project/` | Owner of the parent process; folder: CEO |
 | `projects/` | AS | One folder per film (documents only) | Head of Production |
 | `knowledge/` | KNW | Football knowledge base: standard (KNW) and entries `KB-XXX-NNNN` in 15 entity folders (KNW-001 §2) | Editor-in-Chief |
+| `tools/` | — | Production scripts; no documents (see `tools/README.md`) | Head of Production |
 | `ai/` | AIS / AGT / PRM | AI workforce operating model, agent cards (`agents/`), prompt library (`prompts/`) | CEO |
 | `archive/` | — | Archived documents | CEO |
 | `.github/` | — | CODEOWNERS, pull-request template | CEO |
@@ -461,6 +462,7 @@ tags: []
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 1.6 | CEO | §2: `tools/` folder (Repository v1.4) | Minor: COM-003 §7; pilot film AS-0001 |
 | 2026-12-01 | 1.5 | CEO | §4.5: asset file names aligned with BRD-007 (version in every file name) | Minor: COM-003 §7; DEC-018 |
 | 2026-12-01 | 1.4 | CEO | §2: new top-level folder `knowledge/` (code KNW; entry IDs per KNW-001) | Repository v1.3 (CHANGELOG); DEC-016 |
 | 2026-12-01 | 1.3 | CEO | §3: new document type `prompt` | Repository v1.2 (CHANGELOG); DEC-015 |

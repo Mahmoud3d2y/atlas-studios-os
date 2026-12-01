@@ -3,7 +3,7 @@ id: COM-004
 title: Document Register
 department: Company
 type: register
-version: 1.14
+version: 1.15
 status: approved
 owner: CEO
 approver: CEO
@@ -53,7 +53,7 @@ tags: [register, documentation]
 |---|---|---|---|---|---|---|---|
 | COM-001 | [Charter](COM-001-charter.md) | CEO | 1 | 1 | approved | 2.0 | 2027-03-01 |
 | COM-002 | [Operating System](COM-002-operating-system.md) | CEO | 2 | 1 | approved | 1.2 | 2027-03-01 |
-| COM-003 | [Documentation Standard](COM-003-documentation-standard.md) | CEO | 2 | 1 | approved | 1.5 | 2027-03-01 |
+| COM-003 | [Documentation Standard](COM-003-documentation-standard.md) | CEO | 2 | 1 | approved | 1.6 | 2027-03-01 |
 | COM-004 | [Document Register](COM-004-document-register.md) | CEO (maintained by Knowledge & Asset Manager) | 5 | 1 | approved | 1.13 | 2027-03-01 |
 | COM-005 | [Decision Log](COM-005-decision-log.md) | CEO | 5 | 1 | approved | 1.0 | 2027-03-01 |
 | COM-006 | Ten-Year Strategy | CEO | 2 | 4 | planned | — | — |
@@ -332,6 +332,7 @@ Before Repository v1.0, documents used `ATL-NN` IDs. Any old reference maps as f
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 1.15 | CEO | COM-003 1.6 (`tools/` folder, Repository v1.4) | Pilot film AS-0001 |
 | 2026-12-01 | 1.14 | CEO | PRM-043 Atlas Executive Team Master Prompt; AIS-002 1.1 | DEC-020 |
 | 2026-12-01 | 1.13 | CEO | Continuous learning: COM-011 Improvement Register approved; new COM-012 Long-Term Repository Architecture Roadmap; DST-006 2.0, CHK-009 3.0, COM-010 1.1; own row corrected to the current version | DEC-019 |
 | 2026-12-01 | 1.12 | CEO | Asset library: new BRD-007 Asset Library Standard; BRD-002 1.1, BRD-005 1.1, COM-003 1.5 | DEC-018 |

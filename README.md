@@ -3,7 +3,7 @@ id: README
 title: Atlas Studios OS — Homepage
 department: Company
 type: readme
-version: 2.4
+version: 2.5
 status: approved
 owner: CEO
 approver: CEO
@@ -23,7 +23,7 @@ tags: [readme, homepage]
 >
 > *Views are important. Trust is more important.*
 
-**Repository v1.3** (architecture frozen 2026-11-30; `ai/`, prompt library and `knowledge/` added 2026-12-01) · [Changelog](CHANGELOG.md) · [Document Register](company/COM-004-document-register.md)
+**Repository v1.4** (architecture frozen 2026-11-30; `ai/`, prompt library, `knowledge/` and `tools/` added 2026-12-01) · [Changelog](CHANGELOG.md) · [Document Register](company/COM-004-document-register.md)
 
 ## Contents
 1. [What Atlas Studios Is](#1-what-atlas-studios-is)
@@ -118,6 +118,7 @@ This repository *is* the company. If a rule, process or decision is not here, it
 | [`projects/`](projects/README.md) | AS | One folder per film (documents only) | Head of Production |
 | [`knowledge/`](knowledge/README.md) | KNW | Football knowledge base: players, clubs, matches, eras and more | Editor-in-Chief |
 | [`ai/`](ai/README.md) | AIS/AGT/PRM | AI workforce: operating model, agent cards, [prompt library](ai/prompts/README.md) | CEO |
+| [`tools/`](tools/README.md) | — | Production scripts (e.g. the AI workspace pack builder) | Head of Production |
 | [`archive/`](archive/README.md) | — | Archived documents | CEO |
 
 Every folder has its own README with what belongs there and an index. Owners are enforced in [`.github/CODEOWNERS`](.github/CODEOWNERS).
@@ -209,6 +210,7 @@ This repository is **private** and holds internal company information. Do not sh
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 2.5 | CEO | Repository v1.4: `tools/` in folder table | Pilot film AS-0001 approved by the Founder (2026-12-01) |
 | 2026-12-01 | 2.4 | CEO | Repository v1.3: `knowledge/` in navigation and folder table | DEC-016 |
 | 2026-12-01 | 2.3 | CEO | Repository v1.2: prompt library link | DEC-015 |
 | 2026-12-01 | 2.2 | CEO | Repository v1.1: `ai/` folder in navigation and folder table | DEC-014 |
