@@ -18,7 +18,7 @@
 ## Documents
 | ID | Title | Status |
 |---|---|---|
-| AIS-001 | [AI Workforce Operating Model](AIS-001-ai-workforce-operating-model.md): the 25 agents, authority, prompt architecture, orchestration, escalation, KPIs, scaling path | approved 1.1 |
+| AIS-001 | [AI Workforce Operating Model](AIS-001-ai-workforce-operating-model.md): the 25 agents, authority, prompt architecture, orchestration, escalation, KPIs, scaling path | approved 1.2 |
 | AIS-002 | [Prompt Library Standard](AIS-002-prompt-library-standard.md): prompt format, writing rules, versioning, golden sets, running, security | approved 1.0 |
 | AGT-001 to AGT-025 | [Agent cards](agents/README.md) | approved 1.1 |
 | PRM-001 to PRM-042 | [Prompt library](prompts/README.md): constitution, 25 role prompts, 16 task prompts | approved 1.0 |

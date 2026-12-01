@@ -36,7 +36,7 @@ Prompts (`ai/prompts/`); agent outputs (the project folders); company standards 
 | AGT-022 | [SEO Director Agent](AGT-022-seo-director-agent.md) | Packaging Lead | S29–S30 | B | approved 1.1 |
 | AGT-023 | [Publishing & Community Agent](AGT-023-publishing-and-community-agent.md) | Publishing Manager | S32–S33 | A/B | approved 1.1 |
 | AGT-024 | [Analytics Director Agent](AGT-024-analytics-director-agent.md) | Audience Analyst | S03, S34–S35 | A/B | approved 1.1 |
-| AGT-025 | [Knowledge Curator Agent](AGT-025-knowledge-curator-agent.md) | Knowledge & Asset Manager | S36, football KB | B | approved 1.1 |
+| AGT-025 | [Knowledge Curator Agent](AGT-025-knowledge-curator-agent.md) | Knowledge & Asset Manager | S36, football KB | B | approved 1.2 |
 
 **Start here:** AIS-001, then AGT-002 (the orchestrator), then the cards for your stage. Retired cards move to `archive/` (AIS-001 §14).
 

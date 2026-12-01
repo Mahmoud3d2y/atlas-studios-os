@@ -3,7 +3,7 @@ id: AIS-001
 title: AI Workforce Operating Model
 department: Executive Office
 type: process
-version: 1.1
+version: 1.2
 status: approved
 owner: CEO
 approver: CEO
@@ -197,7 +197,7 @@ An agent never resolves an E2–E5 case itself.
 ## 11. Knowledge and Memory
 
 - Agents have **no hidden memory**. What they know comes from the context pack: project files, standards, the football knowledge base and the source registry.
-- **Reading:** every research, story and visual agent reads the relevant knowledge-base entries first, so each film starts from what Atlas already knows.
+- **Reading:** every research, story and visual agent reads the relevant entries of the [football knowledge base](../knowledge/README.md) first, so each film starts from what Atlas already knows.
 - **Writing:** only the Knowledge Curator Agent drafts changes to the knowledge base, and only from locked, verified material (G1 or later), approved by the Lead Researcher. Only the Documentation Manager Agent drafts changes to company documents, approved by their owners (COM-003).
 
 ## 12. Tools, Data and Security
@@ -241,11 +241,12 @@ Each step up is a CEO decision recorded in the Decision Log, based on the agent 
 
 ## Future Improvements
 - ~~Add the prompt library (L1–L3).~~ Done: AIS-002 and `ai/prompts/`. Add golden sets from the third film.
-- Add the knowledge-base read paths once the football knowledge base exists.
+- ~~Add the knowledge-base read paths once the football knowledge base exists.~~ Done: [KNW-001](../knowledge/KNW-001-football-knowledge-base-standard.md) §6.
 - Measure the first three films and recalibrate KPIs.
 
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 1.2 | CEO | Links to the football knowledge base (KNW-001) | Minor: COM-003 §7; DEC-016 |
 | 2026-12-01 | 1.1 | CEO | Links to AIS-002 and the prompt library now that they exist | Minor: COM-003 §7; DEC-015 |
 | 2026-12-01 | 1.0 | CEO | Initial version: position, principles, 25-agent workforce, authority levels, card standard, five-layer prompt architecture, orchestration, communication, escalation, evaluation, knowledge, tools, scaling path, change rules | Founder brief "Execution System & Long-Term Architecture" (2026-12-01); DEC-014 |

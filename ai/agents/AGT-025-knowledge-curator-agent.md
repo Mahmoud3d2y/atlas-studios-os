@@ -3,7 +3,7 @@ id: AGT-025
 title: Knowledge Curator Agent
 department: Operations
 type: standard
-version: 1.1
+version: 1.2
 status: approved
 owner: Knowledge & Asset Manager
 approver: CEO
@@ -57,7 +57,7 @@ Make Atlas smarter with every film by turning verified research and lessons into
 
 | Output | Template or location |
 |---|---|
-| KB entry drafts | Football knowledge base |
+| KB entry drafts | `knowledge/<entity>/` from [TPL-013](../../templates/documents/TPL-013-knowledge-base-entry.md), under [KNW-001](../../knowledge/KNW-001-football-knowledge-base-standard.md) |
 | Read pack | Context pack for research agents |
 
 Every output starts with the output header and ends with a handoff note (AIS-001 §8).
@@ -146,5 +146,6 @@ Prompts are versioned in the [prompt library](../prompts/README.md) under AIS-00
 
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 1.2 | CEO | Outputs linked to KNW-001 and TPL-013 | Minor: COM-003 §7; DEC-016 |
 | 2026-12-01 | 1.1 | CEO | §10 links to the L1, L2 and L3 prompts now in the prompt library | Minor: COM-003 §7; DEC-015 |
 | 2026-12-01 | 1.0 | CEO | Initial card | Founder brief "Execution System & Long-Term Architecture" (2026-12-01); DEC-014 |
