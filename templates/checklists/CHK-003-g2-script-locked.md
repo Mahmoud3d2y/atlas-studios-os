@@ -3,14 +3,14 @@ id: CHK-003
 title: G2 Script Locked Checklist
 department: Production Management
 type: checklist
-version: 2.0
+version: 3.0
 status: approved
 owner: Head of Production
 approver: Head of Production
 created: 2026-11-30
-last_reviewed: 2026-11-30
+last_reviewed: 2026-12-01
 next_review: 2027-03-01
-depends_on: [PRD-001, PRD-002, ORG-003, STY-003]
+depends_on: [PRD-001, PRD-002, ORG-003, STY-003, RES-001]
 related: [PRD-006, PRD-007]
 tags: [checklist, gate, g2]
 ---
@@ -43,6 +43,7 @@ tags: [checklist, gate, g2]
 - [ ] Script in the TPL-009 format with spine, loop ledger, emotional map and scene cards
 - [ ] Narrative strength ≥ 4.0 and emotional pacing ≥ 4.0, no sub-criterion at 1 (PRD-007 §4–§5)
 - [ ] Fairness test passed for every dispute
+- [ ] Editorial referrals decided; right of reply sent and recorded; legal review complete where required ([TPL-010](../documents/TPL-010-editorial-referral-record.md); RES-001 §3, §6, §13)
 - [ ] Language edit signed; pronunciation sheet complete (S12)
 - [ ] Full script fact-check done, including implications and quotes (S13)
 - [ ] No open Blocker or Major notes; all notes resolved in the revision log
@@ -91,5 +92,6 @@ tags: [checklist, gate, g2]
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 3.0 | CEO | Added editorial referrals, right of reply and legal review | DEC-011 |
 | 2026-11-30 | 2.0 | CEO | Added Story Quality Review pass and script format criteria | DEC-010 |
 | 2026-11-30 | 1.0 | CEO | Initial version | Documentary Production System (DEC-008) |

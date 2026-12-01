@@ -3,14 +3,14 @@ id: CHK-007
 title: G6 QC, Packaging & Release Approval Checklist
 department: Production Management
 type: checklist
-version: 1.0
+version: 2.0
 status: approved
 owner: Head of Production
 approver: Head of Production
 created: 2026-11-30
-last_reviewed: 2026-11-30
+last_reviewed: 2026-12-01
 next_review: 2027-03-01
-depends_on: [PRD-001, PRD-002, ORG-003]
+depends_on: [PRD-001, PRD-002, ORG-003, RES-001]
 related: [PRD-006, PRD-007]
 tags: [checklist, gate, g6]
 ---
@@ -43,6 +43,7 @@ tags: [checklist, gate, g6]
 - [ ] 0 Blocker and 0 Major defects; any Minor accepted in writing by the EP
 - [ ] AI use log complete and disclosures in place (PRD-008 §7)
 - [ ] Department release sign-off sheet complete (PRD-002 §8)
+- [ ] Editorial key review complete and signed ([CHK-011](CHK-011-editorial-key-review.md))
 - [ ] Editorial key, Rights key and QA key turned
 - [ ] Go/no-go meeting held; release approval recorded with date and time
 
@@ -51,6 +52,7 @@ tags: [checklist, gate, g6]
 |---|---|
 | `09-review-qc/AS-NNNN-qc-report.md` | |
 | `09-review-qc/AS-NNNN-release-signoff.md` | |
+| `09-review-qc/AS-NNNN-editorial-key.md` | |
 | `07-packaging/AS-NNNN-metadata-pack.md` | |
 
 ## 3. Sign-offs
@@ -90,4 +92,5 @@ tags: [checklist, gate, g6]
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 2.0 | CEO | Editorial key now requires the CHK-011 review | DEC-011 |
 | 2026-11-30 | 1.0 | CEO | Initial version | Documentary Production System (DEC-008) |
