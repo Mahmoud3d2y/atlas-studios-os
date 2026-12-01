@@ -3,7 +3,7 @@ id: COM-004
 title: Document Register
 department: Company
 type: register
-version: 1.11
+version: 1.12
 status: approved
 owner: CEO
 approver: CEO
@@ -53,7 +53,7 @@ tags: [register, documentation]
 |---|---|---|---|---|---|---|---|
 | COM-001 | [Charter](COM-001-charter.md) | CEO | 1 | 1 | approved | 2.0 | 2027-03-01 |
 | COM-002 | [Operating System](COM-002-operating-system.md) | CEO | 2 | 1 | approved | 1.2 | 2027-03-01 |
-| COM-003 | [Documentation Standard](COM-003-documentation-standard.md) | CEO | 2 | 1 | approved | 1.4 | 2027-03-01 |
+| COM-003 | [Documentation Standard](COM-003-documentation-standard.md) | CEO | 2 | 1 | approved | 1.5 | 2027-03-01 |
 | COM-004 | [Document Register](COM-004-document-register.md) | CEO (maintained by Knowledge & Asset Manager) | 5 | 1 | approved | 1.1 | 2027-03-01 |
 | COM-005 | [Decision Log](COM-005-decision-log.md) | CEO | 5 | 1 | approved | 1.0 | 2027-03-01 |
 | COM-006 | Ten-Year Strategy | CEO | 2 | 4 | planned | — | — |
@@ -131,11 +131,12 @@ tags: [register, documentation]
 | ID | Title | Owner | Level | Phase | Status | Version | Next review |
 |---|---|---|---|---|---|---|---|
 | BRD-001 | Brand Bible | Creative Director | 3 | 2 | planned | — | — |
-| BRD-002 | [Visual Direction Bible](../brand/BRD-002-visual-direction-bible.md) | Creative Director | 4 | 1 | approved | 1.0 | 2027-03-01 |
+| BRD-002 | [Visual Direction Bible](../brand/BRD-002-visual-direction-bible.md) | Creative Director | 4 | 1 | approved | 1.1 | 2027-03-01 |
 | BRD-003 | Sonic Identity | Creative Director | 4 | 4 | planned | — | — |
 | BRD-004 | [Typography, Colour & Readability](../brand/BRD-004-typography-colour-and-readability.md) | Creative Director | 5 | 1 | approved | 1.0 | 2027-03-01 |
-| BRD-005 | [Graphics System](../brand/BRD-005-graphics-system.md) | Creative Director | 5 | 1 | approved | 1.0 | 2027-03-01 |
+| BRD-005 | [Graphics System](../brand/BRD-005-graphics-system.md) | Creative Director | 5 | 1 | approved | 1.1 | 2027-03-01 |
 | BRD-006 | [Archive & Image Treatment](../brand/BRD-006-archive-and-image-treatment.md) | Creative Director | 5 | 1 | approved | 1.0 | 2027-03-01 |
+| BRD-007 | [Asset Library Standard](../brand/BRD-007-asset-library-standard.md) | Creative Director | 5 | 1 | approved | 1.0 | 2027-03-01 |
 
 ## 10. Distribution (DST)
 
@@ -329,6 +330,7 @@ Before Repository v1.0, documents used `ATL-NN` IDs. Any old reference maps as f
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 1.12 | CEO | Asset library: new BRD-007 Asset Library Standard; BRD-002 1.1, BRD-005 1.1, COM-003 1.5 | DEC-018 |
 | 2026-12-01 | 1.11 | CEO | Production template set: TPL-014 to TPL-016, CHK-013 to CHK-017; PRD-006 2.1 | DEC-017 |
 | 2026-12-01 | 1.10 | CEO | Football knowledge base: new §11b with KNW-001; TPL-013; RES-002 2.0, PRD-006 2.0, CHK-009 2.0, AIS-001 1.2, AGT-025 1.2, COM-003 1.4 (Repository v1.3) | DEC-016 |
 | 2026-12-01 | 1.9 | CEO | Prompt library: AIS-002 and PRM-001 to PRM-042 in §11a; AIS-001 1.1, AGT-001 to AGT-025 1.1; COM-003 1.3 (Repository v1.2) | DEC-015 |
