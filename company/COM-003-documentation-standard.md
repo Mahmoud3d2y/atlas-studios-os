@@ -3,7 +3,7 @@ id: COM-003
 title: Documentation Standard
 department: Company
 type: standard
-version: 1.2
+version: 1.3
 status: approved
 owner: CEO
 approver: Founder
@@ -95,6 +95,7 @@ Rules:
 | `template` | A blank to fill for each use | TPL-001 Document Template |
 | `checklist` | Yes/no checks before moving on | CHK-001 Gate G1 Checklist |
 | `readme` | What a folder or repository contains | `README.md` |
+| `prompt` | The versioned instructions an AI agent runs on | PRM-001 Atlas Agent Constitution ([AIS-002](../ai/AIS-002-prompt-library-standard.md) adds the fields `layer`, `agents`, `stages`) |
 
 ## 4. Document IDs & File Naming
 
@@ -459,6 +460,7 @@ tags: []
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 1.3 | CEO | §3: new document type `prompt` | Repository v1.2 (CHANGELOG); DEC-015 |
 | 2026-12-01 | 1.2 | CEO | §2: new top-level folder `ai/` (codes AIS, AGT, PRM); §4.2: file names for agent cards and prompts | Repository v1.1 (CHANGELOG); DEC-014 |
 | 2026-11-30 | 1.1 | CEO | Links to the Decision Log now that COM-005 exists | Minor: COM-003 §13 planned-document rule |
 | 2026-11-30 | 1.0 | Founder | Approved | Founder sign-off; Repository v1.0 freeze |

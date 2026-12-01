@@ -2,6 +2,14 @@
 
 Architecture versions of `atlas-studios-os` (folders, naming rules, document standard). Rules: [COM-003 §18](company/COM-003-documentation-standard.md#18-repository-versioning--backward-compatibility). Adding documents inside existing folders does not change the repository version.
 
+## [1.2] — 2026-12-01 — Prompt library
+
+Approved by the CEO under the same Founder brief; DEC-015. Minor architecture change (COM-003 §18): a new document type.
+
+- New document type `prompt` (COM-003 1.3 §3), with three extra frontmatter fields defined in AIS-002 §2.
+- `ai/prompts/` created with `core/`, `agents/` and twelve department folders (AIS-002 §1); `ai/evals/` reserved for golden sets.
+- Documents: AIS-002 Prompt Library Standard; PRM-001 to PRM-042.
+
 ## [1.1] — 2026-12-01 — Execution layer
 
 Approved by the CEO under the Founder brief "Execution System & Long-Term Architecture" (2026-12-01); DEC-014. Minor architecture change (COM-003 §18): one new top-level folder and new document codes; nothing renamed or moved.
