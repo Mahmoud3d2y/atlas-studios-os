@@ -2,6 +2,14 @@
 
 Architecture versions of `atlas-studios-os` (folders, naming rules, document standard). Rules: [COM-003 §18](company/COM-003-documentation-standard.md#18-repository-versioning--backward-compatibility). Adding documents inside existing folders does not change the repository version.
 
+## [1.3] — 2026-12-01 — Football knowledge base
+
+Approved by the CEO under the Founder brief "Execution System & Long-Term Architecture"; DEC-016. Minor architecture change (COM-003 §18): one new top-level folder and a new department code.
+
+- New top-level folder `knowledge/` (owner: Editor-in-Chief), code `KNW`, with 15 entity folders; entries are records with IDs `KB-XXX-NNNN` (KNW-001 §2), not listed in the Document Register. Subfolders approved by the folder owner as required by COM-003 §2.
+- Documents: KNW-001 Football Knowledge Base Standard, TPL-013 Knowledge Base Entry; RES-002 2.0, PRD-006 2.0, CHK-009 2.0; COM-003 1.4.
+- Built to be moved intact into a separate `atlas-football-knowledge` repository later (KNW-001 §11).
+
 ## [1.2] — 2026-12-01 — Prompt library
 
 Approved by the CEO under the same Founder brief; DEC-015. Minor architecture change (COM-003 §18): a new document type.

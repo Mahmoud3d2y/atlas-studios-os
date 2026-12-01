@@ -3,7 +3,7 @@ id: README
 title: Atlas Studios OS — Homepage
 department: Company
 type: readme
-version: 2.3
+version: 2.4
 status: approved
 owner: CEO
 approver: CEO
@@ -23,7 +23,7 @@ tags: [readme, homepage]
 >
 > *Views are important. Trust is more important.*
 
-**Repository v1.2** (architecture frozen 2026-11-30; `ai/` and prompt library added 2026-12-01) · [Changelog](CHANGELOG.md) · [Document Register](company/COM-004-document-register.md)
+**Repository v1.3** (architecture frozen 2026-11-30; `ai/`, prompt library and `knowledge/` added 2026-12-01) · [Changelog](CHANGELOG.md) · [Document Register](company/COM-004-document-register.md)
 
 ## Contents
 1. [What Atlas Studios Is](#1-what-atlas-studios-is)
@@ -95,6 +95,7 @@ This repository *is* the company. If a rule, process or decision is not here, it
 | Use the logo, fonts or overlays | [`brand/`](brand/README.md) · [`assets/`](assets/README.md) |
 | Publish, package or measure a film | [`distribution/`](distribution/README.md) |
 | Check if we can use a clip, image or track | [`legal/`](legal/README.md) |
+| Look up what Atlas already knows about a player, club, match or era | [`knowledge/`](knowledge/README.md) |
 | Run or configure an AI agent | [`ai/`](ai/README.md) · [AIS-001 AI Workforce Operating Model](ai/AIS-001-ai-workforce-operating-model.md) |
 | Handle money, hiring, freelancers or tools | [`operations/`](operations/README.md) |
 
@@ -115,6 +116,7 @@ This repository *is* the company. If a rule, process or decision is not here, it
 | [`assets/`](assets/README.md) | — | Approved logos, fonts, icons, overlays, LUTs, templates | Creative Director |
 | [`templates/`](templates/README.md) | TPL/CHK | Document templates, checklists, project skeleton | Process owners |
 | [`projects/`](projects/README.md) | AS | One folder per film (documents only) | Head of Production |
+| [`knowledge/`](knowledge/README.md) | KNW | Football knowledge base: players, clubs, matches, eras and more | Editor-in-Chief |
 | [`ai/`](ai/README.md) | AIS/AGT/PRM | AI workforce: operating model, agent cards, [prompt library](ai/prompts/README.md) | CEO |
 | [`archive/`](archive/README.md) | — | Archived documents | CEO |
 
@@ -207,6 +209,7 @@ This repository is **private** and holds internal company information. Do not sh
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 2.4 | CEO | Repository v1.3: `knowledge/` in navigation and folder table | DEC-016 |
 | 2026-12-01 | 2.3 | CEO | Repository v1.2: prompt library link | DEC-015 |
 | 2026-12-01 | 2.2 | CEO | Repository v1.1: `ai/` folder in navigation and folder table | DEC-014 |
 | 2026-11-30 | 2.1 | CEO | Navigation updated for ORG-001 to ORG-004, COM-009, COM-010; sixth priority added to tagline | Organizational blueprint (DEC-007) |

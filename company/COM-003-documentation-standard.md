@@ -3,7 +3,7 @@ id: COM-003
 title: Documentation Standard
 department: Company
 type: standard
-version: 1.3
+version: 1.4
 status: approved
 owner: CEO
 approver: Founder
@@ -72,6 +72,7 @@ tags: [documentation, standard, governance]
 | `assets/` | — | Approved reusable brand files (see §4.5) | Creative Director |
 | `templates/` | TPL / CHK | `documents/`, `checklists/`, `project/` | Owner of the parent process; folder: CEO |
 | `projects/` | AS | One folder per film (documents only) | Head of Production |
+| `knowledge/` | KNW | Football knowledge base: standard (KNW) and entries `KB-XXX-NNNN` in 15 entity folders (KNW-001 §2) | Editor-in-Chief |
 | `ai/` | AIS / AGT / PRM | AI workforce operating model, agent cards (`agents/`), prompt library (`prompts/`) | CEO |
 | `archive/` | — | Archived documents | CEO |
 | `.github/` | — | CODEOWNERS, pull-request template | CEO |
@@ -460,6 +461,7 @@ tags: []
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 1.4 | CEO | §2: new top-level folder `knowledge/` (code KNW; entry IDs per KNW-001) | Repository v1.3 (CHANGELOG); DEC-016 |
 | 2026-12-01 | 1.3 | CEO | §3: new document type `prompt` | Repository v1.2 (CHANGELOG); DEC-015 |
 | 2026-12-01 | 1.2 | CEO | §2: new top-level folder `ai/` (codes AIS, AGT, PRM); §4.2: file names for agent cards and prompts | Repository v1.1 (CHANGELOG); DEC-014 |
 | 2026-11-30 | 1.1 | CEO | Links to the Decision Log now that COM-005 exists | Minor: COM-003 §13 planned-document rule |
