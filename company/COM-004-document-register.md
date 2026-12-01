@@ -3,7 +3,7 @@ id: COM-004
 title: Document Register
 department: Company
 type: register
-version: 1.13
+version: 1.14
 status: approved
 owner: CEO
 approver: CEO
@@ -165,7 +165,7 @@ Added in Repository v1.1; prompts added in v1.2. Prompt details: [prompt index](
 | ID | Title | Owner | Level | Phase | Status | Version | Next review |
 |---|---|---|---|---|---|---|---|
 | AIS-001 | [AI Workforce Operating Model](../ai/AIS-001-ai-workforce-operating-model.md) | CEO | 4 | 1 | approved | 1.2 | 2027-03-01 |
-| AIS-002 | [Prompt Library Standard](../ai/AIS-002-prompt-library-standard.md) | CEO | 5 | 1 | approved | 1.0 | 2027-03-01 |
+| AIS-002 | [Prompt Library Standard](../ai/AIS-002-prompt-library-standard.md) | CEO | 5 | 1 | approved | 1.1 | 2027-03-01 |
 | AGT-001 | [CEO Agent](../ai/agents/AGT-001-ceo-agent.md) | Founder/CEO | 5 | 1 | approved | 1.1 | 2027-03-01 |
 | AGT-002 | [Executive Producer Agent (Orchestrator)](../ai/agents/AGT-002-executive-producer-agent.md) | Executive Producer | 5 | 1 | approved | 1.1 | 2027-03-01 |
 | AGT-003 | [Documentation Manager Agent](../ai/agents/AGT-003-documentation-manager-agent.md) | Knowledge & Asset Manager | 5 | 1 | approved | 1.1 | 2027-03-01 |
@@ -233,6 +233,7 @@ Added in Repository v1.1; prompts added in v1.2. Prompt details: [prompt index](
 | PRM-040 | [Performance Report and Retention Annotation](../ai/prompts/analytics/PRM-040-performance-report-and-retention-annotation.md) | Audience Analyst | 5 | 1 | approved | 1.0 | 2027-03-01 |
 | PRM-041 | [Gate Pre-Check](../ai/prompts/qa/PRM-041-gate-pre-check.md) | QA Lead | 5 | 1 | approved | 1.0 | 2027-03-01 |
 | PRM-042 | [Music and SFX Cue Sheet](../ai/prompts/sound/PRM-042-cue-sheet.md) | Sound Lead | 5 | 1 | approved | 1.0 | 2027-03-01 |
+| PRM-043 | [Atlas Executive Team Master Prompt](../ai/prompts/workspace/PRM-043-atlas-executive-team-master-prompt.md) | CEO | 5 | 1 | approved | 1.0 | 2027-03-01 |
 
 ## 11b. Knowledge (KNW)
 
@@ -331,6 +332,7 @@ Before Repository v1.0, documents used `ATL-NN` IDs. Any old reference maps as f
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 1.14 | CEO | PRM-043 Atlas Executive Team Master Prompt; AIS-002 1.1 | DEC-020 |
 | 2026-12-01 | 1.13 | CEO | Continuous learning: COM-011 Improvement Register approved; new COM-012 Long-Term Repository Architecture Roadmap; DST-006 2.0, CHK-009 3.0, COM-010 1.1; own row corrected to the current version | DEC-019 |
 | 2026-12-01 | 1.12 | CEO | Asset library: new BRD-007 Asset Library Standard; BRD-002 1.1, BRD-005 1.1, COM-003 1.5 | DEC-018 |
 | 2026-12-01 | 1.11 | CEO | Production template set: TPL-014 to TPL-016, CHK-013 to CHK-017; PRD-006 2.1 | DEC-017 |
