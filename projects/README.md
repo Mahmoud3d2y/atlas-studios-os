@@ -12,4 +12,4 @@
 ## Project List
 | ID | Working title | Status | Target publish |
 |---|---|---|---|
-| — | No projects yet | — | — |
+| [AS-0001](AS-0001-pablo-aimar/README.md) | الساحر — بابلو أيمار (The Magician — Pablo Aimar), pilot | idea (G0 pending) | 2027-02-19 |
