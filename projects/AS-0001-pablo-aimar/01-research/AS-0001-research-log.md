@@ -106,6 +106,24 @@
 - "Maradona would pay to watch him" has no original source yet (V2): not usable until found.
 - The Messi first-meeting story of 18 Dec 2004 is unsourced (M4); M6 (Messi asked for his shirt as a boy) is the stronger, sourced version.
 
+## Session 3 — 2026-12-01
+
+| # | Finding | Source | Grade | Status | Note |
+|---|---|---|---|---|---|
+| E6b | River first-team debut **11 Aug 1996, Colón 1–0 River**, coach Ramón Díaz, aged 16. Part of "los cuatro fantásticos" with Ortega, Saviola and Ángel. | La Página Millonaria, S. Marani, 20 Oct 2018 | C (fan site) | R | Confirm with a 1996 match report (Clarín/Olé archive). |
+| J1b | **1997 U-20 round of 16: Thu 26 Jun 1997, Larkin Stadium, Johor Bahru.** England 1–2 Argentina: Riquelme 10' (pen), **Aimar 26'**, Carragher 49'. Aimar started in the 10, off at 85'. Scaloni came on at 46'. England had Carragher, Owen, Murphy, Dyer. | DFB Data Center; RSSSF "World Youth Cup 1997" (28 Feb 2013) | A/B | 2 | **Larkin Stadium = Stadium Tan Sri Dato Haji Hassan Yunos.** He signed for JDT there on 14 Sep 2013 (The Star photo caption). Same stadium, 16 years apart. Confirm the 2013 venue in a second report. |
+| U4b | Group E all in Kangar: Argentina 3–0 Hungary (18 Jun), 2–1 Canada (20 Jun), lost 3–4 to Australia (23 Jun). QF 2–0 Brazil and SF 1–0 Ireland in Kuching. Final Shah Alam. | RSSSF | B | R | Corrects session 1 (U4). |
+| V3c | **2001 Champions League final, 23 May 2001, San Siro, Milan: Aimar started (no. 21), replaced by Albelda at half-time (46').** Bayern won 5–4 on penalties after 1–1. | DFB Data Center | A/B | R | His "final I lost" (V3). A second source: UEFA match report. |
+| W1 | 2006 World Cup: Aimar came on in the round of 16 v Mexico (24 Jun 2006, Messi's 19th birthday; Messi also came on, had a goal ruled out for Riquelme's offside; Maxi Rodríguez won it 2–1 in extra time). Aimar did not play in the quarter-final defeat to Germany (30 Jun 2006, Berlin), where Messi stayed on the bench. | Infobae (Tocalli interview), 11 Nov 2022; TUDN, 26 May 2018 | B | Aimar's sub: 1 source | **Hidden connection: Mexico, 2006 and 2022.** Need the FIFA match report for Aimar's minute. |
+| W2 | Pekerman (TNT "Confesiones"): on Riquelme and Aimar as youths, "¿Viste como juegan estos pibes?" · "Eran el 10 de Boca y de River." · "Ellos se querían, se entendían". | Infobae, 22 May 2023 | B | R | |
+| F1 | Father Ricardo "Payo" Aimar died, aged 77, on a Tuesday before 11 Mar 2026 (likely 10 Mar 2026), three months before the 2026 World Cup; AFA statement. Mother Mary Giordano died in 2022. | Los Andes, 11 Mar 2026 | B | R | Exact date: second source. |
+| K1 | **2026 World Cup final, 19 Jul 2026, New York New Jersey (MetLife) Stadium: Spain 1–0 Argentina after extra time** (Ferran Torres); Enzo Fernández sent off. Scaloni broke down in tears at the press conference: "It hurts my soul." | FIFA media release, 20 Jul 2026; Al Jazeera, 20 Jul 2026; Gulf News, 20 Jul 2026 | A/B | 2 | Aimar not mentioned in these reports; confirm he was on the bench. |
+
+### What session 3 changes for the story
+- The 2022 ending now sits inside a larger arc: his mother died a month before he won the World Cup as a coach (2022); his father died three months before he lost the final as a coach (2026).
+- Malaysia is not a detour: he scored at Larkin Stadium at 17 and signed there at 33.
+- Mexico appears twice: 2006 (both he and Messi came off the bench on Messi's 19th birthday) and 2022 (Messi's goal, his tears).
+
 ## Open leads (next sessions)
 - Valencia 2001–2006: transfer date and fee, the 2001 Champions League final, the La Liga titles of 2002 and 2004 and the 2004 UEFA Cup, Benítez's words about him.
 - Zaragoza 2006–2008, Benfica 2008–2013 (Portuguese press), Johor 2014 (Malaysian press: **return to Malaysia 17 years after Shah Alam**).
