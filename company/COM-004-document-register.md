@@ -3,7 +3,7 @@ id: COM-004
 title: Document Register
 department: Company
 type: register
-version: 1.9
+version: 1.10
 status: approved
 owner: CEO
 approver: CEO
@@ -33,6 +33,7 @@ tags: [register, documentation]
 10. [Distribution (DST)](#10-distribution-dst)
 11. [Legal (LGL)](#11-legal-lgl)
     - [11a. AI Workforce (AIS, AGT, PRM)](#11a-ai-workforce-ais-agt-prm)
+    - [11b. Knowledge (KNW)](#11b-knowledge-knw)
 12. [Templates (TPL) & Checklists (CHK)](#12-templates-tpl--checklists-chk)
 13. [Archived Documents](#13-archived-documents)
 14. [ID Migration Map (pre-v1.0)](#14-id-migration-map-pre-v10)
@@ -52,7 +53,7 @@ tags: [register, documentation]
 |---|---|---|---|---|---|---|---|
 | COM-001 | [Charter](COM-001-charter.md) | CEO | 1 | 1 | approved | 2.0 | 2027-03-01 |
 | COM-002 | [Operating System](COM-002-operating-system.md) | CEO | 2 | 1 | approved | 1.2 | 2027-03-01 |
-| COM-003 | [Documentation Standard](COM-003-documentation-standard.md) | CEO | 2 | 1 | approved | 1.3 | 2027-03-01 |
+| COM-003 | [Documentation Standard](COM-003-documentation-standard.md) | CEO | 2 | 1 | approved | 1.4 | 2027-03-01 |
 | COM-004 | [Document Register](COM-004-document-register.md) | CEO (maintained by Knowledge & Asset Manager) | 5 | 1 | approved | 1.1 | 2027-03-01 |
 | COM-005 | [Decision Log](COM-005-decision-log.md) | CEO | 5 | 1 | approved | 1.0 | 2027-03-01 |
 | COM-006 | Ten-Year Strategy | CEO | 2 | 4 | planned | — | — |
@@ -86,7 +87,7 @@ tags: [register, documentation]
 | ID | Title | Owner | Level | Phase | Status | Version | Next review |
 |---|---|---|---|---|---|---|---|
 | RES-001 | [Editorial Standards & Ethics](../research/RES-001-editorial-standards-and-ethics.md) | Editor-in-Chief | 3 | 1 | approved | 1.1 | 2027-03-01 |
-| RES-002 | [Research & Historical Verification Bible](../research/RES-002-research-and-verification-bible.md) | Lead Researcher | 4 | 1 | approved | 1.1 | 2027-03-01 |
+| RES-002 | [Research & Historical Verification Bible](../research/RES-002-research-and-verification-bible.md) | Lead Researcher | 4 | 1 | approved | 2.0 | 2027-03-01 |
 | RES-003 | [Source Registry](../research/RES-003-source-registry.md) | Lead Researcher | 5 | 1 | approved | 1.0 | 2027-03-01 |
 | RES-004 | Corrections Policy | Editor-in-Chief | 4 | 3 | planned | — | — |
 | RES-005 | [Source Hierarchy & Evidence Standard](../research/RES-005-source-hierarchy-and-evidence-standard.md) | Lead Researcher | 5 | 1 | approved | 1.0 | 2027-03-01 |
@@ -112,7 +113,7 @@ tags: [register, documentation]
 | PRD-003 | Final QC Standard | QA Lead | 5 | 2 | planned | — | — |
 | PRD-004 | Voiceover Manual | Narration Director | 4 | 2 | planned | — | — |
 | PRD-005 | Archive & Footage Sourcing | Head of Production | 4 | 2 | planned | — | — |
-| PRD-006 | [Stage Manual](../production/PRD-006-stage-manual.md) | Head of Production | 4 | 1 | approved | 1.5 | 2027-03-01 |
+| PRD-006 | [Stage Manual](../production/PRD-006-stage-manual.md) | Head of Production | 4 | 1 | approved | 2.0 | 2027-03-01 |
 | PRD-007 | [Production Metrics & KPIs](../production/PRD-007-production-metrics-and-kpis.md) | Head of Production | 5 | 1 | approved | 1.0 | 2027-03-01 |
 | PRD-008 | [AI & Automation in Production](../production/PRD-008-ai-and-automation-in-production.md) | Head of Production | 3 | 1 | approved | 2.0 | 2027-03-01 |
 
@@ -161,7 +162,7 @@ Added in Repository v1.1; prompts added in v1.2. Prompt details: [prompt index](
 
 | ID | Title | Owner | Level | Phase | Status | Version | Next review |
 |---|---|---|---|---|---|---|---|
-| AIS-001 | [AI Workforce Operating Model](../ai/AIS-001-ai-workforce-operating-model.md) | CEO | 4 | 1 | approved | 1.1 | 2027-03-01 |
+| AIS-001 | [AI Workforce Operating Model](../ai/AIS-001-ai-workforce-operating-model.md) | CEO | 4 | 1 | approved | 1.2 | 2027-03-01 |
 | AIS-002 | [Prompt Library Standard](../ai/AIS-002-prompt-library-standard.md) | CEO | 5 | 1 | approved | 1.0 | 2027-03-01 |
 | AGT-001 | [CEO Agent](../ai/agents/AGT-001-ceo-agent.md) | Founder/CEO | 5 | 1 | approved | 1.1 | 2027-03-01 |
 | AGT-002 | [Executive Producer Agent (Orchestrator)](../ai/agents/AGT-002-executive-producer-agent.md) | Executive Producer | 5 | 1 | approved | 1.1 | 2027-03-01 |
@@ -187,7 +188,7 @@ Added in Repository v1.1; prompts added in v1.2. Prompt details: [prompt index](
 | AGT-022 | [SEO Director Agent](../ai/agents/AGT-022-seo-director-agent.md) | Packaging Lead | 5 | 1 | approved | 1.1 | 2027-03-01 |
 | AGT-023 | [Publishing & Community Agent](../ai/agents/AGT-023-publishing-and-community-agent.md) | Publishing Manager | 5 | 1 | approved | 1.1 | 2027-03-01 |
 | AGT-024 | [Analytics Director Agent](../ai/agents/AGT-024-analytics-director-agent.md) | Audience Analyst | 5 | 1 | approved | 1.1 | 2027-03-01 |
-| AGT-025 | [Knowledge Curator Agent](../ai/agents/AGT-025-knowledge-curator-agent.md) | Knowledge & Asset Manager | 5 | 1 | approved | 1.1 | 2027-03-01 |
+| AGT-025 | [Knowledge Curator Agent](../ai/agents/AGT-025-knowledge-curator-agent.md) | Knowledge & Asset Manager | 5 | 1 | approved | 1.2 | 2027-03-01 |
 | PRM-001 | [Atlas Agent Constitution](../ai/prompts/core/PRM-001-atlas-constitution.md) | CEO | 5 | 1 | approved | 1.0 | 2027-03-01 |
 | PRM-002 | [CEO Agent Role Prompt](../ai/prompts/agents/PRM-002-ceo-agent-role.md) | Founder/CEO | 5 | 1 | approved | 1.0 | 2027-03-01 |
 | PRM-003 | [Executive Producer Agent (Orchestrator) Role Prompt](../ai/prompts/agents/PRM-003-executive-producer-agent-role.md) | Executive Producer | 5 | 1 | approved | 1.0 | 2027-03-01 |
@@ -231,6 +232,14 @@ Added in Repository v1.1; prompts added in v1.2. Prompt details: [prompt index](
 | PRM-041 | [Gate Pre-Check](../ai/prompts/qa/PRM-041-gate-pre-check.md) | QA Lead | 5 | 1 | approved | 1.0 | 2027-03-01 |
 | PRM-042 | [Music and SFX Cue Sheet](../ai/prompts/sound/PRM-042-cue-sheet.md) | Sound Lead | 5 | 1 | approved | 1.0 | 2027-03-01 |
 
+## 11b. Knowledge (KNW)
+
+Added in Repository v1.3. Knowledge-base entries (`KB-XXX-NNNN`) are records listed in their [folder indexes](../knowledge/README.md), not here.
+
+| ID | Title | Owner | Level | Phase | Status | Version | Next review |
+|---|---|---|---|---|---|---|---|
+| KNW-001 | [Football Knowledge Base Standard](../knowledge/KNW-001-football-knowledge-base-standard.md) | Lead Researcher | 5 | 1 | approved | 1.0 | 2027-03-01 |
+
 ## 12. Templates (TPL) & Checklists (CHK)
 
 | ID | Title | Parent | Owner | Status | Version |
@@ -247,6 +256,7 @@ Added in Repository v1.1; prompts added in v1.2. Prompt details: [prompt index](
 | TPL-010 | [Editorial Referral Record](../templates/documents/TPL-010-editorial-referral-record.md) | RES-001 | Editor-in-Chief | approved | 1.0 |
 | TPL-011 | [Clearance Log](../templates/documents/TPL-011-clearance-log.md) | LGL-001 | Rights Manager | approved | 1.0 |
 | TPL-012 | [Film Visual Treatment](../templates/documents/TPL-012-film-visual-treatment.md) | BRD-002 | Creative Director | approved | 1.0 |
+| TPL-013 | [Knowledge Base Entry](../templates/documents/TPL-013-knowledge-base-entry.md) | KNW-001 | Lead Researcher | approved | 1.0 |
 | CHK-001 | [G0 Greenlight Checklist](../templates/checklists/CHK-001-g0-greenlight.md) | PRD-001 | Head of Production | approved | 2.0 |
 | CHK-002 | [G1 Research Locked Checklist](../templates/checklists/CHK-002-g1-research-locked.md) | PRD-001 | Head of Production | approved | 2.0 |
 | CHK-003 | [G2 Script Locked Checklist](../templates/checklists/CHK-003-g2-script-locked.md) | PRD-001 | Head of Production | approved | 3.0 |
@@ -255,7 +265,7 @@ Added in Repository v1.1; prompts added in v1.2. Prompt details: [prompt index](
 | CHK-006 | [G5 Final Cut & Rights Checklist](../templates/checklists/CHK-006-g5-final-cut.md) | PRD-001 | Head of Production | approved | 3.0 |
 | CHK-007 | [G6 Release Approval Checklist](../templates/checklists/CHK-007-g6-release-approval.md) | PRD-001 | Head of Production | approved | 2.0 |
 | CHK-008 | [G7 Published Checklist](../templates/checklists/CHK-008-g7-published.md) | PRD-001 | Head of Production | approved | 1.0 |
-| CHK-009 | [G8 Closed Checklist](../templates/checklists/CHK-009-g8-closed.md) | PRD-001 | Head of Production | approved | 1.0 |
+| CHK-009 | [G8 Closed Checklist](../templates/checklists/CHK-009-g8-closed.md) | PRD-001 | Head of Production | approved | 2.0 |
 | CHK-010 | [Story Quality Review Scorecard](../templates/checklists/CHK-010-story-quality-review.md) | STY-003 | Head Writer | approved | 1.0 |
 | CHK-011 | [Editorial Key Review](../templates/checklists/CHK-011-editorial-key-review.md) | RES-001 | Editor-in-Chief | approved | 1.0 |
 | CHK-012 | [Visual Direction Review](../templates/checklists/CHK-012-visual-direction-review.md) | BRD-002 | Creative Director | approved | 1.0 |
@@ -311,6 +321,7 @@ Before Repository v1.0, documents used `ATL-NN` IDs. Any old reference maps as f
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 1.10 | CEO | Football knowledge base: new §11b with KNW-001; TPL-013; RES-002 2.0, PRD-006 2.0, CHK-009 2.0, AIS-001 1.2, AGT-025 1.2, COM-003 1.4 (Repository v1.3) | DEC-016 |
 | 2026-12-01 | 1.9 | CEO | Prompt library: AIS-002 and PRM-001 to PRM-042 in §11a; AIS-001 1.1, AGT-001 to AGT-025 1.1; COM-003 1.3 (Repository v1.2) | DEC-015 |
 | 2026-12-01 | 1.8 | CEO | Execution layer: new §11a AI Workforce with AIS-001 and AGT-001 to AGT-025 (Repository v1.1); PRD-008 2.0; COM-003 1.2 | DEC-014 |
 | 2026-12-01 | 1.7 | CEO | Visual Direction Bible: BRD-002 retitled "Visual Direction Bible" and approved (moved to phase 1); new BRD-004 Typography, Colour & Readability, BRD-005 Graphics System, BRD-006 Archive & Image Treatment, TPL-012 Film Visual Treatment, CHK-012 Visual Direction Review; CHK-004 1.1, CHK-005 2.0, CHK-006 3.0; PRD-006 1.5, PRD-008 1.3, ORG-001 1.1 | DEC-013 |
