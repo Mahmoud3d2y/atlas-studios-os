@@ -56,6 +56,56 @@
 | C4 | Father Ricardo: "Hacía un mes había muerto mi señora Mary, la mamá de Pablo… Se me cruzó todo, mamá… el gol que hizo el chiquito Messi". The whole coaching staff came to the funeral in two cars. | Viapais, citing FM Gospel Río Cuarto (undated) | B | R | **Emotional core of the ending.** Handle with dignity (RES-001). |
 | C5 | Scaloni after the match: "Habría que tener un poco más de sentido común y pensar que es sólo un partido de fútbol". | Tiempo Argentino, 29 Nov 2022; TUDN | B | 2 | |
 
+## Session 2 — 2026-12-01
+
+### Valencia, 2001–2006
+| # | Finding | Source | Grade | Status | Note |
+|---|---|---|---|---|---|
+| V4 | Sale to Valencia closed 29 Jan 2001 ("Ayer se concretó la venta…"). | Ámbito Financiero, 30 Jan 2001 | B (contemporary) | R | |
+| V5 | **Fee disagreement:** about €24m, club record (EFE via Diario Libre, 13 Feb 2021; ESPN/EFE 27 Dec 2002) · US$18m, club record (Cooperativa/EFE, 29 Jul 2006) · "15.340.00 limpios", no currency (Ámbito, 30 Jan 2001; River had asked ~US$25m). | three sources | B | **conflict** | Script says "a club-record fee"; no figure unless the club's own accounts or a primary report settle it. |
+| V6 | Debut 14 Feb 2001 (Valentine's Day), Champions League v Manchester United at Mestalla, 0–0, shirt 22; picked by Héctor Cúper. | Valencia CF official, 11 Feb 2021; EFE, 13 Feb 2021 | A/B | 2 | Debut in the Champions League against Man United, two weeks after landing. |
+| V7 | Titles: La Liga 2002 and 2004, UEFA Cup 2004 (Benítez); Supercopa (EFE says under Ranieri, "ese mismo año"). 216 matches, 34 goals. | EFE, 13 Feb 2021 | B | R | Supercopa year to check (2004 under Ranieri? Ranieri arrived summer 2004). |
+| V8 | Hat-trick v Athletic Club, 26 Oct 2002, Mestalla, all in the first half. | ESPN/EFE, 27 Dec 2002 | B | R | |
+| V9 | Sold to Zaragoza 29 Jul 2006 for about €11m. | Cooperativa/EFE, 29 Jul 2006 | B | R | |
+| V3b | 2001 Champions League final (23 May 2001, v Bayern): Aimar says he lost a CL final. Whether he played: **not yet confirmed** (11v11 page failed). | FIFA.com, 24 Jan 2018 | A | ? | Next: UEFA match report. |
+
+### Benfica, 2008–2013
+| # | Finding | Source | Grade | Status | Note |
+|---|---|---|---|---|---|
+| B1 | Arrived at night, 16 Jul 2008, on a private plane from Zaragoza with Rui Costa (then sporting director), who gave him his own number 10. | A Bola, 2023 (date conflict in metadata) | B | R | |
+| B2 | Aimar (Marca, 2016): "I was going to England [Newcastle]" until Rui Costa came; Rui Costa: "vou deixar de jogar, quero que vistas a minha camisola". | A Bola citing Marca 2016 | B | R | Find the Marca original. |
+| B3 | Jorge Jesus built a 4-4-2 diamond around him; league champion 2009/10 (his only Benfica title in the league); Aimar names Bielsa and Jesus as the coaches who marked him most. Jesus: "tens de pensar, posicionar-te melhor"; "em 90 minutos, cada jogador apenas tem a bola dois ou três minutos". | A Bola; Bola na Rede, 22 Jul 2015 | B | 2 | The coaching seed. |
+| B4 | Last Benfica match: 2013 Taça de Portugal final (defeat), came on late. 179 matches. | Bola na Rede (citing Benfica) | C | ? | |
+
+### Malaysia — the hidden circle
+| # | Finding | Source | Grade | Status | Note |
+|---|---|---|---|---|---|
+| J1 | **26 Jun 1997: Argentina v England (U-20 round of 16) at Tan Sri Dato Haji Hassan Yunos Stadium, Johor Bahru.** Aimar, 17, scored (DFB lists Aimar as a scorer in the 2–1). | Goal (en-bh, undated); DFB Data Center | B | 2 for the goal; venue 1 source | **Confirm the venue** with FIFA or DFB. |
+| J2 | 14 Sep 2013: signs for Johor Darul Ta'zim at Larkin Stadium, Johor Bahru; two years plus option; "highest ever paid foreign player" in Malaysian football; 52 caps. | The Star (AFP), 14 Sep 2013 | B | R | Same city, 16 years later. |
+| J3 | Released 21 Apr 2014: 8 of 14 games, 2 goals; Tunku Ismail: "Pablo Aimar has not fully recovered from his injury…" · "we were not able to maximise our investment." Later: "at the time we were not ready for Pablo Aimar." | The Star, 21 Apr 2014; Goal (en-bh) | B | 2 | |
+
+### Messi and the label
+| # | Finding | Source | Grade | Status | Note |
+|---|---|---|---|---|---|
+| M5 | Messi on Facebook, 15 Jul 2015: "Se retira un grande, uno de mis ídolos. Pablo Aimar, te deseo lo mejor en tu nueva etapa. Gracias por todo lo que nos hiciste disfrutar con tu magia. LIO" | Diario de Cuyo, 15 Jul 2015; Gazeta Esportiva (pt), 15 Jul 2015 | B | 2 | Find the original post (screenshot). |
+| M6 | Aimar (Marca, c. 2016): "Es un orgullo que Messi diga eso de mí. No me lo dijo nunca directamente…" · "cuando era más chico me pedía que le cambiara la camiseta… ¡ahora ya no, jaja!" | Bolavip, 6 Mar 2016, citing Marca | B | R | **Messi asked him for his shirt as a boy.** Find the Marca original. |
+| M7 | Aimar (2026): "Que haya sido el ídolo de Messi me llena de orgullo." · "Jugamos juntos, llegamos a jugar en contra. Por ahí es medio tácita la relación." | Los Andes, 19 Jun 2026 | B | R | Original clip (ESPN) to locate. |
+| M8 | Reporter's paraphrase (2020): Aimar finds the label "un poco pesado". | Goal Argentina, 31 Oct 2020 | C | R | Paraphrase only: do not quote as his words. |
+| M9 | Aimar on Messi: "Es Messi cada tres días, el mejor cada tres días." | Bolavip citing Marca, 2016 | B | R | |
+| M10 | Iniesta (TyC Sports, "Líbero"): "Me encantaba Aimar." | La Página Millonaria, 28 Oct 2022 | C | R | |
+| M11 | 2015 retirement: told River teammates by WhatsApp voice note after Gallardo left him out of the Libertadores list. | Diario de Cuyo, 15 Jul 2015 | B | R | |
+
+### Qatar 2022 (more)
+| # | Finding | Source | Grade | Status | Note |
+|---|---|---|---|---|---|
+| C6 | Messi's goal v Mexico: 64th minute, Sat 26 Nov 2022. | Goal (EN), 27 Nov 2022 | B | R | Stadium: Lusail (Tiempo Argentino). Confirm with FIFA match report. |
+| C7 | Arabic framing: Goal Arabic headline «دموع الفرحة.. ميسي يبكي مثله الأعلى» (it is Aimar who cries); another: «مجرد مباراة .. سكالوني ينتقد أيمار الباكي». | Goal Arabic, 27 Nov 2022 (two articles) | B | R | Even Arabic coverage reduces him to «مثله الأعلى» — the central question, in our audience's own words. |
+
+### Corrections to the G0 brief
+- Pablo is not "Payo"; that is his father (E1).
+- "Maradona would pay to watch him" has no original source yet (V2): not usable until found.
+- The Messi first-meeting story of 18 Dec 2004 is unsourced (M4); M6 (Messi asked for his shirt as a boy) is the stronger, sourced version.
+
 ## Open leads (next sessions)
 - Valencia 2001–2006: transfer date and fee, the 2001 Champions League final, the La Liga titles of 2002 and 2004 and the 2004 UEFA Cup, Benítez's words about him.
 - Zaragoza 2006–2008, Benfica 2008–2013 (Portuguese press), Johor 2014 (Malaysian press: **return to Malaysia 17 years after Shah Alam**).
