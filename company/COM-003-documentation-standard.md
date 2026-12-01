@@ -3,12 +3,12 @@ id: COM-003
 title: Documentation Standard
 department: Company
 type: standard
-version: 1.1
+version: 1.2
 status: approved
 owner: CEO
 approver: Founder
 created: 2026-11-30
-last_reviewed: 2026-11-30
+last_reviewed: 2026-12-01
 next_review: 2027-03-01
 depends_on: [COM-001]
 related: [COM-002, COM-004, COM-005]
@@ -72,6 +72,7 @@ tags: [documentation, standard, governance]
 | `assets/` | — | Approved reusable brand files (see §4.5) | Creative Director |
 | `templates/` | TPL / CHK | `documents/`, `checklists/`, `project/` | Owner of the parent process; folder: CEO |
 | `projects/` | AS | One folder per film (documents only) | Head of Production |
+| `ai/` | AIS / AGT / PRM | AI workforce operating model, agent cards (`agents/`), prompt library (`prompts/`) | CEO |
 | `archive/` | — | Archived documents | CEO |
 | `.github/` | — | CODEOWNERS, pull-request template | CEO |
 
@@ -113,6 +114,7 @@ Rules:
 ### 4.2 Templates and checklists
 - Templates: `templates/documents/TPL-NNN-short-title.md`
 - Checklists: `templates/checklists/CHK-NNN-short-title.md`
+- Agent cards: `ai/agents/AGT-NNN-short-title.md`; prompts: `ai/prompts/<layer or department>/PRM-NNN-short-title.md` (AIS-001 §6)
 - Numbering is company-wide and sequential. The frontmatter `related` field names the parent process.
 
 ### 4.3 Projects
@@ -457,6 +459,7 @@ tags: []
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 1.2 | CEO | §2: new top-level folder `ai/` (codes AIS, AGT, PRM); §4.2: file names for agent cards and prompts | Repository v1.1 (CHANGELOG); DEC-014 |
 | 2026-11-30 | 1.1 | CEO | Links to the Decision Log now that COM-005 exists | Minor: COM-003 §13 planned-document rule |
 | 2026-11-30 | 1.0 | Founder | Approved | Founder sign-off; Repository v1.0 freeze |
 | 2026-11-30 | 0.9 | CEO | Initial version, submitted for Founder approval. Replaces the standard part of the former Knowledge Base Governance document (archived as `archive/00.2 - Company - Knowledge Base Governance.md`); department-code IDs, kebab-case file names, relative links, Draft/Review/Approved/Archived statuses, department field, folder ownership, Git workflow, repository versioning | Repository audit v1 approved by the Founder (2026-11-30) |

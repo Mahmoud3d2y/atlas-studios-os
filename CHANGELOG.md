@@ -2,6 +2,21 @@
 
 Architecture versions of `atlas-studios-os` (folders, naming rules, document standard). Rules: [COM-003 §18](company/COM-003-documentation-standard.md#18-repository-versioning--backward-compatibility). Adding documents inside existing folders does not change the repository version.
 
+## [1.1] — 2026-12-01 — Execution layer
+
+Approved by the CEO under the Founder brief "Execution System & Long-Term Architecture" (2026-12-01); DEC-014. Minor architecture change (COM-003 §18): one new top-level folder and new document codes; nothing renamed or moved.
+
+### Structure
+- New top-level folder `ai/` (owner: CEO) with `agents/` and (planned) `prompts/`.
+- New document codes: `AIS` (AI system documents), `AGT` (agent cards), `PRM` (prompts).
+
+### Documents
+- AIS-001 AI Workforce Operating Model; AGT-001 to AGT-025 agent cards.
+- COM-003 1.2 (folder table, file names), README 2.2, `.github/CODEOWNERS` (`/ai/`).
+
+### Not changed
+- The three-repository split (`atlas-studios-os`, `atlas-football-knowledge`, `atlas-productions`) is a roadmap item only, to be considered after about 20–30 films.
+
 ## [1.0] — 2026-11-30 — Architecture freeze
 
 Approved by the Founder after the repository audit (2026-11-30).
