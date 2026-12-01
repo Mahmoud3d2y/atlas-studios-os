@@ -25,6 +25,7 @@
 | TPL-010 | [Editorial Referral Record](documents/TPL-010-editorial-referral-record.md) | RES-001 | approved |
 | TPL-011 | [Clearance Log](documents/TPL-011-clearance-log.md) | LGL-001 | approved |
 | TPL-012 | [Film Visual Treatment](documents/TPL-012-film-visual-treatment.md) | BRD-002 | approved |
+| TPL-013 | [Knowledge Base Entry](documents/TPL-013-knowledge-base-entry.md) | KNW-001 | approved |
 | CHK-001 | [G0 Greenlight](checklists/CHK-001-g0-greenlight.md) | PRD-001 | approved |
 | CHK-002 | [G1 Research Locked](checklists/CHK-002-g1-research-locked.md) | PRD-001 | approved |
 | CHK-003 | [G2 Script Locked](checklists/CHK-003-g2-script-locked.md) | PRD-001 | approved |
