@@ -3,7 +3,7 @@ id: BRD-002
 title: Visual Direction Bible
 department: Creative & Visual Direction
 type: manual
-version: 1.0
+version: 1.1
 status: approved
 owner: Creative Director
 approver: CEO
@@ -326,7 +326,7 @@ The full delivery specification will be in PST-004 (planned). These values are f
 | Frame rate | 25 fps progressive (matches most historic football archive in our markets); archive at other rates converted per BRD-006 §1 |
 | Aspect ratio | 16:9 for films; 9:16 for Shorts (BRD-004 §4 safe areas) |
 | Colour space | Rec. 709, SDR |
-| Brand assets | LUT, grain, paper, templates and fonts in `assets/`, versioned, approved by the Creative Director |
+| Brand assets | LUT, grain, paper, templates and fonts in `assets/`, named, versioned and released under [BRD-007 Asset Library Standard](BRD-007-asset-library-standard.md), approved by the Creative Director |
 
 ## 17. Using and Changing the Visual Language
 
@@ -364,4 +364,5 @@ The full delivery specification will be in PST-004 (planned). These values are f
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 1.1 | CEO | §16: link to BRD-007 Asset Library Standard | Minor: COM-003 §7; DEC-018 |
 | 2026-12-01 | 1.0 | CEO | Initial version: the Atlas look and seven signatures, ten visual principles, standards for cinematic identity, visual storytelling, information hierarchy, composition, camera movement, lighting, texture, depth, motion, animation, transitions and pacing, technical baseline and change rules. Replaces the planned "Visual Identity & Motion System" under the same ID | Founder brief "Visual Direction Bible" (2026-12-01); DEC-013 |

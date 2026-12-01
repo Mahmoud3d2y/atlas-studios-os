@@ -3,7 +3,7 @@ id: COM-003
 title: Documentation Standard
 department: Company
 type: standard
-version: 1.4
+version: 1.5
 status: approved
 owner: CEO
 approver: Founder
@@ -129,7 +129,7 @@ Rules:
 Always `README.md`, uppercase.
 
 ### 4.5 Assets
-- Lowercase kebab-case with variant at the end: `atlas-logo-primary-dark.svg`, `lower-third-standard-v2.mogrt`.
+- `<category>-<name>[-<variant>]-v<N>.<ext>`, lowercase kebab-case, version last: `logo-atlas-primary-dark-v1.svg`, `lower-third-name-role-v2.mogrt`. IDs, versioning and the register: [BRD-007 Asset Library Standard](../brand/BRD-007-asset-library-standard.md).
 - Files over 10 MB use Git LFS.
 - **Never in the repository:** footage, archive material, voice recordings, music or SFX libraries, edit project files, exports. They live on the shared drive (see OPS-004).
 
@@ -461,6 +461,7 @@ tags: []
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 1.5 | CEO | §4.5: asset file names aligned with BRD-007 (version in every file name) | Minor: COM-003 §7; DEC-018 |
 | 2026-12-01 | 1.4 | CEO | §2: new top-level folder `knowledge/` (code KNW; entry IDs per KNW-001) | Repository v1.3 (CHANGELOG); DEC-016 |
 | 2026-12-01 | 1.3 | CEO | §3: new document type `prompt` | Repository v1.2 (CHANGELOG); DEC-015 |
 | 2026-12-01 | 1.2 | CEO | §2: new top-level folder `ai/` (codes AIS, AGT, PRM); §4.2: file names for agent cards and prompts | Repository v1.1 (CHANGELOG); DEC-014 |

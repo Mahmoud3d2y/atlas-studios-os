@@ -3,7 +3,7 @@ id: BRD-005
 title: Graphics System
 department: Creative & Visual Direction
 type: standard
-version: 1.0
+version: 1.1
 status: approved
 owner: Creative Director
 approver: Creative Director
@@ -232,7 +232,7 @@ tags: [brand, graphics, motion-graphics, maps, timelines, tactics, data-visualis
 
 ## 11. Building and Checking Graphics
 
-- **Templates:** every graphic type above has a master template in `assets/motion/` (BRD-002 §17). Designers build from the template, never from scratch.
+- **Templates:** every graphic type above has a master template in `assets/motion/` (BRD-002 §17), named and versioned under [BRD-007](BRD-007-asset-library-standard.md). Designers build from the template, never from scratch.
 - **Graphics list (S17):** each graphic has an ID, the script line, the claim IDs, the sources for drawn evidence, the template used and the label required.
 - **Checks:** content fact-check (S27, RES-006 §8); Arabic typesetting check (S23); phone test and CVD check (BRD-004 §4, §6); brand check by the Creative Director at G4 and G5 ([CHK-012](../templates/checklists/CHK-012-visual-direction-review.md)).
 - **Reuse:** a graphic built for one film may be reused in another only after its facts are re-checked for the new context.
@@ -262,4 +262,5 @@ tags: [brand, graphics, motion-graphics, maps, timelines, tactics, data-visualis
 ## Revision History
 | Date | Version | Author | Change | Reason |
 |---|---|---|---|---|
+| 2026-12-01 | 1.1 | CEO | Templates rule linked to BRD-007 Asset Library Standard | Minor: COM-003 §7; DEC-018 |
 | 2026-12-01 | 1.0 | CEO | Initial version: titles, lower thirds, iconography, infographics, maps, timelines, historical graphics, stadium graphics, tactical graphics, player comparisons, building and checking | Founder brief "Visual Direction Bible" (2026-12-01); DEC-013 |
