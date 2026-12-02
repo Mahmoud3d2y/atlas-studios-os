@@ -135,6 +135,24 @@
 | G1 | Aimar (The Guardian, 8 Apr 2021): "We didn't want a Spiderman costume. We wanted to buy Maradona's boots and his shirt." · "We wanted to be Maradona, and we aspired to being the one who lifted the World Cup in Mexico in 1986." · "Today, I feel like I am where I want to be – coach of the Argentina Under 17s". | PressReader copy of The Guardian, 8 Apr 2021 | B | R | **Mirror:** he idolised Maradona the way Messi idolised him. |
 | G2 | Página 12, 19 Apr 2002: no Maradona quote; Aimar knocked by Jeremies in a friendly v Germany: "Estoy bien. No tengo nada". | Página 12, 19 Apr 2002 | B | R | Maradona's "pay to watch" line still unsourced. |
 
+## Session 5 — 2026-12-01/02 (closing the G1 checks)
+
+| # | Finding | Source | Grade | Status | Note |
+|---|---|---|---|---|---|
+| S1 | 24 Jun 2006, Zentralstadion, Leipzig: Argentina 2–1 Mexico aet (Márquez 5', Crespo 10', Maxi Rodríguez 98'). Aimar on for Cambiasso (75' or 76'), Messi on for Saviola (84'). | Irish Times, 26 Jun 2006; Travelnotes match sheet; ESPN; Al Jazeera | B | R | C-018, C-019 raised to B. Crespo's goal may be a Borgetti own goal (Travelnotes). |
+| S2 | **New:** "replacement striker Pablo Aimar snuck through and slid the ball to… Lionel Messi who duly put the ball in the back of the net. The referees assistant's flag halted any celebration". | Al Jazeera, 24 Jun 2006 | D | R | C-046. Travelnotes: a goal disallowed for offside "in the third minute of injury time", no names. The footage will settle it. |
+| S3 | JDT unveiled Aimar "at the Larkin Stadium on Saturday" (12 Sep); "press conference held at Larkin Stadium on Saturday" (14 Sep). | The Star, 12 and 14 Sep 2013 | B | R | C-026 raised to B. Contract: "five-year" (nation desk) vs "two years" (AFP). |
+| S4 | 2026 semi-final: England 1–2 Argentina, Wed 15 Jul 2026, Mercedes-Benz Stadium, Atlanta (Gordon 55'; Enzo 85', Lautaro 90+2'). | DFB; England FA; Business Standard | A | R | C-040. |
+| S5 | Aimar as "assistant coach" at the 2026 World Cup (photo caption, v Egypt, 7 Jul); "interlocutor directo de Scaloni en el banco". No team sheet lists assistants, so his presence on the bench at the final is not shown. | Página 12, 15 Jul 2026; Noticias Perfil, 14 Jul 2026 | B | R | C-041 reworded. |
+| S6 | Ayala (not Aimar) pushed Dani Olmo after the final; "It was more of a push than anything else; it wasn't a punch" (SI, from Valencia Capital Radio); Arabic: "لم يكن ما حدث سوى دفعة، وليس لكمة"; FIFA opened an investigation. | SI, 24 Jul 2026; Emarat Al Youm; Kooora, 22 Jul 2026 | A | R | C-048. Not used in the film. |
+| S7 | Gulf coverage of the final: Sabq frames it as «أستاذ في مواجهة تلميذه» (Scaloni v De la Fuente); Okaz: Scaloni "تعرض لانتقادات واسعة"; none of five pages names Aimar. | Sabq x2, Al-Rai, Al Bayan, Okaz | B | R | C-047. In 2026 he is invisible to our audience's press: supports the central question. |
+| S8 | Aimar (Marca, 2018): "Ao mesmo nível de Messi, só vi Maradona"; (A Bola, 2011) Messi "está a su nivel" of Maradona. No shirt story in either. | Gazeta Esportiva 2018; Cooperativa 2011 | B | R | C-033 still D. |
+
+### What session 5 changes for the story
+- Chapter 4 now has a real scene: Leipzig 2006, both come off the bench on Messi's birthday and Messi's goal is ruled out. If the footage shows Aimar's pass, it is the only time the idol set up the boy at a World Cup.
+- The Johor Bahru circle is confirmed at stadium level.
+- The coda gains a quiet fact: when Argentina lost the 2026 final, the Gulf press wrote about the teacher (Scaloni) and his teacher (De la Fuente), and did not name Aimar.
+
 ## Open leads (next sessions)
 - Valencia 2001–2006: transfer date and fee, the 2001 Champions League final, the La Liga titles of 2002 and 2004 and the 2004 UEFA Cup, Benítez's words about him.
 - Zaragoza 2006–2008, Benfica 2008–2013 (Portuguese press), Johor 2014 (Malaysian press: **return to Malaysia 17 years after Shah Alam**).

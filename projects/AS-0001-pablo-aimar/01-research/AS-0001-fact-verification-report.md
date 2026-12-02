@@ -9,15 +9,15 @@
 
 | Measure | Value |
 |---|---|
-| Claims registered | 45 |
-| A (Confirmed) | 12 |
-| B (Supported) | 21 |
+| Claims registered | 48 |
+| A (Confirmed) | 14 |
+| B (Supported) | 26 |
 | C (Disputed) | 2 |
-| D (Unconfirmed) | 10 |
+| D (Unconfirmed) | 6 |
 | X (False) | 1 myth corrected (M-1) |
-| **Story-critical claims at A/B** | **30 of 38 (79 %)**; 1 disputed (C-036, told as disputed) and 7 at D (see §4), each with a named way to verify |
+| **Story-critical claims at A/B** | **35 of 39 (90 %)**; 1 disputed (C-036, told as disputed) and 3 at D (C-005, C-033, C-046), each with fallback wording that does not need them (see §4) |
 
-The research is not yet ready for G1. It will be when the seven story-critical D claims in §4 are raised to B or cut from the story.
+**Ready for G1 (session 5, 2026-12-02).** Every story beat now rests on A/B claims. The three remaining story-critical D claims are held out of the script with fallback wording (§4); each can still be raised by the archive pass.
 
 ## 2. Claims Register
 
@@ -40,15 +40,15 @@ The research is not yet ready for G1. It will be when the seven story-critical D
 | C-015 | With Valencia he won La Liga in 2002 and 2004 and the UEFA Cup in 2004, under Rafael Benítez. | B | EFE 2021; ESPN/EFE 2002 (Liga 2002) | Yes | |
 | C-016 | Hat-trick v Athletic Club, 26 Oct 2002, all in the first half. | D | ESPN/EFE 2002 only | No | |
 | C-017 | April 2006: admitted to Valencia's Hospital 9 d'Octubre with viral meningitis (benign form); 7–10 days in hospital. | A | EFE via Cooperativa, 13 Apr 2006; The Irish Times, 13 Apr 2006 (club neurologist quoted) | **Yes** | Two months before the World Cup. |
-| C-018 | At the 2006 World Cup he came on in the round of 16 v Mexico (24 Jun 2006) and did not play in the quarter-final v Germany. | D | Infobae 2022 (Tocalli interview) only | **Yes** | Verify with the FIFA match report. |
-| C-019 | Messi also came on v Mexico on 24 Jun 2006, his 19th birthday, and had a goal disallowed for offside. | D | TUDN 2018 only | **Yes** | Verify with the FIFA match report. |
+| C-018 | At the 2006 World Cup he came on in the round of 16 v Mexico (24 Jun 2006, Zentralstadion, Leipzig) for Cambiasso, and did not play in the quarter-final v Germany. | B | Irish Times, 26 Jun 2006 (75'); Travelnotes match sheet (76'); Infobae 2022 (Tocalli) | **Yes** | Minute differs (75' or 76'): say "in the last quarter of an hour". Quarter-final non-appearance rests on Infobae only: do not state it. |
+| C-019 | Messi also came on v Mexico on 24 Jun 2006 (84', for Saviola), his 19th birthday, and had a goal disallowed for offside. Argentina won 2–1 after extra time (Márquez 5', Crespo 10', Maxi Rodríguez 98'). | B | Irish Times 2006; Travelnotes ("84 Mins … Lionel Messi on for 7 Javier Saviola"; goal disallowed for offside "in the third minute of injury time"); Al Jazeera, 24 Jun 2006; TUDN 2018; ESPN (score, venue) | **Yes** | Crespo's goal may be a Borgetti own goal (Travelnotes): don't name the scorer on screen. |
 | C-020 | Sold to Real Zaragoza in July 2006. | B | EFE via Cooperativa 2006; A Bola (arrived at Benfica "from Zaragoza") | No | Fee (~€11m) is D: single source. |
 | C-021 | Arrived in Lisbon on the night of 16 Jul 2008 with Rui Costa, who gave him the number 10. | B | A Bola; Bola na Rede 2015 (the 10 from Rui Costa) | Yes | |
 | C-022 | He had been about to join Newcastle before Rui Costa intervened. | D | A Bola citing Marca 2016 | No | Find the Marca interview. |
 | C-023 | Benfica won the league in 2009/10 under Jorge Jesus, with Aimar in a team built around him. | B | A Bola; Bola na Rede 2015 | Yes | "Built around him" is the columnist's reading: attribute it. |
 | C-024 | Aimar names Bielsa and Jorge Jesus as the coaches who marked him most. | B | A Bola (his words, 2018) | Yes | Attributed. |
-| C-025 | 14 Sep 2013: signed a two-year contract with Johor Darul Ta'zim, Malaysia, described as the highest-paid foreign player in Malaysian football. | B | The Star (AFP), 14 Sep 2013; Malay Mail (same AFP copy) | **Yes** | The two copies are one source (AFP). Add a Malay-language report. |
-| C-026 | He signed at Larkin Stadium, Johor Bahru: the stadium where he scored in 1997. | D | The Star photo caption only | **Yes** | **Priority.** Verify with Berita Harian or Utusan, 15 Sep 2013. Until then the film can say "in the same city". |
+| C-025 | 14 Sep 2013: signed for Johor Darul Ta'zim, Malaysia, described as the highest-paid foreign player in Malaysian football. | B | The Star (AFP), 14 Sep 2013; Malay Mail (same AFP copy); The Star (nation desk), 14 Sep 2013 | **Yes** | Contract length disputed: "two years" (AFP) vs "five-year contract" (The Star nation desk). Say "a long contract" or leave the length out. |
+| C-026 | He was presented at Larkin Stadium, Johor Bahru: the stadium where he scored in 1997. | B | The Star, 12 Sep 2013 ("unveil… at the Larkin Stadium on Saturday"); The Star (nation desk), 14 Sep 2013 ("press conference held at Larkin Stadium on Saturday"); The Star photo caption | **Yes** | Two separate reports by different desks before and on the day. Wording: "presented at the same stadium". A Malay-language report would make it A. |
 | C-027 | Released by JDT on 21 Apr 2014 after 8 of 14 matches and 2 goals; the club cited injury. | B | The Star, 21 Apr 2014; Goal | Yes | |
 | C-028 | July 2015: announced his retirement from River after being left out of the Libertadores list ("Hay cinco lugares para seis jugadores y el sexto soy yo"). | B | 442 Perfil (DyN), 16 Jul 2015; Diario de Cuyo, 15 Jul 2015 | Yes | |
 | C-029 | Messi on Facebook, 15 Jul 2015: "Se retira un grande, uno de mis ídolos…" | B | Diario de Cuyo; Gazeta Esportiva | Yes | Screenshot of the original post to reach A. |
@@ -62,12 +62,15 @@ The research is not yet ready for G1. It will be when the seven story-critical D
 | C-037 | Argentina won the 2022 World Cup. | A | Universal record; cite FIFA | Yes | Add the FIFA citation to the bibliography before the script. |
 | C-038 | His father died in March 2026, aged 77, three months before the World Cup; AFA statement. | B | Los Andes, 11 Mar 2026; also reported by La Gaceta, Diario Uno, El Gráfico, RCN | Yes | Exact date: D (probably 10 Mar). |
 | C-039 | 2026 World Cup final, 19 Jul 2026, New York New Jersey: Spain 1–0 Argentina after extra time. | A | FIFA, 20 Jul 2026; Al Jazeera; Gulf News | **Yes** | |
-| C-040 | Argentina's 2026 semi-final opponent was England. | D | Página 12 (subtitle only) | Yes | Verify with FIFA. |
-| C-041 | Aimar was on Argentina's bench in the 2026 final. | D | Implied (staff since 2018; El Economista lists him as assistant in Nov 2026) | **Yes** | Verify with the FIFA team sheet. |
+| C-040 | Argentina's 2026 semi-final: England 1–2 Argentina, 15 Jul 2026, Mercedes-Benz Stadium, Atlanta (Gordon 55'; Enzo Fernández 85', Lautaro Martínez 90+2'). | A | DFB Data Center; England Football match centre, 15 Jul 2026; Business Standard, 16 Jul 2026; Página 12 | Yes | Last goal 90+2' (DFB, Business Standard) or 90+3' (England FA): say "in stoppage time". England's FA URL says "quarter-final"; its page and every other source say semi-final. |
+| C-041 | Aimar was on Scaloni's staff at the 2026 World Cup, as assistant coach. | B | Página 12, 15 Jul 2026 (photo caption, Argentina v Egypt, 7 Jul: "assistant coach Pablo Aimar"); Noticias Perfil, 14 Jul 2026 ("interlocutor directo de Scaloni en el banco"); Diario Uno, 19 Jun 2026; El Economista, 12 Nov 2026 | **Yes** | His presence on the bench **at the final itself** is still D (no team sheet lists assistants). Script says "Scaloni's staff lost the final", never "he watched from the bench", unless footage of the final shows him. |
 | C-042 | As of 12 Nov 2026 he remains Scaloni's assistant; Samuel is leaving. | B | El Economista, 12 Nov 2026; Diario Uno 2026 | Yes | Re-check before publication. |
 | C-043 | Aimar: "Que haya sido el ídolo de Messi me llena de orgullo." | B | Los Andes, 19 Jun 2026 (with ESPN clip caption) | **Yes** | His answer to our central question. |
 | C-044 | Aimar idolised Maradona as a boy ("We wanted to be Maradona"). | B | The Guardian, 8 Apr 2021; ESPN and DN (pt) reports of the same interview | Yes | |
 | C-045 | Arabic coverage of the 2022 moment framed Aimar as Messi's idol: «دموع الفرحة.. ميسي يبكي مثله الأعلى». | A | Goal Arabic, 27 Nov 2022 (the article itself) | Yes | Usable as an on-screen headline (a real press cutting). |
+| C-046 | In the 2006 match v Mexico, Aimar set up Messi's disallowed goal. | D | Al Jazeera (news agencies), 24 Jun 2006: "replacement striker Pablo Aimar snuck through and slid the ball to… Lionel Messi who duly put the ball in the back of the net. The referees assistant's flag halted any celebration" | **Yes** | **New (session 5).** One source. Travelnotes confirms a disallowed offside goal in stoppage time but names no players. The licensed match footage settles it: if the footage shows Aimar's pass, raise to A. Until then: leave out. |
+| C-047 | Gulf Arabic coverage of the 2026 final did not mention Aimar; Sabq framed it as Scaloni v his former teacher De la Fuente («أستاذ في مواجهة تلميذه»). | B | Sabq, 17 Jul 2026 and 18 Jul 2026; Al Bayan, 20 Jul 2026; Okaz (n.d.); Al-Rai, 18 Jul 2026 (none names Aimar) | Supporting | Absence is evidence only for the pages read (5). Use as a researcher's observation, not an on-screen claim. |
+| C-048 | The assistant who confronted Dani Olmo after the 2026 final was Roberto Ayala, not Aimar; FIFA opened a disciplinary investigation. | A | SI, 24 Jul 2026; Emarat Al Youm, 22 Jul 2026; Kooora, 22 Jul 2026 | No | **Sensitivity:** not part of Aimar's story. Recorded so no one confuses the two assistants. Not used in the film. |
 
 ## 3. Disagreements and Myths
 
@@ -87,11 +90,11 @@ The research is not yet ready for G1. It will be when the seven story-critical D
 
 | Claim | What would settle it | Where |
 |---|---|---|
-| C-005 River debut details | Match report, 12 Aug 1996 | Clarín / Olé archive; River Plate official |
-| C-018, C-019 2006 v Mexico (Aimar and Messi subs, Messi's disallowed goal) | FIFA match report | FIFA archive (Germany 2006) |
-| C-026 Signed at Larkin Stadium (1997 = 2013 same stadium) | Second report naming the venue | Berita Harian, Utusan Malaysia, JDT official, 14–15 Sep 2013 |
-| C-033 Messi asked for his shirt as a boy | Marca interview (c. 2016) | Marca archive |
-| C-040, C-041 2026 semi-final opponent; Aimar on the bench in the final | FIFA team sheets | FIFA match centre |
+| C-005 River debut details | Match report, 12 Aug 1996 | Clarín / Olé archive; River Plate official. **Fallback in script:** "at 16, in 1996" (ESPN 2020). |
+| C-033 Messi asked for his shirt as a boy | Marca interview (c. 2016) | Marca archive. **Fallback:** Messi's 2011 "my idol was and is" (C-032, A). |
+| C-046 Aimar set up Messi's disallowed goal, 2006 | The match footage | FIFA/broadcast archive (needed anyway for SC-10). **Fallback:** both came off the bench; Messi's goal was disallowed (C-018/019, B). |
+
+Closed in session 5: C-018, C-019 (Irish Times, Travelnotes, Al Jazeera), C-026 (two reports in The Star), C-040 (DFB, England FA), C-041 reworded to what is supported (on the staff at the 2026 World Cup).
 
 Also before the script (not story-critical): C-002 birth date, C-014 UEFA report, C-029 Messi's original post, C-031 AFA statement, C-037 FIFA citation.
 

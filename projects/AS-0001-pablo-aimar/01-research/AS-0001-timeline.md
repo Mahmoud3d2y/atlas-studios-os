@@ -18,13 +18,13 @@
 | 2004 | Spain / Gothenburg | Second La Liga title and the UEFA Cup | C-015 | B |
 | 18 Dec 2004 | Camp Nou | (Lead only) first meeting with a 17-year-old Messi, shirt swap | M-3 | D |
 | 12 Apr 2006 | Hospital 9 d'Octubre, Valencia | Admitted with viral meningitis, two months before the World Cup ★ | C-017 | A |
-| 24 Jun 2006 | Leipzig | World Cup round of 16 v Mexico: Aimar and Messi (on his 19th birthday) both come off the bench; Argentina win in extra time ★ | C-018, C-019 | D |
-| 30 Jun 2006 | Berlin | Quarter-final loss to Germany on penalties; Aimar and Messi do not play | C-018 | D |
+| 24 Jun 2006 | Zentralstadion, Leipzig | World Cup round of 16 v Mexico: Aimar (75'/76', for Cambiasso) and Messi (84', on his 19th birthday) both come off the bench; Messi has a goal disallowed for offside, possibly from Aimar's pass (D); Argentina win 2–1 aet ★ | C-018, C-019, C-046 | B (pass: D) |
+| 30 Jun 2006 | Berlin | Quarter-final loss to Germany on penalties; Aimar does not play (one source) | C-018 | D (not used) |
 | Jul 2006 | Zaragoza | Sold to Real Zaragoza | C-020 | B |
 | 16 Jul 2008 | Tires airfield, Lisbon | Lands at night with Rui Costa, who gives him his number 10 ★ | C-021 | B |
 | 2009/10 | Lisbon | League champion with Benfica under Jorge Jesus, the coach who later inspires him to coach | C-023, C-024 | B |
 | Sep 2011 | Barcelona | Messi to *Sport*: "My idol was and is Pablito Aimar" | C-032 | A (fact of repeated statements) |
-| 14 Sep 2013 | **Johor Bahru** (Larkin Stadium: D) | Signs for Johor Darul Ta'zim, 16 years after scoring in the same city ★ | C-025, C-026 | B / D |
+| 14 Sep 2013 | **Larkin Stadium, Johor Bahru** | Presented by Johor Darul Ta'zim at the stadium where he scored 16 years earlier ★ | C-025, C-026 | B |
 | 21 Apr 2014 | Johor Bahru | Released after 8 games: still injured | C-027 | B |
 | 2015 | Buenos Aires | Returns to River; 15–16 Jul announces retirement ("el sexto soy yo"); Messi: "Se retira un grande, uno de mis ídolos" ★ | C-028, C-029 | B |
 | 2017–2018 | Buenos Aires | Coaches Argentina's U-17s | C-031, M-8 | B |
@@ -36,12 +36,12 @@
 | Dec 2022 | Lusail | Argentina world champions (final date: cite FIFA) | C-037 | A |
 | Feb 2023 | Río Cuarto | Explains the tears: "un desahogo… obviamente hay situaciones personales atrás" | C-036 | B (quote) |
 | Mar 2026 | Río Cuarto | His father, Ricardo "Payo" Aimar, dies aged 77 | C-038 | B |
-| Jul 2026 | USA | World Cup: semi-final v England (D); final 19 Jul, Spain 1–0 Argentina aet ★ | C-039, C-040 | A / D |
+| Jul 2026 | USA | World Cup, Aimar on Scaloni's staff: semi-final 15 Jul, England 1–2 Argentina (Atlanta); final 19 Jul, Spain 1–0 Argentina aet; Gulf Arabic coverage of the final does not name him ★ | C-039, C-040, C-041, C-047 | A / B |
 | 12 Nov 2026 | Buenos Aires | Samuel leaves the staff; Aimar stays as Scaloni's assistant for 2027–2030 | C-042 | B |
 
 ## Patterns the timeline shows (analysis, not claims)
-1. **Malaysia closes a circle:** his first international goal at a World Cup and his last foreign club are in the same city (stadium: pending C-026).
-2. **Mexico appears at both ends of the Messi story:** 2006 (both off the bench, Messi's birthday) and 2022 (Messi's goal, Aimar's tears).
+1. **Malaysia closes a circle:** his first international goal at a World Cup and his last foreign club are in the same city (the same stadium, C-026).
+2. **Mexico appears at both ends of the Messi story:** 2006 (both off the bench, Messi's birthday, Messi's goal disallowed) and 2022 (Messi's goal, Aimar's tears).
 3. **Every peak is followed by an interruption:** 2001 final lost; 2006 meningitis before the World Cup; 2013 Malaysia cut short by injury; 2015 left out at River.
 4. **Three teenagers of 1997 (Scaloni, Aimar, Samuel) became, with Roberto Ayala, the staff of the 2022 champions.**
 5. **Loss frames both World Cups as a coach:** mother before 2022 (won), father before 2026 (lost the final).

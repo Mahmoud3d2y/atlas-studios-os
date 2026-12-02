@@ -2,7 +2,7 @@
 
 > One page, updated whenever a stage moves. Columns are the ones we actually check each week. If a column is never used by G2, it is removed; if we keep wanting another, it is added (pilot lesson for the production tracker).
 
-**Now:** research package delivered 2026-12-01; Founder decides structure; 7 story-critical checks open before G1. **Next gate:** G1 Research locked, target 2026-12-18.
+**Now:** structure approved (Circle + 2026 coda, 2026-12-01); checks closed 2026-12-02 (35 of 39 story-critical claims at A/B; 3 D held out with fallbacks); G1 submitted to the Founder. **Next gate:** G1 Research locked (submitted early; target was 2026-12-18).
 
 | Stage | What | Owner (R) | Status | Due | Blocker / note |
 |---|---|---|---|---|---|
@@ -12,7 +12,7 @@
 | S06 | Source verification: bibliography done; RES-003 registry IDs pending | Lead Researcher | in progress | 2026-12-11 | El Gráfico pages need a human archive pass |
 | S07 | Fact checking: 45 claims graded; 7 story-critical at D | Fact-checker | in progress | 2026-12-15 | FIFA/UEFA match reports, Malaysian press, Marca |
 | KB | Draft knowledge-base entries (TPL-013) | Lead Researcher approves | drafted | 2026-12-17 | Founder approval at G1 |
-| G1 | Research locked (CHK-002) | Editor-in-Chief | not started | 2026-12-18 | — |
+| G1 | Research locked (CHK-002) | Editor-in-Chief | submitted 2026-12-02 | 2026-12-18 | Founder signs |
 | S08–S12 | Story discovery, outline (TPL-015), script | Writer (human; narration is never AI) | not started | 2027-01-08 | Writer to be named |
 
 ## Pilot log (gaps found while working)

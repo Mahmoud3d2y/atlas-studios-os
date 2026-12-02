@@ -8,7 +8,7 @@
 ### The recommendation: change the structure
 The G0 brief was chronological: gift → cost → teacher → Qatar ending. Research found a stronger shape, as the Founder asked us to flag:
 
-1. **The life is a circle, not a line.** Johor Bahru at 17 and at 33 (C-007, C-025, C-026 [D]); Mexico in 2006 and 2022 (C-018/019 [D], C-034); three 1997 teenagers become the 2022 staff (C-008, C-031).
+1. **The life is a circle, not a line.** Johor Bahru, the same stadium, at 17 and at 33 (C-007, C-025, C-026); Mexico in 2006 and 2022 (C-018/019, C-034); three 1997 teenagers become the 2022 staff (C-008, C-031).
 2. **The ending moved.** Qatar 2022 is no longer the end of his story: his father died in March 2026 and Argentina lost the 2026 final (C-038, C-039). Ending in triumph in 2022 would now be incomplete, and the audience knows 2026 happened.
 3. **The central question has an answer in his own words** (C-043): the label is not his tragedy; he wears it with pride.
 
@@ -51,10 +51,10 @@ Open on the label (the tears in Lusail and the Arabic headline that called him �
 | **1. الولد الذي أراد أن يكون مارادونا** (The boy who wanted to be Maradona) | 1:30–4:30 | Río Cuarto; his father "Payo", a local football figure who coached him; Maradona 1986 as every boy's dream; River at 16. | Warmth, possibility | C-001, C-003, C-044, C-005 [D → "at 16"] |
 | **2. جوهور 1997** (Johor, 1997) | 4:30–8:00 | Malaysia: the number 10 scores v England at Larkin Stadium; world champion at Shah Alam with Scaloni and Samuel. Plant: "remember this stadium" and "remember these faces". | Joy, promise | C-006 to C-009 |
 | **3. فالنسيا: الذروة والانقطاع** (Valencia: the peak and the break) | 8:00–12:30 | Valentine's Day debut v Manchester United; San Siro final lost, off at half-time; two league titles and a UEFA Cup; then the hospital bed in April 2006, two months before the World Cup. | Elation → first wound | C-013, C-014, C-015, C-017 |
-| **4. الصبي الذي كان يطلب قميصه** (The boy who asked for his shirt) | 12:30–15:30 | Messi enters as a mirror: "tengo el estilo de Aimar" [D: leave out unless sourced]; the boy who asked for his shirt [D → fallback: Messi's 2011 "my idol was and is"]; Leipzig 2006 — both off the bench on Messi's 19th birthday [D → fallback: omit or "in the same World Cup squad"]. Meanwhile Aimar's body keeps stopping him. | Irony, tenderness | C-032, C-033 [D], C-018/019 [D] |
-| **5. العودة إلى جوهور** (Back to Johor) | 15:30–19:00 | Lisbon: Rui Costa's number 10; Jorge Jesus teaches him to think ("tens de pensar"). Then Johor Bahru again, 16 years later, a star contract, and the body says no (released after 8 games). 2015: "el sexto soy yo"; Messi: "uno de mis ídolos". Río Cuarto 2018: last match with his brother, Bielsa in the stands. | Melancholy → peace | C-021, C-024, C-025, C-026 [D → "the same city"], C-027, C-028, C-029, C-030 |
+| **4. الصبي الذي كان يطلب قميصه** (The boy who asked for his shirt) | 12:30–15:30 | Messi enters as a mirror: "tengo el estilo de Aimar" [D: leave out unless sourced]; the boy who asked for his shirt [D → fallback: Messi's 2011 "my idol was and is"]. **Leipzig, 24 Jun 2006:** Aimar comes off the bench, then Messi on his 19th birthday; Messi scores and the flag goes up [B]. If the footage shows Aimar's pass [C-046, D], this is the chapter's image: the idol sets up the boy, and the goal doesn't count. Meanwhile Aimar's body keeps stopping him. | Irony, tenderness | C-032, C-033 [D], C-018, C-019, C-046 [D] |
+| **5. العودة إلى جوهور** (Back to Johor) | 15:30–19:00 | Lisbon: Rui Costa's number 10; Jorge Jesus teaches him to think ("tens de pensar"). Then Johor Bahru again, 16 years later, presented in the same stadium, a star contract, and the body says no (released after 8 games). 2015: "el sexto soy yo"; Messi: "uno de mis ídolos". Río Cuarto 2018: last match with his brother, Bielsa in the stands. | Melancholy → peace | C-021, C-024, C-025, C-026, C-027, C-028, C-029, C-030 |
 | **6. المعلّم** (The teacher) | 19:00–23:30 | 2018: Scaloni and Aimar, the 1997 teenagers, take the national team. A month before Qatar, his mother dies; the staff drives to Río Cuarto. Lusail again: the same 64th minute, now understood. His own words: a week without sleep; "situaciones personales". December: world champions. | Grief → catharsis | C-031, C-035, C-036, C-034, C-037 |
-| **Coda: نيوجيرسي 2026** | 23:30–26:00 | March 2026: his father dies. July: the final lost to Spain in extra time; Scaloni: "It hurts my soul". He stays (C-042). Final words: his, on being Messi's idol: "me llena de orgullo". Last image: Johor Bahru 1997, the 17-year-old in the 10. | Bittersweet, dignity | C-038, C-039, C-042, C-043 |
+| **Coda: نيوجيرسي 2026** | 23:30–26:00 | March 2026: his father dies. July: past England in Atlanta, then the final lost to Spain in extra time; Scaloni: "It hurts my soul". The Arabic press writes about Scaloni and his old teacher; Aimar's name is not there (C-047, researcher's note for the writer, not an on-screen claim). He stays (C-042). Final words: his, on being Messi's idol: "me llena de orgullo". Last image: Johor Bahru 1997, the 17-year-old in the 10. | Bittersweet, dignity | C-038, C-039, C-040, C-041, C-042, C-043, C-047 |
 
 ### Emotional Curve and Revelation Order
 ```
@@ -88,7 +88,7 @@ Revelation order: (1) the tears, unexplained; (2) the 1997 faces (Scaloni, Samue
 
 Retention notes: promise the answer by 1:30; first payoff (Johor Bahru returns) by 16:00; keep each chapter under 5 minutes; plant a question at each chapter end.
 
-## Decisions for the Founder at G1
-1. Approve **The Circle** structure (recommended) or keep the chronological G0 structure.
-2. Approve the **2026 coda** (recommended) or end in December 2022.
+## Decisions
+1. **Approved 2026-12-01 by the Founder:** The Circle structure with the 2026 coda.
+2. (Superseded by 1.)
 3. Approve using the family deaths as a supporting thread, told only through the family's own public words.

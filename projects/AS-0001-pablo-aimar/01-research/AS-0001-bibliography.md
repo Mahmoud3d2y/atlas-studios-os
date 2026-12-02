@@ -13,6 +13,8 @@
 | DFB Data Center, U-20 World Cup 1997, final Uruguay v Argentina | n.d. | C-009 | https://datencenter.dfb.de/en/data-center/under-20-world-cup/1997-in-malaysia/final/2129848 |
 | DFB Data Center, Champions League final 2001, Bayern v Valencia | n.d. | C-014 | https://datencenter.dfb.de/en/data-center/champions-league/2000-2001/0/bayern-munich-valencia-cf-647231 |
 | RSSSF, "World Youth Cup (U-20) 1997" | 28 Feb 2013 | C-006 to C-009, venues | https://rsssf.org/tablesw/wyc97.html |
+| DFB Data Center, World Cup 2026 semi-final England v Argentina | n.d. | C-040 | https://datencenter.dfb.de/en/data-center/fifa-world-cup/2026-in-usa%2Fmexico%2Fcanada/semi-final/2415678 |
+| England Football, England v Argentina match centre (URL says "quarter-final"; page says semi-final) | 15 Jul 2026 | C-040 | https://www.englandfootball.com/england/mens-senior-team/fixtures-results/2025-26/world-cup/england-argentina-fifa-world-cup-quarter-final-wednesday-15-july-2026-match-centre |
 
 ## Spanish
 | Source | Date | Tier | Used for | Link |
@@ -46,9 +48,11 @@
 | Perfil Córdoba, "'El Payo' Aimar, un futbolista de cuentos" (H. Caric) | 14 Mar 2026 | 2 | C-003, C-004 | https://www.perfil.com/noticias/cordoba/el-payo-aimar-un-futbolista-de-cuentos.phtml |
 | Los Andes, "El secreto del éxito… según Pablo Aimar" (E. Cenci) | 19 Jun 2026 | 2 | C-043 | https://www.losandes.com.ar/deportes/el-secreto-del-exito-la-seleccion-argentina-segun-pablo-aimar-la-buena-vibra-es-fundamental-n5995541 |
 | Diario Uno, "Pablo Aimar reveló los secretos del inicio de la era Scaloni" (C. Quiroga) | 19 Jun 2026 | 2 | C-042 | https://www.diariouno.com.ar/ovacion/mundial/pablo-aimar-revelo-los-secretos-del-inicio-la-era-scaloni-la-seleccion-argentina-n1567513 |
-| Página 12, "Aimar, Samuel, Scaloni y sus enfrentamientos contra Inglaterra" | 15 Jul 2026 | 2 | C-040 (subtitle only) | https://www.pagina12.com.ar/2026/07/15/aimar-samuel-scaloni-y-sus-enfrentamientos-contra-inglaterra/ |
+| Página 12, "Aimar, Samuel, Scaloni y sus enfrentamientos contra Inglaterra" | 15 Jul 2026 | 2 | C-040, C-041 (photo caption: "assistant coach Pablo Aimar", 7 Jul) | https://www.pagina12.com.ar/2026/07/15/aimar-samuel-scaloni-y-sus-enfrentamientos-contra-inglaterra/ |
 | Derecha Diario, Beccacece on Aimar as successor | 29 Jul 2026 | 3 | Context | https://derechadiario.com.ar/deportes/sebastian-beccacece-inclino-pablo-aimar-posible-sucesor-lionel-scaloni-seleccion-argentina |
 | El Economista, Samuel leaves the staff | 12 Nov 2026 | 2 | C-042 | https://eleconomista.com.ar/deportes/walter-samuel-dejara-seleccion-argentina-cuerpo-tecnico-scaloni-n98135 |
+| Cooperativa.cl (citing A Bola), "Pablo Aimar situó a Messi al mismo nivel de Maradona…" | 14 Nov 2011 | 2 | His view of Messi and Maradona (context) | https://cooperativa.cl/noticias/deportes/futbol/lionel-messi/pablo-aimar-situo-a-messi-al-mismo-nivel-de-maradona-entre-los-mejores/2011-11-14/082354.html |
+| Noticias (Perfil), "El divertido video sobre la relación entre Scaloni y su ayudante Pablo Aimar" (F. Guareschi) | 14 Jul 2026 | 2 | C-041 | https://noticias.perfil.com/noticias/deportes/el-divertido-video-sobre-la-relacion-entre-scaloni-y-su-ayudante-pablo-aimar.phtml |
 
 ## English
 | Source | Date | Tier | Used for | Link |
@@ -63,6 +67,14 @@
 | Onmanorama, Aimar's emotions | 27 Nov 2022 | 3 | Context | https://www.onmanorama.com/sports/football/2022/11/27/lionel-messi-goal-pablo-aimar-emotions-qatar-world-cup-argentina-mexico.html |
 | Al Jazeera, "Key takeaways from the World Cup 2026 final…" (F. Dell'Apa) | 20 Jul 2026 | 2 | C-039 | https://www.aljazeera.com/sports/2026/7/20/key-takeaways-from-the-world-cup-2026-final-as-spain-beat-argentina |
 | Gulf News, "When Argentina coach Lionel Scaloni left the press conference in tears" (J. Rai) | 20 Jul 2026 | 2 | C-039 | https://gulfnews.com/sport/football/world-cup/when-argentina-coach-lionel-scaloni-left-the-press-conference-in-tears-1.500613724 |
+| The Irish Times, "Argentina made to work overtime" (P. Agnew, Leipzig) | 26 Jun 2006 | 2 | C-018, C-019 | https://www.irishtimes.com/sport/argentina-made-to-work-overtime-1.1022196 |
+| Al Jazeera (news agencies), "Adios Amigos" | 24 Jun 2006 | 2 | C-019, C-046 | https://www.aljazeera.com/news/2006/6/24/adios-amigos |
+| ESPN, Argentina v Mexico match report | 24 Jun 2006 | 2 | C-019 (score, venue) | https://africa.espn.com/football/report/_/gameId/191967 |
+| Travelnotes, "Argentina Go Through After Extra Time" (match sheet with substitutions) | n.d. | 3 | C-018, C-019 | https://travelnotes.org/worldcup/world_cup_finals/germany2006/knockout/Game3.htm |
+| The Star, "JDT to bring on Aimar on Saturday" (M. F. Shah) | 12 Sep 2013 | 2 | C-026 | https://www.thestar.com.my/sport/football/2013/09/12/jdt-to-bring-on-aimar-on-saturday/ |
+| The Star (nation desk), "Johor: Pablo Aimar" | 14 Sep 2013 | 2 | C-025, C-026 | https://www.thestar.com.my/news/nation/2013/09/14/johor-pablo-aimar |
+| Business Standard, England v Argentina semi-final (A. Kumar) | 16 Jul 2026 | 2 | C-040 | https://www.business-standard.com/sports/fifa-world-cup/argentina-vs-england-world-cup-2026-semifinal-messi-late-comeback-126071600069_1.html |
+| Sports Illustrated, "Argentina Assistant Manager Explains Why He Struck Dani Olmo…" (J. Cormack) | 24 Jul 2026 | 2 | C-048 | https://www.si.com/soccer/argentina-manager-struck-dani-olmo-world-cup-final |
 
 ## Portuguese
 | Source | Date | Tier | Used for | Link |
@@ -73,16 +85,26 @@
 | Trivela, "Inesquecível, Aimar voltou ao clube de sua cidade…" (L. Stein) | 24 Jan 2018 | 2 | C-030 | https://trivela.com.br/america-do-sul/argentina/inesquecivel-aimar-voltou-ao-clube-de-sua-cidade-para-se-despedir-da-brilhante-carreira/ |
 | A Bola, "Faz 15 anos que Pablo Aimar chegou a Lisboa pela mão de Rui Costa" | 2023 | 2 | C-021 to C-024 | https://www.abola.pt/noticias/faz-15-anos-que-pablo-aimar-chegou-a-lisboa-pela-mao-de-rui-costa-fotos-2023080922372401949 |
 | A Bola, "Maradona, Aimar e o «número 10»: Messi e Zidane…" | 9 Nov 2023 | 2 | C-032 | https://www.abola.pt/noticias/maradona-aimar-e-o-numero-10-messi-e-zidane-trocam-ideias-em-entrevista-2023110918312864929 |
+| Gazeta Esportiva (citing Marca), "Ao mesmo nível de Messi, só vi Maradona" | 19 Mar 2018 | 2 | Context (his view of Messi); no shirt story (C-033 still open) | https://www.gazetaesportiva.com/times/barcelona/ao-mesmo-nivel-de-messi-so-vi-maradona-afirma-aimar/ |
 
 ## Arabic
 | Source | Date | Tier | Used for | Link |
 |---|---|---|---|---|
 | Goal Arabic (مازن زكي), «فيديو \| دموع الفرحة.. ميسي يبكي مثله الأعلى» | 27 Nov 2022 | 2 | C-045 | https://www.goal.com/ar/أخبار/فيديو-دموع-الفرحة-ميسي-يبكي-مثله-الأعلى/bltdb16a983170f7a06 |
 | Goal Arabic (هدى عزيز), «مجرد مباراة .. سكالوني ينتقد أيمار الباكي بعد هدف ميسي!» | 27 Nov 2022 | 2 | C-034, C-036 | https://www.goal.com/ar/أخبار/مجرد-مباراة-سكالوني-ينتقد-أيمار-الباكي-بعد-هدف-ميسي/bltd06e397475761b07 |
+| سبق (Sabq), «أستاذ في مواجهة تلميذه.. "دي لا فوينتي" و"سكالوني" يتنافسان على لقب كأس العالم 2026» | 17 Jul 2026 | 2 | C-047 | https://sabq.org/article/ef8ived |
+| سبق (Sabq), «سكالوني قبل النهائي: إسبانيا تُقلق الأرجنتين» | 18 Jul 2026 | 2 | C-047 | https://sabq.org/article/xbop0hq |
+| الراي (Al-Rai, Kuwait), «سكالوني: نعرف نقاط قوتهم» | 18 Jul 2026 | 2 | C-047 | https://www.alraimedia.com/ampArticle/1773180 |
+| البيان (Al Bayan, UAE), post-final review (إيهاب زهدي) | 20 Jul 2026 | 2 | C-047 | https://www.albayan.ae/amp/sports/world-cup-2026/1541307 |
+| عكاظ (Okaz, KSA), post-final report | n.d. | 2 | C-047 | https://www.okaz.com.sa/sport/na/2257753 |
+| الإمارات اليوم (Emarat Al Youm), «مساعد مدرب الأرجنتين: دفعت أولمو ولم ألكمه» | 22 Jul 2026 | 2 | C-048 | https://www.emaratalyoum.com/sports/arab-and-international/2026-07-22-1.2067471 |
+| كووورة (Kooora), «اعتراف صادم من مساعد سكالوني بعد لكمة أولمو…» (مجدي عبيد) | 22 Jul 2026 | 2 | C-048 | kooora.com (article blt53b4a724cf96ed05) |
 
-Arabic sourcing is thin so far (2 sources). Next research pass: beIN Sports Arabic, Al Kass, Kooora, Asharq Al-Awsat and Al Jazeera Arabic on Aimar in 2022 and 2026, so the film can show how the Gulf audience saw him.
+Arabic sourcing: 9 sources (session 5 added seven Gulf pages on the 2026 final). Finding: none of them names Aimar (C-047). Still to do in the human archive pass: beIN Sports Arabic, Al Kass and Kooora on Aimar in 2022.
 
 ## Read but not relevant, or failed to load (not used as evidence)
+- 442 Perfil, 20 Jul 2026 (post-final) and Telemundo, 18 Jul 2026: read; no Aimar content.
+- Failed to load in session 5: Al Khaleej (18 Jul 2026, Scaloni v De la Fuente), Maisfutebol (Aimar interview on Saviola), Erem News (Olmo incident).
 - Asharq Al-Awsat 8 Jul 2026 (Argentina 3–2 Egypt): no Aimar content.
 - La Página Millonaria 29 Sep 2023 (about another player).
 - Failed to load (no evidence taken): El Gráfico ("Pablo Aimar, profundo", "2017. Pablo Aimar, 100 x 100", "2000. La doble vida de Pablito", "Se le cumplió el sueño", father's death, 2006 Maxi Rodríguez); mdzol (Scaloni on Aimar's tears); ESPN Deportes (Messi idols; 2006 match report); 11v11 (2001 final); rr.pt (Jesus); El Ancasti (2009 return); FIFA 1997 tournament page and 2018 interim appointment page. **The El Gráfico interviews are the most valuable missing material; a copy should be obtained (library, archive, or subscription).**

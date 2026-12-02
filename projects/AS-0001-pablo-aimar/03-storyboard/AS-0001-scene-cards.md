@@ -96,24 +96,24 @@
 | Motion graphics | Calendar animation from 12 April 2006 to the World Cup opening; second tally mark |
 | Sound | Hospital room tone; the joy of the titles cut off by a monitor beep (subtle, no melodrama) |
 
-### SC-10 · The mirror: Messi (12:30–15:30) · C-032, C-033 [D], C-018/019 [D]
+### SC-10 · The mirror: Messi (12:30–15:30) · C-032, C-033 [D], C-018, C-019, C-046 [D]
 | Element | Plan |
 |---|---|
-| Archive footage | Leipzig 2006 v Mexico: substitution board ≤ 5 s [P] **only after C-018/019 are verified** |
+| Archive footage | Leipzig 2006 v Mexico: Aimar's substitution board (75'/76') and Messi's (84') ≤ 5 s each [P]; the disallowed goal and the raised flag ≤ 8 s [P]. **Check the clip for Aimar's pass (C-046)** before the edit uses it. |
 | Photographs | Aimar and a teenage Messi in Argentina training/kit 2005–2006 [L]; Messi in 2011 |
 | Newspapers | *Sport*, Sept 2011 interview page [L] |
-| TV graphics | 2006 match sheet with two substitution lines lit up: AIMAR ↑ · MESSI ↑ (after verification) |
+| TV graphics | 2006 match sheet with two substitution lines lit up: 75' AIMAR ↑ · 84' MESSI ↑ (minute for Aimar: "75'" per Irish Times, or no minute) |
 | Motion graphics | Split screen of two number 10s, same posture (photo match) [O] |
 | Quotes | Messi: "O meu ídolo era e é Pablito Aimar" — use the Spanish original once found; else attributed via *Sport* |
 | Sound | Two heartbeats, slightly out of sync |
 
-### SC-11 · Lisbon, then Johor Bahru again (15:30–17:30) · C-021, C-024, C-025, C-026 [D], C-027
+### SC-11 · Lisbon, then Johor Bahru again (15:30–17:30) · C-021, C-024, C-025, C-026, C-027
 | Element | Plan |
 |---|---|
 | Photographs | Night arrival with Rui Costa (A Bola/Record) [L]; Benfica title 2010 [L]; **The Star photo of the JDT signing at the stadium** [L] |
 | Newspapers | The Star, 14 Sep 2013 and 21 Apr 2014 cuttings [L] |
 | Maps | **Johor Bahru pin 2 lands on pin 1** — the payoff of SC-05 [O] |
-| Motion graphics | The Larkin Stadium line icon stored since SC-05 returns and matches the 2013 photo (only if C-026 is verified; else "the same city") |
+| Motion graphics | The Larkin Stadium line icon stored since SC-05 returns and matches the 2013 presentation photo (C-026, B) |
 | Tactical board | Jesus's 4-4-2 diamond with Aimar at the tip (A Bola/Bola na Rede) [O] |
 | Quotes | Jesus via Aimar: "tens de pensar, posicionar-te melhor" |
 | Statistics | "8 games of 14" |
@@ -165,7 +165,7 @@
 | MG-03 | 1997 faces → 2022 staff morph | Photo treatment | 06, 13 | C-008, C-031 |
 | MG-04 | "Cuenta pendiente" tally marks | Device | 08, 09, 12 | FIFA 2018 quote |
 | MG-05 | 2001 final line-up with the 46' substitution | Line-up card | 08 | DFB |
-| MG-06 | 2006 match sheet, two substitutions lit | Line-up card | 10 | C-018/019 (after verification) |
+| MG-06 | 2006 match sheet, two substitutions lit | Line-up card | 10 | C-018, C-019 |
 | MG-07 | Jesus's 4-4-2 diamond | Tactical board | 11 | A Bola |
 | MG-08 | 1997 tournament route in Malaysia | Map | 05 | RSSSF |
 | MG-09 | Countdown: meningitis to the 2006 World Cup | Calendar | 09 | C-017 |
